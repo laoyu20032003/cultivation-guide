@@ -8,3 +8,5 @@ Thumbs.db
 
 # PDF build temp folders
 pdfcheck*/
+# Local backups
+backup/
