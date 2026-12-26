@@ -4,7 +4,7 @@
 
 ## 1. 书稿正文
 
-《修仙指南 / XiuXianGuide》的原创文字内容，包括 `index.html` 中的书稿正文、`book/` 下的章节与页面源文件、`短剧修仙库/` 下的原创分析文字与报告文字，以及本说明涉及的原创文字，采用 **CC BY-NC-SA 4.0** 许可。
+《修仙指南 / XiuXianGuide》的原创文字内容，包括 `index.html` 中的书稿正文、`book/` 下的章节与页面源文件、`短剧修仙库/` 下的报告文字，以及本说明涉及的原创文字，采用 **CC BY-NC-SA 4.0** 许可。
 
 - 许可协议全文：见根目录 `LICENSE`
 - 协议摘要：<https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans>
@@ -13,7 +13,7 @@
 
 ## 2. 代码
 
-`tools/build_book.py`、`tools/build_pdf.py` 以及 `短剧修仙库/` 下的数据清洗与分析脚本采用 **MIT License**，全文见 `tools/LICENSE`。
+`tools/build_book.py`、`tools/build_pdf.py` 采用 **MIT License**，全文见 `tools/LICENSE`。
 
 ## 3. 图片与插图
 

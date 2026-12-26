@@ -10,3 +10,9 @@ Thumbs.db
 pdfcheck*/
 # Local backups
 backup/
+# Local short-drama analysis inputs/outputs
+短剧修仙库/*.py
+短剧修仙库/*.csv
+短剧修仙库/*.json
+短剧修仙库/*.jsonl
+短剧修仙库/*.md
