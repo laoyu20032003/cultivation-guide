@@ -43,7 +43,7 @@ book/
 
 后续章节的章号、节号、目录、索引和正文引用会全部自动更新，不需要手工重排。
 
-## 0.1 骨架本怎么续写
+## 怎么续写
 
 - 每章文件里，`<article class="ch">` 是提要卡（标题、一句话定位、要点），每个 `<div class="art" data-sec-id="…" data-sec-title="…">` 是一个小节；
 - 骨架本的小节只写了 `<p class="muted">要目：…</p>`，写正文时把它换成若干 `<p>`（朱批 / 青墨批注写 `<p class="bat-line a">` / `<p class="bat-line b">`）；

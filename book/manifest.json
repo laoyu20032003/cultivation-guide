@@ -1,7 +1,7 @@
 {
  "version": 1,
- "title": "修仙指南 · 第 0.1 版 · 骨架本（重排）",
- "edition": "第 0.1 版 · 骨架本（重排）",
+ "title": "修仙指南 · 第 0.2 版 · 片单本",
+ "edition": "第 0.2 版 · 片单本",
  "frontmatter": [
   {
    "id": "p-cover",
@@ -26,6 +26,12 @@
    "file": "pages/p-longseries.html",
    "nav_no": "·",
    "nav_title": "专题：修仙长剧"
+  },
+  {
+   "id": "p-picks",
+   "file": "pages/p-picks.html",
+   "nav_no": "·",
+   "nav_title": "片单：修仙短剧"
   },
   {
    "id": "p-index",

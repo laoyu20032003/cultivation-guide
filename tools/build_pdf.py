@@ -11,7 +11,7 @@
 
 用法：
   python tools/build_pdf.py
-  python tools/build_pdf.py --input index.html --output 修仙指南-v0.1.pdf
+  python tools/build_pdf.py --input index.html --output 修仙指南-v0.2.pdf
   python tools/build_pdf.py --no-embeds          # 只打印正文，不含内嵌页面
   python tools/build_pdf.py --no-page-numbers    # 不加页码
   python tools/build_pdf.py --no-outline         # 不生成 PDF 书签
@@ -42,7 +42,7 @@ except ImportError as exc:  # pragma: no cover
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DEFAULT_INPUT = ROOT / "index.html"
-DEFAULT_OUTPUT = ROOT / "修仙指南-v0.1.pdf"
+DEFAULT_OUTPUT = ROOT / "修仙指南-v0.2.pdf"
 
 A4_MARGIN = {"top": "16mm", "bottom": "18mm", "left": "17mm", "right": "17mm"}
 
@@ -171,6 +171,14 @@ figcaption { font-size: 8.2pt !important; line-height: 1.5 !important; color: #6
 .case .quote { font-size: 9.7pt !important; line-height: 1.75 !important; }
 .case .judge, .tech p, .poem-note { font-size: 9.4pt !important; line-height: 1.72 !important; }
 .tech-grid, .poem-grid { gap: 8pt !important; }
+.pick-grid { grid-template-columns: 1fr 1fr !important; gap: 6pt !important; }
+.pick { background: #fbf9f3 !important; border-color: #d8d1c0 !important; padding: 6pt 7pt !important; gap: 7pt !important; break-inside: avoid !important; page-break-inside: avoid !important; box-shadow: none !important; }
+.pick-cover { width: 21mm !important; box-shadow: none !important; border: 1px solid #d8d1c0 !important; }
+.pick-tag { font-size: 6.8pt !important; margin-bottom: 1.5pt !important; color: #8a6a2f !important; }
+.pick h4 { font-size: 9.8pt !important; line-height: 1.36 !important; margin-bottom: 1.5pt !important; }
+.pick-meta, .pick-link { font-size: 7.1pt !important; line-height: 1.42 !important; margin-bottom: 2.5pt !important; }
+.pick-intro, .pick-why { font-size: 8.1pt !important; line-height: 1.48 !important; margin-bottom: 2.5pt !important; }
+.pick-why b { color: #8f352b !important; }
 .poem-text { font-size: 12pt !important; line-height: 1.65 !important; }
 .callout { padding: 10pt 12pt !important; break-inside: avoid !important; }
 .appendix { padding: 12pt 14pt !important; margin-top: 10pt !important; break-inside: avoid !important; page-break-inside: avoid !important; }
@@ -535,7 +543,7 @@ def merge_pdfs(
         toc = []
 
     merged.set_metadata({
-        "title": "修仙指南 · 第 0.1 版",
+        "title": "修仙指南 · 第 0.2 版",
         "author": "穿越仙人（715131524@qq.com）",
         "subject": "修仙界生存手册（A4 打印版）",
         "creator": "build_pdf.py",

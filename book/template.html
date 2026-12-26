@@ -4,7 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>修仙指南 · 第 0.1 版 · 骨架本</title>
+<meta name="referrer" content="no-referrer"/>
+<title>修仙指南 · 第 0.2 版 · 片单本</title>
 <link href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{
@@ -245,6 +246,21 @@ td .arrow{color:var(--gold)}
 .ext-tip a{color:var(--red)}
 .ext-frame{display:block;width:100%;height:82vh;border:1px solid var(--line);border-radius:2px;background:#f6f0e4}
 
+/* 短剧片单 */
+.pick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:16px 0 10px}
+.pick{display:flex;gap:14px;border:1px solid var(--line);background:#fbf6e6;padding:14px;border-radius:2px;align-items:flex-start}
+.pick-cover{width:112px;height:auto;aspect-ratio:360/514;object-fit:cover;border-radius:2px;box-shadow:0 6px 16px rgba(20,16,8,.16);flex:none;background:#ede4ce;display:block}
+.pick-body{min-width:0}
+.pick-tag{font-family:"Noto Sans SC",sans-serif;font-size:10.5px;letter-spacing:.14em;color:var(--gold);margin-bottom:4px}
+.pick h4{margin:0 0 3px;font-size:15px;line-height:1.45;letter-spacing:.02em}
+.pick-meta{font-family:"Noto Sans SC",sans-serif;font-size:11px;color:var(--ink-3);margin:0 0 7px;line-height:1.5}
+.pick-intro{margin:0 0 6px;font-size:12.8px;line-height:1.72;color:var(--ink-2)}
+.pick-why{margin:0 0 6px;font-size:12.8px;line-height:1.7;color:var(--ink)}
+.pick-why b{color:var(--red);font-weight:600}
+.pick-link{font-family:"Noto Sans SC",sans-serif;font-size:11.5px;color:var(--ink-3);margin:0;line-height:1.5}
+.pick-link a{color:var(--red);text-decoration:none}
+@media print{.pick{break-inside:avoid;page-break-inside:avoid}}
+
 /* 翻页 */
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:38px;padding-top:22px;border-top:1px solid var(--line)}
 .pager button{
@@ -274,6 +290,8 @@ td .arrow{color:var(--gold)}
   .inner{padding:68px 20px 70px}
   .cover-grid{grid-template-columns:1fr;gap:26px}
   .notes-grid{grid-template-columns:1fr}
+  .pick-grid{grid-template-columns:1fr}
+  .pick-cover{width:96px}
   .ch{padding:20px 18px}
   .pager{grid-template-columns:1fr}
 }
@@ -286,7 +304,7 @@ td .arrow{color:var(--gold)}
 <!-- ===== 左侧章节列表 ===== -->
 <aside class="sidebar" id="sidebar">
 <div class="side-head">
-<p class="ver">第 0.1 版 · 骨架本</p>
+<p class="ver">第 0.2 版 · 片单本</p>
 <h1>修仙<em>指南</em></h1>
 <p class="slogan">修仙不可逆，但指南会过期。</p>
 </div>
