@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "title": "修仙指南 · 第 0.1 版 · 骨架本",
+ "edition": "第 0.1 版 · 骨架本",
+ "frontmatter": [
+  {
+   "id": "p-cover",
+   "file": "pages/p-cover.html",
+   "nav_no": "·",
+   "nav_title": "封面"
+  },
+  {
+   "id": "p-notes",
+   "file": "pages/p-notes.html",
+   "nav_no": "·",
+   "nav_title": "凡例"
+  },
+  {
+   "id": "p-db",
+   "file": "pages/p-db.html",
+   "nav_no": "·",
+   "nav_title": "数据：修仙短剧"
+  },
+  {
+   "id": "p-index",
+   "file": "pages/p-index.html",
+   "nav_no": "·",
+   "nav_title": "章节索引"
+  }
+ ],
+ "volumes": [
+  {
+   "id": "c10989a7-0c47-5a1c-b071-68aaf8b934e6",
+   "name": "落地",
+   "intro_file": "volumes/c10989a7-0c47-5a1c-b071-68aaf8b934e6.html",
+   "chapters": [
+    {
+     "id": "dec4fdfe-972e-576b-bb01-7d3c929b717f",
+     "file": "chapters/dec4fdfe-972e-576b-bb01-7d3c929b717f.html"
+    },
+    {
+     "id": "bc42a610-6cac-530e-af06-e5d2504d8993",
+     "file": "chapters/bc42a610-6cac-530e-af06-e5d2504d8993.html"
+    },
+    {
+     "id": "4dcdab2c-687a-5882-9065-b68e62a2f3bc",
+     "file": "chapters/4dcdab2c-687a-5882-9065-b68e62a2f3bc.html"
+    },
+    {
+     "id": "d8c8717e-bc9c-5686-9955-9b0ebdc0de99",
+     "file": "chapters/d8c8717e-bc9c-5686-9955-9b0ebdc0de99.html"
+    },
+    {
+     "id": "a0799664-f7bf-52c9-bea0-068290710366",
+     "file": "chapters/a0799664-f7bf-52c9-bea0-068290710366.html"
+    },
+    {
+     "id": "62d2a834-0570-5feb-b461-e7c2f5bbc2de",
+     "file": "chapters/62d2a834-0570-5feb-b461-e7c2f5bbc2de.html"
+    }
+   ]
+  },
+  {
+   "id": "488cd9bd-b9dc-5f8c-96f5-7623a2510068",
+   "name": "境界",
+   "intro_file": "volumes/488cd9bd-b9dc-5f8c-96f5-7623a2510068.html",
+   "chapters": [
+    {
+     "id": "c9f5730c-8e1d-5000-b47e-ab5d0b338720",
+     "file": "chapters/c9f5730c-8e1d-5000-b47e-ab5d0b338720.html"
+    },
+    {
+     "id": "5d1753eb-2105-5c31-8fe6-8253d4815f32",
+     "file": "chapters/5d1753eb-2105-5c31-8fe6-8253d4815f32.html"
+    },
+    {
+     "id": "d6eb020c-da97-5f74-9e5c-c5161e486d7e",
+     "file": "chapters/d6eb020c-da97-5f74-9e5c-c5161e486d7e.html"
+    },
+    {
+     "id": "221bff5d-4bd9-51cc-b625-48f2ae85a541",
+     "file": "chapters/221bff5d-4bd9-51cc-b625-48f2ae85a541.html"
+    },
+    {
+     "id": "574eb33d-bbe2-5557-8835-f0855409b6ab",
+     "file": "chapters/574eb33d-bbe2-5557-8835-f0855409b6ab.html"
+    }
+   ]
+  },
+  {
+   "id": "21832847-ceef-5fa9-b428-7e7612b5ee99",
+   "name": "宗门",
+   "intro_file": "volumes/21832847-ceef-5fa9-b428-7e7612b5ee99.html",
+   "chapters": [
+    {
+     "id": "1273ac5e-b73e-58a4-97f1-648a682a66ac",
+     "file": "chapters/1273ac5e-b73e-58a4-97f1-648a682a66ac.html"
+    },
+    {
+     "id": "074f6784-d994-5264-8975-0a9befb2b787",
+     "file": "chapters/074f6784-d994-5264-8975-0a9befb2b787.html"
+    },
+    {
+     "id": "369f5ded-51fa-5cac-b353-cb4c9a3fca64",
+     "file": "chapters/369f5ded-51fa-5cac-b353-cb4c9a3fca64.html"
+    },
+    {
+     "id": "a5a01c2c-766d-593e-810d-a65c3ba93c8a",
+     "file": "chapters/a5a01c2c-766d-593e-810d-a65c3ba93c8a.html"
+    },
+    {
+     "id": "57a92570-400c-56fe-8cef-6957fb5effc2",
+     "file": "chapters/57a92570-400c-56fe-8cef-6957fb5effc2.html"
+    },
+    {
+     "id": "44e53163-d379-5cd4-b7d3-b38d5f8ce9a8",
+     "file": "chapters/44e53163-d379-5cd4-b7d3-b38d5f8ce9a8.html"
+    }
+   ]
+  },
+  {
+   "id": "bcf4455f-b0c0-5c98-9f91-b040a83e883a",
+   "name": "资源",
+   "intro_file": "volumes/bcf4455f-b0c0-5c98-9f91-b040a83e883a.html",
+   "chapters": [
+    {
+     "id": "fb347f81-0d55-57fd-b11d-959cbcbc3748",
+     "file": "chapters/fb347f81-0d55-57fd-b11d-959cbcbc3748.html"
+    },
+    {
+     "id": "0b10f034-4136-5f41-90d1-6d78066269ae",
+     "file": "chapters/0b10f034-4136-5f41-90d1-6d78066269ae.html"
+    },
+    {
+     "id": "b5dc4384-9b42-5666-bd40-cf8d835718f6",
+     "file": "chapters/b5dc4384-9b42-5666-bd40-cf8d835718f6.html"
+    },
+    {
+     "id": "56b1a24a-1a05-5d86-a74d-674fb10e7a72",
+     "file": "chapters/56b1a24a-1a05-5d86-a74d-674fb10e7a72.html"
+    },
+    {
+     "id": "6e14c2e7-ab23-5cb0-ab13-8525a9c4b41a",
+     "file": "chapters/6e14c2e7-ab23-5cb0-ab13-8525a9c4b41a.html"
+    },
+    {
+     "id": "57ea4a1d-f722-5151-87d1-fcf881a77947",
+     "file": "chapters/57ea4a1d-f722-5151-87d1-fcf881a77947.html"
+    }
+   ]
+  },
+  {
+   "id": "2f04c6ef-5024-5624-992a-cb283ee34556",
+   "name": "手艺",
+   "intro_file": "volumes/2f04c6ef-5024-5624-992a-cb283ee34556.html",
+   "chapters": [
+    {
+     "id": "37cac045-990e-5684-b1b6-21b75e455f29",
+     "file": "chapters/37cac045-990e-5684-b1b6-21b75e455f29.html"
+    },
+    {
+     "id": "6c06db19-514e-573e-9b0d-005efe63a98e",
+     "file": "chapters/6c06db19-514e-573e-9b0d-005efe63a98e.html"
+    },
+    {
+     "id": "bf4516e6-8b1e-5acc-8b35-84902a722065",
+     "file": "chapters/bf4516e6-8b1e-5acc-8b35-84902a722065.html"
+    },
+    {
+     "id": "961ac631-7e93-5163-9b2f-9574b22b4e4e",
+     "file": "chapters/961ac631-7e93-5163-9b2f-9574b22b4e4e.html"
+    },
+    {
+     "id": "eff42d4b-b5bc-5737-b4b1-b21239701347",
+     "file": "chapters/eff42d4b-b5bc-5737-b4b1-b21239701347.html"
+    },
+    {
+     "id": "31a6e1bd-62d6-54d6-9f79-a03b1f38b718",
+     "file": "chapters/31a6e1bd-62d6-54d6-9f79-a03b1f38b718.html"
+    }
+   ]
+  },
+  {
+   "id": "2c839375-181e-590f-a25d-b9f7c4a670c1",
+   "name": "斗法",
+   "intro_file": "volumes/2c839375-181e-590f-a25d-b9f7c4a670c1.html",
+   "chapters": [
+    {
+     "id": "00c152b4-ed58-5c0a-9dda-4c458ca22135",
+     "file": "chapters/00c152b4-ed58-5c0a-9dda-4c458ca22135.html"
+    },
+    {
+     "id": "285dc74d-1e2d-53bd-afb4-4f2aea6709bd",
+     "file": "chapters/285dc74d-1e2d-53bd-afb4-4f2aea6709bd.html"
+    },
+    {
+     "id": "44084c87-17e9-5efb-8240-5f1a826f59cb",
+     "file": "chapters/44084c87-17e9-5efb-8240-5f1a826f59cb.html"
+    },
+    {
+     "id": "83fc0025-9fd0-5ce8-8957-d1f311c01461",
+     "file": "chapters/83fc0025-9fd0-5ce8-8957-d1f311c01461.html"
+    },
+    {
+     "id": "ae9bc431-ea6b-50ee-a7bd-8dfa7dd98c40",
+     "file": "chapters/ae9bc431-ea6b-50ee-a7bd-8dfa7dd98c40.html"
+    },
+    {
+     "id": "612071bf-3084-5ed8-ad9f-53314e54ec84",
+     "file": "chapters/612071bf-3084-5ed8-ad9f-53314e54ec84.html"
+    }
+   ]
+  },
+  {
+   "id": "785c3a91-5dd2-54e1-8a39-f5cbfd962cfd",
+   "name": "外挂",
+   "intro_file": "volumes/785c3a91-5dd2-54e1-8a39-f5cbfd962cfd.html",
+   "chapters": [
+    {
+     "id": "a5ee940c-6459-50a0-bef4-f632e1e4933b",
+     "file": "chapters/a5ee940c-6459-50a0-bef4-f632e1e4933b.html"
+    },
+    {
+     "id": "e6f6aa17-b600-5420-a7da-6c42347ffff6",
+     "file": "chapters/e6f6aa17-b600-5420-a7da-6c42347ffff6.html"
+    },
+    {
+     "id": "99a15ee8-e29e-534f-892d-f7b2438b93ed",
+     "file": "chapters/99a15ee8-e29e-534f-892d-f7b2438b93ed.html"
+    },
+    {
+     "id": "e9f616e3-e77f-5ec9-9a0b-668eeb138e00",
+     "file": "chapters/e9f616e3-e77f-5ec9-9a0b-668eeb138e00.html"
+    },
+    {
+     "id": "74376952-9074-59fd-bfbf-f194e01e72e6",
+     "file": "chapters/74376952-9074-59fd-bfbf-f194e01e72e6.html"
+    },
+    {
+     "id": "83ffd490-cc54-54f7-97f9-5c9f5b5ef37a",
+     "file": "chapters/83ffd490-cc54-54f7-97f9-5c9f5b5ef37a.html"
+    }
+   ]
+  },
+  {
+   "id": "a4dd987f-24e1-5dc3-ad7d-6197fb1d8a99",
+   "name": "道友",
+   "intro_file": "volumes/a4dd987f-24e1-5dc3-ad7d-6197fb1d8a99.html",
+   "chapters": [
+    {
+     "id": "f2fc6a14-248f-54dd-b3ae-b3cd7cb865ad",
+     "file": "chapters/f2fc6a14-248f-54dd-b3ae-b3cd7cb865ad.html"
+    },
+    {
+     "id": "1f2d8c1b-bca4-586b-8acf-3a189baa060a",
+     "file": "chapters/1f2d8c1b-bca4-586b-8acf-3a189baa060a.html"
+    },
+    {
+     "id": "f5aa17ab-651b-576e-a161-d35f2fe29f59",
+     "file": "chapters/f5aa17ab-651b-576e-a161-d35f2fe29f59.html"
+    },
+    {
+     "id": "ed5ec211-b8f5-5c68-b443-9837fb8e09fa",
+     "file": "chapters/ed5ec211-b8f5-5c68-b443-9837fb8e09fa.html"
+    },
+    {
+     "id": "ccaab2d1-a290-5806-8aa1-1f8ed2500218",
+     "file": "chapters/ccaab2d1-a290-5806-8aa1-1f8ed2500218.html"
+    },
+    {
+     "id": "54376f59-e572-5ad7-ad59-8afa6f2004f6",
+     "file": "chapters/54376f59-e572-5ad7-ad59-8afa6f2004f6.html"
+    }
+   ]
+  },
+  {
+   "id": "3d78fd24-3efc-5a8d-8bfb-ca52a673f686",
+   "name": "人间",
+   "intro_file": "volumes/3d78fd24-3efc-5a8d-8bfb-ca52a673f686.html",
+   "chapters": [
+    {
+     "id": "87e43499-2a93-54df-a45e-ba6b3d1ba240",
+     "file": "chapters/87e43499-2a93-54df-a45e-ba6b3d1ba240.html"
+    },
+    {
+     "id": "837c84ed-5094-5db8-9aae-cb5063072805",
+     "file": "chapters/837c84ed-5094-5db8-9aae-cb5063072805.html"
+    },
+    {
+     "id": "58c74175-4117-5308-978d-5d2ca4e2766e",
+     "file": "chapters/58c74175-4117-5308-978d-5d2ca4e2766e.html"
+    },
+    {
+     "id": "3e697eeb-d7fc-5d0e-af6a-d0540138c26d",
+     "file": "chapters/3e697eeb-d7fc-5d0e-af6a-d0540138c26d.html"
+    },
+    {
+     "id": "1d9ac57a-99a9-5f1f-8a6c-1820542e1261",
+     "file": "chapters/1d9ac57a-99a9-5f1f-8a6c-1820542e1261.html"
+    }
+   ]
+  },
+  {
+   "id": "9bc6c9e3-18aa-555d-83b5-564d5ffa03e1",
+   "name": "大道",
+   "intro_file": "volumes/9bc6c9e3-18aa-555d-83b5-564d5ffa03e1.html",
+   "chapters": [
+    {
+     "id": "a398b9fa-132a-54e0-8d40-e5f6f35ec0b3",
+     "file": "chapters/a398b9fa-132a-54e0-8d40-e5f6f35ec0b3.html"
+    },
+    {
+     "id": "e46e0df5-3840-5dd9-86ef-915c39f104c3",
+     "file": "chapters/e46e0df5-3840-5dd9-86ef-915c39f104c3.html"
+    },
+    {
+     "id": "c176ab32-3635-54ad-9ff6-4f70a9b88f47",
+     "file": "chapters/c176ab32-3635-54ad-9ff6-4f70a9b88f47.html"
+    },
+    {
+     "id": "2c12abc6-a9a5-5ae0-8285-4834a8fa9c93",
+     "file": "chapters/2c12abc6-a9a5-5ae0-8285-4834a8fa9c93.html"
+    },
+    {
+     "id": "5cf86a3c-b9d8-52e4-802a-1a242ea10108",
+     "file": "chapters/5cf86a3c-b9d8-52e4-802a-1a242ea10108.html"
+    }
+   ]
+  },
+  {
+   "id": "a4b5d6ea-7e8e-5cbe-87a8-06ffd4a13bea",
+   "name": "备考",
+   "intro_file": "volumes/a4b5d6ea-7e8e-5cbe-87a8-06ffd4a13bea.html",
+   "chapters": [
+    {
+     "id": "c93a5304-76f8-5f8d-baf6-b074c81d4988",
+     "file": "chapters/c93a5304-76f8-5f8d-baf6-b074c81d4988.html"
+    },
+    {
+     "id": "6230ee28-5485-5c63-9647-4ecd9b8482df",
+     "file": "chapters/6230ee28-5485-5c63-9647-4ecd9b8482df.html"
+    },
+    {
+     "id": "f28d6402-2663-5269-bc32-97d510844ef2",
+     "file": "chapters/f28d6402-2663-5269-bc32-97d510844ef2.html"
+    },
+    {
+     "id": "4498ac53-c6de-52ab-bd57-7911543d8d9b",
+     "file": "chapters/4498ac53-c6de-52ab-bd57-7911543d8d9b.html"
+    }
+   ]
+  }
+ ],
+ "appendices": [],
+ "skills": []
+}

@@ -1,0 +1,78 @@
+<section class="view" id="p-longseries">
+<p class="eyebrow">LONG SERIES · 37 套长剧的公开秘密</p>
+<h2 class="title">读长剧：观众用脚投出来的 37 套修仙长系列</h2>
+<div class="rule"></div>
+<p>短剧库告诉你「哪类修仙被拍得最多」，系列剧库告诉你「哪类修仙被一直拍下去」。把 2026-12-24 的手工日更快照过一遍：<b>14,143 套系列剧、42,387 张季卡、42,151 个唯一 sid</b>；其中与修仙短剧明细精确命中的有 <b>1,190 套、3,730 张季卡（2,715 个唯一 sid）</b>。修仙在全库只占 3.1%，在「能出续季」的系列剧里却占约 6.4%——约两倍超配。</p>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 8px">
+<div class="note-card"><div style="font-size:30px;font-weight:800;color:var(--red);line-height:1.15">14,143</div><p style="margin-top:6px">系列套<br/><span class="muted">set_feed 快照</span></p></div>
+<div class="note-card"><div style="font-size:30px;font-weight:800;color:var(--red);line-height:1.15">1,190</div><p style="margin-top:6px">修仙系列套<br/><span class="muted">占 8.4% 的套</span></p></div>
+<div class="note-card"><div style="font-size:30px;font-weight:800;color:var(--red);line-height:1.15">37</div><p style="margin-top:6px">10 季以上<br/><span class="muted">长季修仙套</span></p></div>
+<div class="note-card"><div style="font-size:30px;font-weight:800;color:var(--red);line-height:1.15">22</div><p style="margin-top:6px">≥90 天真长线<br/><span class="muted">其余 15 套见下</span></p></div>
+</div>
+<h3 style="margin-top:24px">一、修仙为什么在「续作」里超配</h3>
+<p>全库 76.5 万部里修仙 23,803 部，占 3.1%；在系列剧 42,151 个唯一 sid 里，修仙命中 2,715 个，占 <b>6.4%</b>。换句话说，一部修仙剧如果被平台和观众接住，它继续出续季的概率明显高于全盘平均。这是横截面事实，不是「修仙一定更容易续」的因果证明，但已足够说明：<b>修仙是短剧里最适合系列化的题材之一</b>。</p>
+<div style="margin:10px 0 18px;font-size:14px">
+<div style="display:flex;align-items:center;gap:10px;margin:6px 0"><span style="width:150px;color:var(--ink-3)">全库中的修仙</span><div style="flex:1;background:#ede4ce;height:16px;border-radius:2px"><div style="width:48%;height:16px;background:var(--teal);border-radius:2px"></div></div><b style="width:52px;text-align:right">3.1%</b></div>
+<div style="display:flex;align-items:center;gap:10px;margin:6px 0"><span style="width:150px;color:var(--ink-3)">系列剧唯一 sid 修仙</span><div style="flex:1;background:#ede4ce;height:16px;border-radius:2px"><div style="width:100%;height:16px;background:var(--red);border-radius:2px"></div></div><b style="width:52px;text-align:right">6.4%</b></div>
+</div>
+<h3 style="margin-top:22px">二、37 套长季修仙，先分清真长线和「拆季批更」</h3>
+<p>把 <code>set_feed</code> 里缺失的季卡上线日期用 <code>manju.db</code> 的 <code>work.publish_date</code> 回填后，42,387 张季卡的缺日期从 10,788 张降到 32 张。修仙 10 季以上的 37 套按跨度分层：</p>
+<table>
+<thead><tr><th>上线跨度</th><th class="n">套数</th><th class="n">最新热度中位</th><th class="n">≥3,000 万占比</th><th class="n">中位总集数</th></tr></thead>
+<tbody>
+<tr><td>≤7 天</td><td class="n">7</td><td class="n">1,041 万</td><td class="n">0%</td><td class="n">133 集</td></tr>
+<tr><td>8–29 天</td><td class="n">4</td><td class="n">839 万</td><td class="n">0%</td><td class="n">320 集</td></tr>
+<tr><td>30–89 天</td><td class="n">4</td><td class="n">3,378 万</td><td class="n">50%</td><td class="n">1,388 集</td></tr>
+<tr><td>≥90 天（真长线）</td><td class="n">22</td><td class="n">4,388 万</td><td class="n">100%</td><td class="n">1,898 集</td></tr>
+</tbody>
+</table>
+<p>这里的「热度」是最新一季的 <code>hot_last</code>，越新的剧天然越占便宜，只能当方向参考，不是质量评分。能确定的是：<b>跨度 ≤7 天的 7 套里，没有一套最新热度到 3,000 万；而 22 套 ≥90 天的真长线全部到 3,000 万以上</b>。这既是幸存者偏差（能活到 10 季的本来就经过观众筛选），也是长线运营与一次性批更的直观分界。</p>
+<p><b>7 套疑似「拆季批更」：</b>标题多带“1”、10–12 季、总集数只有 70–253 集，却集中在 0–4 天内上线。它们更像把一部百来集短剧切成十个名义“季”一次上架，而非跨月连续出季。是否与红果审核/上架策略有关，数据不能证明，只能记为待验证假设；读者搜索时别把它们当成“更新了十季的长剧”。</p>
+<table>
+<thead><tr><th>疑似拆季批更</th><th class="n">季 / 集</th><th class="n">上线跨度</th><th class="n">最新热度</th></tr></thead>
+<tbody>
+<tr><td>我用镜子偷听修仙界三百年</td><td class="n">10 季 / 253 集</td><td class="n">2 天</td><td class="n">1,078 万</td></tr>
+<tr><td>现代中医光耀修仙界1</td><td class="n">12 季 / 144 集</td><td class="n">3 天</td><td class="n">1,074 万</td></tr>
+<tr><td>灵溪寻道录1</td><td class="n">10 季 / 133 集</td><td class="n">4 天</td><td class="n">1,059 万</td></tr>
+<tr><td>灵溪修仙记之清尘路1</td><td class="n">10 季 / 120 集</td><td class="n">0 天</td><td class="n">1,041 万</td></tr>
+<tr><td>都市修仙：废柴崛起1</td><td class="n">10 季 / 70 集</td><td class="n">1 天</td><td class="n">882 万</td></tr>
+<tr><td>云栖仙途1</td><td class="n">10 季 / 120 集</td><td class="n">0 天</td><td class="n">730 万</td></tr>
+<tr><td>云深不知暖1</td><td class="n">10 季 / 143 集</td><td class="n">0 天</td><td class="n">566 万</td></tr>
+</tbody>
+</table>
+<h3 style="margin-top:24px">三、22 套真长线：按季吃透，也可以只看简介</h3>
+<p>下面 22 套都是 2026 年内上线跨度 ≥90 天、至少 10 季的修仙系列。简介策略分两型：<b>固定钩子</b>（相邻季简介 ≥80% 相同，卖一句承诺）与<b>逐季追更</b>（相邻季简介 ≤20% 相同，卖当前剧情）；中间型介于两者。22 套里逐季追更 11 套、固定钩子 5 套、中间型 6 套。</p>
+<table><colgroup><col style="width:25%"/><col style="width:14%"/><col style="width:8%"/><col style="width:53%"/></colgroup><thead><tr><th>剧名</th><th class="n">季 / 集</th><th class="n">跨度</th><th>一句话钩子（简介策略 · 剧情）</th></tr></thead><tbody><tr><td>凡人修仙之一罐灵草到道祖</td><td class="n" style="white-space:nowrap">49 季 / 7,220 集</td><td class="n" style="white-space:nowrap">187 天</td><td><b>逐季追更</b> · 山村少年舒寒得黑罐复制灵草符箓；逐季追更，从宗门擂台一路打到至尊轮回境，最终为陪杜珊珊历轮回。</td></tr><tr><td>谁说没灵根不能修仙的？之无灵证道</td><td class="n" style="white-space:nowrap">49 季 / 5,042 集</td><td class="n" style="white-space:nowrap">200 天</td><td><b>固定钩子</b> · 无灵根杂役韩凡拾残剑“浮仙”，砍竹砍石砍人都涨修为；简介几乎不变，随时一季入坑。</td></tr><tr><td>太玄胎珠传</td><td class="n" style="white-space:nowrap">43 季 / 6,741 集</td><td class="n" style="white-space:nowrap">175 天</td><td><b>固定钩子</b> · 万年不能修炼的陈长安被逐，携麒麟回陈家，凭九颗胎珠重振家族；后期升级与陪友安家交替。</td></tr><tr><td>符仙人：符道之祖</td><td class="n" style="white-space:nowrap">19 季 / 4,204 集</td><td class="n" style="white-space:nowrap">145 天</td><td><b>逐季追更</b> · 放牛娃徐长寿得玉符传承，以符箓为刃，从山村走到符道之祖；职业流+深空换地图。</td></tr><tr><td>凡人仙葫</td><td class="n" style="white-space:nowrap">18 季 / 4,484 集</td><td class="n" style="white-space:nowrap">203 天</td><td><b>逐季追更</b> · 二狗子只想攒几亩薄田、当小地主，却被仙葫带上仙途；当到郡守、岛主，初心仍是守好日子。</td></tr><tr><td>聚宝仙盆之杂灵根才是真BOSS</td><td class="n" style="white-space:nowrap">18 季 / 3,095 集</td><td class="n" style="white-space:nowrap">271 天</td><td><b>逐季追更</b> · 杂役贺平生捡聚宝盆，能复制强化万宝；从凡尘一路打到灵界、仙界、神界、诸天。</td></tr><tr><td>凡尘问道</td><td class="n" style="white-space:nowrap">15 季 / 1,611 集</td><td class="n" style="white-space:nowrap">241 天</td><td><b>中间型</b> · 乞丐陈易靠五灵根入青云宗，以圆滑心计与神秘黑鼠在宗门底层爬升。</td></tr><tr><td>砍仙</td><td class="n" style="white-space:nowrap">13 季 / 2,584 集</td><td class="n" style="white-space:nowrap">134 天</td><td><b>逐季追更</b> · 无灵根杂役方尘得浮仙剑，劈砍万物反哺修为；背罚债闯宗门，杀出内门。</td></tr><tr><td>从杂役到符仙人</td><td class="n" style="white-space:nowrap">12 季 / 3,976 集</td><td class="n" style="white-space:nowrap">231 天</td><td><b>中间型</b> · 十系杂灵根画符杂役徐长寿，靠血脉玉符画出十倍符箓；与《符仙人》同主角、同设定的姊妹套。</td></tr><tr><td>爆笑修仙：师叔的法宝有点怪</td><td class="n" style="white-space:nowrap">12 季 / 1,819 集</td><td class="n" style="white-space:nowrap">187 天</td><td><b>逐季追更</b> · 中彩票后穿越成破道观代理师叔，炼出的法宝全是奇葩；师徒日常喜剧。</td></tr><tr><td>全员恶仙：我有一座种仙观</td><td class="n" style="white-space:nowrap">12 季 / 1,602 集</td><td class="n" style="white-space:nowrap">132 天</td><td><b>逐季追更</b> · 热血青年李十五反虚伪师门，以凡人之躯对抗强权、护佑百姓。</td></tr><tr><td>龙睫茶山</td><td class="n" style="white-space:nowrap">12 季 / 637 集</td><td class="n" style="white-space:nowrap">161 天</td><td><b>逐季追更</b> · 王野在茶山挖出沉睡东海龙王，满山茶树是龙睫毛；乡土奇遇与护村。</td></tr><tr><td>西游问道</td><td class="n" style="white-space:nowrap">11 季 / 2,596 集</td><td class="n" style="white-space:nowrap">103 天</td><td><b>固定钩子</b> · 蓝星变成西游地狱神境，宁辰熟知剧情，携石猴拜方寸山，与齐天大圣结生死交。</td></tr><tr><td>算死仙</td><td class="n" style="white-space:nowrap">11 季 / 1,354 集</td><td class="n" style="white-space:nowrap">130 天</td><td><b>逐季追更</b> · 穿越者江白带算卦系统，以凡人算命先生身份在修仙界求生，算死真仙、周旋枭雄。</td></tr><tr><td>凡人仙葫之问道</td><td class="n" style="white-space:nowrap">11 季 / 1,325 集</td><td class="n" style="white-space:nowrap">166 天</td><td><b>中间型</b> · 《凡人仙葫》同主角姊妹套：二狗子靠仙葫催生灵草，以锄头与仙葫走凡人种田流。</td></tr><tr><td>五灵根修仙：我有一个吞噬空间</td><td class="n" style="white-space:nowrap">11 季 / 974 集</td><td class="n" style="white-space:nowrap">209 天</td><td><b>中间型</b> · 矿奴叶凌霄得鸿蒙空间，矿土、废丹、灵石乃至被杀修士都能化为纯净灵气。</td></tr><tr><td>一梦青玄，团宠小师妹一剑毁天灭地</td><td class="n" style="white-space:nowrap">10 季 / 1,998 集</td><td class="n" style="white-space:nowrap">129 天</td><td><b>固定钩子</b> · 穿书成炮灰女配，踹开原女主拜入破宗青玄宗，被未来反派师兄师姐团宠。</td></tr><tr><td>剑仙归来</td><td class="n" style="white-space:nowrap">10 季 / 1,976 集</td><td class="n" style="white-space:nowrap">110 天</td><td><b>中间型</b> · 穿越成星陨城废柴赵飞，拜抠门医师父、带黑狗憨师弟，搞笑爽漫。</td></tr><tr><td>凡人修仙：我靠小树苗逆仙途</td><td class="n" style="white-space:nowrap">10 季 / 1,402 集</td><td class="n" style="white-space:nowrap">156 天</td><td><b>逐季追更</b> · 废灵根杂役顾双成得神秘树苗，吸纳废丹凝灵果、提纯丹品，靠废丹逆袭。</td></tr><tr><td>轮回：别惹这个外卖员他活了一万年</td><td class="n" style="white-space:nowrap">10 季 / 1,382 集</td><td class="n" style="white-space:nowrap">107 天</td><td><b>中间型</b> · 万年修仙者跌回炼气境，化身外卖员入都市红尘，凭医术与仙法追飞升真相。</td></tr><tr><td>山海藏墟，无眼窥天</td><td class="n" style="white-space:nowrap">10 季 / 1,287 集</td><td class="n" style="white-space:nowrap">195 天</td><td><b>固定钩子</b> · 盲眼少年李观棋入大夏剑宗，觉醒雷灵根，剑匣里藏着高傲剑灵。</td></tr><tr><td>开局大帝建仙宗</td><td class="n" style="white-space:nowrap">10 季 / 1,149 集</td><td class="n" style="white-space:nowrap">112 天</td><td><b>逐季追更</b> · 陆尘穿成濒临覆灭的万法宗掌门，激活诸天宗门系统直开大帝修为，收逆天弟子重建仙宗。</td></tr></tbody></table>
+<p class="muted" style="font-size:13px">注：《符仙人：符道之祖》与《从杂役到符仙人》同主角徐长寿、同玉符设定；《凡人仙葫》与《凡人仙葫之问道》同主角二狗子、同仙葫设定，且上线时间重叠，疑为同一 IP 的双版本/姊妹套。把它们当两套算会高估同一 IP 的长线季数。</p>
+<h3 style="margin-top:24px">四、六部样本：从简介看长剧怎么换地图、换钩子</h3>
+<div class="case"><div class="ev">CASE 01 · 凡人修仙之一罐灵草到道祖 · 49 季 / 7,220 集</div><p class="quote">黑罐复制灵草→宗门擂台→天火宗内斗→千机岛找大师兄→仙灵页矿→至尊轮回境陪杜珊珊历轮回。</p><p class="judge">第 1 季以海量符箓杀龙玄上人；第 10 季天火擂台打千娇百媚体；第 20 季天火池被长老撤阵坑杀；第 30 季伪装修士去千机岛；第 40 季黑罐复制能力碰到“仙灵之气”边界；第 49 季主线变成陪杜珊珊完成轮回。资源外挂逐季碰到上限，人关系逐季加深——这是“追更型”长剧的完整样本。</p></div>
+<div class="case"><div class="ev">CASE 02 · 聚宝仙盆之杂灵根才是真BOSS · 18 季 / 3,095 集</div><p class="quote">杂役捡破盆→筑基→九国大比→重生灵界→仙界奴仆→神界买神舟→诸天万界。</p><p class="judge">第 1 季杂役炼气到筑基；第 3 季为救妻子闯五龙沟、绑皇子逼齐皇放人；第 6 季飞升灵界遭袭重生、改头换面；第 10 季飞升仙界被金仙采石强收为奴；第 17 季带一族入神界；第 18 季为买神舟遭城主府刁难。地图从凡尘升到诸天，每一步都换对手和资源，主角与聚宝盆不变。</p></div>
+<div class="case"><div class="ev">CASE 03 · 凡人仙葫 · 18 季 / 4,484 集</div><p class="quote">二狗子的愿望一直很小：攒几亩薄田，当安稳小地主，娶个能干活的媳妇。</p><p class="judge">第 1 季捡仙葫入仙途；第 8 季被钦点为三阳郡守，用炼器造铁牛耕地、低地租招流民；第 12 季龙血宫修《真龙百变》；第 18 季已是白泉岛主，布局伏击万奴岛七名合体修士。能力涨到合体，心愿仍是“安稳日子+护住身边人”，这是长剧最稳的情感锚。</p></div>
+<div class="case"><div class="ev">CASE 04 · 太玄胎珠传 · 43 季 / 6,741 集</div><p class="quote">第 1–30 季简介几乎一字不变：被逐出师门→携麒麟回陈家→九颗胎珠→顾仙儿→三榜现世→守护亲友。</p><p class="judge">第 42 季简介改为“九枚胎珠与身世有关”，第 43 季完全不打架：陪风萧萧回故地面对往事、与周家结伴、帮周家迁居安顿，再回家团聚后上路。升级线与生活线交替，是抗疲劳的另一种办法。</p></div>
+<div class="case"><div class="ev">CASE 05 · 谁说没灵根不能修仙的？之无灵证道 · 49 季 / 5,042 集</div><p class="quote">蛮荒界无灵根杂役韩凡拾残剑“浮仙”；砍竹灵气入体，砍石肉身淬强，砍人修为暴涨。</p><p class="judge">第 5–49 季简介基本重复同一开篇，不透露后期地图。这是“固定钩子型”的极端样本：一句反常识承诺（没有灵根，砍你一剑我涨得比你还快）+ 固定主角/外挂，把搜索入口钉死。它后期到底换了哪些地图，单看简介看不出来，需逐集或分季梗概。</p></div>
+<div class="case"><div class="ev">CASE 06 · 符仙人：符道之祖 · 19 季 / 4,204 集</div><p class="quote">放牛娃徐长寿得玉符传承→千万灵石矿→天骄总决战→大乘王渡劫入深空→化名王海闯凌霄秘境。</p><p class="judge">第 1 季以符为刃；第 5 季水叶岛、火灵秘境与四大仙门百年布局；第 10 季九式剑招融合、千年总决战；第 15 季女帝以十二名大乘大圆满自爆断他成道，他渡劫后入深空；第 19 季王海干脏活、徐长寿拿好处，苗家为七十二万两千斤养仙米追杀。职业流+换身份+换地图，是男频职业长剧的样板。</p></div>
+<div class="callout">
+<h4>给想看剧的人：按你想看的东西挑</h4>
+<ul>
+<li><b>只想随时点开爽一下</b>：《谁说没灵根不能修仙的？之无灵证道》——49 季，固定钩子，任取一季能懂。</li>
+<li><b>想看凡人苦修+长线追更</b>：《凡人修仙之一罐灵草到道祖》（49 季）、《凡人仙葫》（18 季）——一个黑罐、一个仙葫，外挂很小，路很长。</li>
+<li><b>想看世界观一路升级</b>：《聚宝仙盆之杂灵根才是真BOSS》（18 季）——凡尘→灵界→仙界→神界→诸天。</li>
+<li><b>想看职业流</b>：《符仙人：符道之祖》（19 季）——把“画符”从山村一路写到深空。</li>
+<li><b>想看家族与伙伴</b>：《太玄胎珠传》（43 季）——升级之外，还有陪朋友处理旧事、帮人安家。</li>
+<li><b>想看女频穿书团宠</b>：《一梦青玄，团宠小师妹一剑毁天灭地》（10 季）；<b>想看喜剧</b>：《爆笑修仙：师叔的法宝有点怪》（12 季）；<b>想看都市轮回</b>：《轮回：别惹这个外卖员他活了一万年》（10 季）。</li>
+</ul>
+<p class="last"><b>阅读提醒：</b>以上只是按系列数据与简介挑的“值得先看/先研究”名单，不是逐集测评；最新热度也不等于质量。</p>
+</div>
+<div class="callout">
+<h4>给修仙小说作者：开长系列前的五条检查表</h4>
+<ul>
+<li><b>先定一句不变的承诺</b>：无灵根砍人涨修为 / 黑罐复制灵草 / 杂役捡聚宝盆 / 二狗子只想种地。读者用一句话就能转述，才有长线的搜索入口。</li>
+<li><b>再定一个不变的牵挂</b>：家人、妻子、故乡、几亩地、师门、朋友。地图可以换到神界，牵挂不能换；这是读者追几十季的真正理由。</li>
+<li><b>每季至少换一样</b>：地图、对手、资源、身份、关系。四样都不换，只换标题，就是空转。</li>
+<li><b>简介两种写法都行，但要选清楚</b>：固定钩子型永远重复第一季卖点，适合切片拉新；逐季追更型每季写“当前目标+新地图+季末悬念”，适合养追更。22 套真长线里，逐季追更 11 套、固定钩子 5 套。</li>
+<li><b>别把“季数”当成绩</b>：真正稀缺的是跨度 ≥90 天、每季都有新冲突的长线；一次放十季的“拆季批更”，热度中位只有 1,041 万，没有一套过 3,000 万。</li>
+</ul>
+<p class="last">一句话总结：<b>修仙能拍成几十季，不是因为境界多，而是因为它同时提供了「无限可换的地图」和「始终不换的牵挂」。</b></p>
+</div>
+<p class="muted" style="font-size:13px">数据与口径：<code>set_feed.json</code>（2026-12-24 05:33 手工日更快照）；缺失季卡日期由 <code>manju.db</code> 的 <code>work.publish_date</code> 回填；修仙归类用 <code>修仙短剧_明细.csv</code> 精确匹配。完整 37 套表与 1,190 套修仙系列数据见 <code>短剧修仙库\修仙系列剧_套汇总.csv</code>、<code>修仙系列剧_季卡明细.csv</code>，生成脚本 <code>analyze_series.py</code>，长篇分析稿 <code>修仙长系列剧观察.md</code>。系列表是手工日更，快照时间不固定；断更期是缺测，不是零。</p>
+</section>

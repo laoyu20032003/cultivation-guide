@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>修仙短剧类型学 · 2.38 万部修仙短剧读后报告</title>
+<style>
+:root{--paper:#f6f0e4;--paper2:#fffaf0;--ink:#211f1a;--ink2:#4a453b;--ink3:#7c7566;--red:#a8412c;--blue:#2f5d62;--line:#d9cdb8;--gold:#b3893c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC","SimSun",serif;line-height:1.8}
+.wrap{max-width:1040px;margin:0 auto;padding:36px 28px 80px}
+.kicker{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.22em;color:var(--red);margin:0 0 6px}
+h1{font-size:32px;margin:0 0 5px;letter-spacing:.06em}
+.dek{font-size:14.5px;color:var(--ink3);margin:0 0 4px}
+.small{font-size:12.5px;color:var(--ink3)}
+h2{font-size:19px;margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--ink);letter-spacing:.05em;display:flex;align-items:baseline;gap:10px}
+h2 .en{font-family:"Noto Sans SC",sans-serif;font-size:11px;color:var(--ink3);letter-spacing:.12em;font-weight:400}
+h3{font-size:15px;margin:20px 0 8px;color:var(--ink2);letter-spacing:.04em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.card{background:var(--paper2);border:1px solid var(--line);padding:12px 14px}
+.card b{display:block;font-size:24px;color:var(--red);font-family:"Noto Sans SC",sans-serif;line-height:1.3}
+.card span{font-size:12.5px;color:var(--ink3)}
+.box{background:var(--paper2);border:1px solid var(--line);border-left:3px solid var(--red);padding:14px 18px;margin:14px 0;font-size:14px}
+.box.blue{border-left-color:var(--blue)}
+.box p{margin:0 0 6px}
+.box p:last-child{margin:0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 16px;background:var(--paper2)}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#efe5cf;font-family:"Noto Sans SC",sans-serif;font-weight:500}
+td.n,th.n{text-align:right;white-space:nowrap;font-family:"Noto Sans SC",sans-serif}
+.bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:13px}
+.bar .lb{width:218px;flex:none;color:var(--ink2)}
+.bar .tk{flex:1;height:16px;background:#ece2cc;position:relative}
+.bar .tk i{display:block;height:100%;background:var(--red)}
+.bar .tk i.b{background:var(--blue)}
+.bar .tk i.g{background:var(--gold)}
+.bar .vv{width:120px;flex:none;text-align:right;font-family:"Noto Sans SC",sans-serif;font-size:12px;color:var(--ink3)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
+.chip{background:var(--paper2);border:1px solid var(--line);padding:2px 9px;font-size:12.5px;color:var(--ink2);border-radius:2px}
+.chip b{color:var(--red);font-family:"Noto Sans SC",sans-serif;margin-left:4px;font-size:11.5px}
+.chip.big{font-size:15px;border-color:#b9a888}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.bar .lb{width:130px}}
+.muted{color:var(--ink3);font-size:12.5px}
+footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.timeline{display:flex;gap:2px;margin:8px 0 14px;height:22px}
+.timeline i{display:block;height:100%}
+.lg{font-size:12px;color:var(--ink3);display:flex;gap:16px;flex-wrap:wrap}
+.lg s{display:inline-block;width:10px;height:10px;margin-right:5px;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<p class="kicker">XIUXIAN-GUIDE × MANJU.DB · 数据读后报告</p>
+<h1>修仙短剧类型学</h1>
+<p class="dek">把红果短剧库里 76.5 万部过一遍：2.38 万部与「修仙」有关——它们到底在卖什么？</p>
+<p class="small">数据源：<code>D:\DeepSeek\AI漫剧数据库\data\manju.db</code>（detail 表 765,325 行，2026-12-25 只读）；播放量：openhongguo 于 2026-12-25 18:11–18:30 逐部刷新（在架 21,194 / 23,803，另 2,609 部已从红果下架、平台不再返回）；以下统计为关键词 + 标签规则分类，非平台官方分类；各条形图均按数值从高到低排列。</p>
+
+<div class="cards">
+  <div class="card"><b>765,325</b><span>全库 detail 条数</span></div>
+  <div class="card"><b>23,803</b><span>修仙相关（召回 3.1%）</span></div>
+  <div class="card"><b>93.2%</b><span>为 2026 年入库</span></div>
+  <div class="card"><b>52 / 68.8</b><span>中位 / 平均集数</span></div>
+  <div class="card"><b>152 字</b><span>平均简介长度</span></div>
+  <div class="card"><b>19.63 亿</b><span>总播放（12-25 快照）</span></div>
+</div>
+
+<div class="box">
+  <p><b>一句话结论：</b>红果的「修仙」不是一种修炼方法，而是<b>一部电梯</b>——起点几乎钉在最低一格（废柴、凡人、杂役、小师妹），终点钉在最高一格（仙帝、飞升、长生）。电梯门怎么开——<b>穿越（46.6%）、系统（34.3% 的标签命中率）、重生（10.0%）</b>——决定了它是哪一类；而电梯里的每一层长什么样（<b>宗门 37.2%、灵根 19.8%、秘境 12.0%</b>），是所有类别共享的公共设施。短剧不写电梯的每一级台阶，只写按钮——这就是这本书要补的那段。</p>
+</div>
+
+<h2>一、十类主类：谁在撑起盘子 <span class="en">TEN CLASSES</span></h2>
+<p class="muted">按「世界设定 / 卖点」给每条打一个主类（优先级 M1→M9 → 默认 M10，一条只归一类；区间与类别见文末口径）。</p>
+
+<div class="bar"><span class="lb">M6 系统·签到·直播·模拟</span><span class="tk"><i style="width:100.0%"></i></span><span class="vv">5,557 · 23.3%</span></div>
+<div class="bar"><span class="lb">M10 传统修仙界·宗门升级</span><span class="tk"><i style="width:99.3%"></i></span><span class="vv">5,519 · 23.2%</span></div>
+<div class="bar"><span class="lb">M3 都市·灵气复苏·全球修仙</span><span class="tk"><i class="b" style="width:57.6%"></i></span><span class="vv">3,199 · 13.4%</span></div>
+<div class="bar"><span class="lb">M5 女频·团宠·师徒</span><span class="tk"><i class="g" style="width:41.4%"></i></span><span class="vv">2,300 · 9.7%</span></div>
+<div class="bar"><span class="lb">M9 职业流·剑丹器符阵兽</span><span class="tk"><i style="width:37.1%"></i></span><span class="vv">2,061 · 8.7%</span></div>
+<div class="bar"><span class="lb">M4 穿书·游戏·快穿</span><span class="tk"><i style="width:27.6%"></i></span><span class="vv">1,533 · 6.4%</span></div>
+<div class="bar"><span class="lb">M8 重生·复仇·归来</span><span class="tk"><i style="width:25.9%"></i></span><span class="vv">1,440 · 6.0%</span></div>
+<div class="bar"><span class="lb">M2 末世·星际·赛博</span><span class="tk"><i style="width:18.5%"></i></span><span class="vv">1,028 · 4.3%</span></div>
+<div class="bar"><span class="lb">M7 空间·种田·家族</span><span class="tk"><i style="width:14.9%"></i></span><span class="vv">827 · 3.5%</span></div>
+<div class="bar"><span class="lb">M1 神话·洪荒·封神西游</span><span class="tk"><i style="width:6.1%"></i></span><span class="vv">339 · 1.4%</span></div>
+
+<div class="box blue">
+  <p><b>最反直觉的四组数：</b>① 第一大类是<b>系统流 M6</b>（5,557 部，23.3%），以 38 部险胜「什么标签都没命中」的传统修仙界 M10（5,519 部，23.2%）——<b>外挂已经比不写外挂更主流</b>；② 效率最高的大类是<b>都市·灵气复苏 M3</b>：13.4% 的部数拿走 <b>22.0%</b> 的播放（1.64 倍），均值 14.9 万 排十类第 2；而系统流 M6 的 23.3% 部数只换回 20.8% 播放（0.89 倍）——<b>系统是标配，不是卖点</b>；③ 女频（团宠 / 师徒 / 师妹）M5 2,300 部（9.7%）→ 11.6% 播放（1.2 倍），均值 10.6 万 排第 4；④ 神话·洪荒 M1 只有 339 部（1.4%）是最小类，均值 17.9 万 却排第 1（样本小，被《西游问道第一季》这类头部撑起）；空间·种田 M7 均值 6.1 万 全类最低（0.63 倍）。</p>
+</div>
+
+<div class="timeline"><i style="flex:22192;background:var(--red)"></i><i style="flex:1469;background:var(--gold)"></i><i style="flex:117;background:var(--blue)"></i><i style="flex:25;background:#c9bfae"></i></div><div class="lg"><span><s style="background:var(--red)"></s>2026 · 22,192</span><span><s style="background:var(--gold)"></s>2025 · 1,469</span><span><s style="background:var(--blue)"></s>2024 · 117</span><span><s style="background:#c9bfae"></s>2023 及更早 / 未知 · 25</span></div>
+
+<h2>二、播放量：钱堆在哪一类 <span class="en">PLAYS · 19.63 亿</span></h2>
+<p class="muted">21,194 部在架有播放量（覆盖 89.0%；另 2,609 部已从红果下架、平台不再返回，播放量不计入，但保留在部数与标签统计中）。单日快照，随平台变化。</p>
+
+<div class="cards">
+  <div class="card"><b>19.63 亿</b><span>播放合计</span></div>
+  <div class="card"><b>9.3 万</b><span>单部平均</span></div>
+  <div class="card"><b>1,043</b><span>单部中位</span></div>
+  <div class="card"><b>9</b><span>≥ 1,000 万播放</span></div>
+  <div class="card"><b>0</b><span>≥ 1 亿播放</span></div>
+</div>
+
+<div class="box">
+  <p><b>短剧是彩票，但中奖面比想象中宽：</b>前 10 部拿走全盘 <b>7.4%</b>，前 50 部 20.8%，前 100 部 <b>30.1%</b>，前 500 部 60.7%，前 1% 的剧（211 部）占 42.9%。而中位只有 <b>1,043</b> 播放——一半的修仙短剧不到一千次播放；<b>88% 的剧不到 10 万播放</b>（18,653 / 21,194），均值 9.3 万 全靠头部 420 部「千万级」（≥ 1,000 万）拉起来。最高一部是《灵葫仙缘：凡夫问道》（3563.7 万 播放，1000 集）。</p>
+</div>
+
+<h3>十类主类 × 播放量</h3>
+<table><thead><tr><th></th><th>主类</th><th class="n">部数</th><th class="n">部数占比</th><th class="n">播放合计</th><th class="n">播放份额</th><th class="n">单部均值</th><th class="n">中位播放</th><th class="n">≥ 千万</th><th>播放最高的一部</th></tr></thead><tbody><tr><td>M1</td><td>神话·洪荒·封神西游</td><td class="n">339</td><td class="n">1.4%</td><td class="n">5670.9 万</td><td class="n">2.9%</td><td class="n">17.9 万</td><td class="n">3,862</td><td class="n">0</td><td>西游问道第一季（682.0 万）</td></tr><tr><td>M2</td><td>末世·星际·赛博</td><td class="n">1,028</td><td class="n">4.3%</td><td class="n">6905.6 万</td><td class="n">3.5%</td><td class="n">7.7 万</td><td class="n">1,029</td><td class="n">0</td><td>遮天：第一季（867.0 万）</td></tr><tr><td>M3</td><td>都市·灵气复苏·全球修仙</td><td class="n">3,199</td><td class="n">13.4%</td><td class="n">4.31 亿</td><td class="n">22.0%</td><td class="n">14.9 万</td><td class="n">3,261</td><td class="n">1</td><td>家有佳人不对劲，她也来自异乡（2027.9 万）</td></tr><tr><td>M4</td><td>穿书·游戏·快穿</td><td class="n">1,533</td><td class="n">6.4%</td><td class="n">1.68 亿</td><td class="n">8.6%</td><td class="n">11.6 万</td><td class="n">3,442</td><td class="n">2</td><td>一颗凤凰蛋，助我扶摇上青云（1103.6 万）</td></tr><tr><td>M5</td><td>女频·团宠·师徒</td><td class="n">2,300</td><td class="n">9.7%</td><td class="n">2.29 亿</td><td class="n">11.6%</td><td class="n">10.6 万</td><td class="n">2,614</td><td class="n">1</td><td>糯糯下山，师兄们都慌了（1193.9 万）</td></tr><tr><td>M6</td><td>系统·签到·直播·模拟</td><td class="n">5,557</td><td class="n">23.3%</td><td class="n">4.08 亿</td><td class="n">20.8%</td><td class="n">8.0 万</td><td class="n">1,039</td><td class="n">1</td><td>风刀书生之九州共主（1359.8 万）</td></tr><tr><td>M7</td><td>空间·种田·家族</td><td class="n">827</td><td class="n">3.5%</td><td class="n">4372.1 万</td><td class="n">2.2%</td><td class="n">6.1 万</td><td class="n">1,034</td><td class="n">0</td><td>灵葫仙缘：凡夫问道第二季（355.9 万）</td></tr><tr><td>M8</td><td>重生·复仇·归来</td><td class="n">1,440</td><td class="n">6.0%</td><td class="n">8042.5 万</td><td class="n">4.1%</td><td class="n">6.4 万</td><td class="n">1,036</td><td class="n">0</td><td>修仙界第一小道姑（485.3 万）</td></tr><tr><td>M9</td><td>职业流·剑丹器符阵兽</td><td class="n">2,061</td><td class="n">8.7%</td><td class="n">1.49 亿</td><td class="n">7.6%</td><td class="n">8.2 万</td><td class="n">1,044</td><td class="n">2</td><td>谁让这个文盲修仙的（1187.5 万）</td></tr><tr><td>M10</td><td>传统修仙界·宗门升级</td><td class="n">5,519</td><td class="n">23.2%</td><td class="n">3.28 亿</td><td class="n">16.7%</td><td class="n">7.2 万</td><td class="n">1,029</td><td class="n">2</td><td>灵葫仙缘：凡夫问道（3563.7 万）</td></tr></tbody></table>
+
+<h3>播放份额（按主类）</h3>
+<div class="bar"><span class="lb">M3 都市·灵气复苏·全球修仙</span><span class="tk"><i class="b" style="width:100.0%"></i></span><span class="vv">22.0%</span></div>
+<div class="bar"><span class="lb">M6 系统·签到·直播·模拟</span><span class="tk"><i class="b" style="width:94.5%"></i></span><span class="vv">20.8%</span></div>
+<div class="bar"><span class="lb">M10 传统修仙界·宗门升级</span><span class="tk"><i class="b" style="width:75.9%"></i></span><span class="vv">16.7%</span></div>
+<div class="bar"><span class="lb">M5 女频·团宠·师徒</span><span class="tk"><i class="b" style="width:52.7%"></i></span><span class="vv">11.6%</span></div>
+<div class="bar"><span class="lb">M4 穿书·游戏·快穿</span><span class="tk"><i class="b" style="width:39.1%"></i></span><span class="vv">8.6%</span></div>
+<div class="bar"><span class="lb">M9 职业流·剑丹器符阵兽</span><span class="tk"><i class="b" style="width:34.5%"></i></span><span class="vv">7.6%</span></div>
+<div class="bar"><span class="lb">M8 重生·复仇·归来</span><span class="tk"><i class="b" style="width:18.6%"></i></span><span class="vv">4.1%</span></div>
+<div class="bar"><span class="lb">M2 末世·星际·赛博</span><span class="tk"><i class="b" style="width:15.9%"></i></span><span class="vv">3.5%</span></div>
+<div class="bar"><span class="lb">M1 神话·洪荒·封神西游</span><span class="tk"><i class="b" style="width:13.2%"></i></span><span class="vv">2.9%</span></div>
+<div class="bar"><span class="lb">M7 空间·种田·家族</span><span class="tk"><i class="b" style="width:10.0%"></i></span><span class="vv">2.2%</span></div>
+
+<div class="box blue">
+  <p><b>读出来的三件事：</b>① <b>都市·灵气复苏 M3 是效率之王</b>：13.4% 的部数拿走 22.0% 的播放（1.64 倍），均值 14.9 万 排十类第 2——「现代背景 + 修仙」是 2026 年最能打的组合，《家有佳人不对劲，她也来自异乡》（2027.9 万）就长在这里；② <b>系统流是体量最大、但不赚的</b>：5,557 部只换回 20.8% 的播放（0.89 倍），均值 8.0 万 低于全盘平均 9.3 万——系统是标配，不是卖点；③ <b>单部均值最高的是 神话·洪荒·封神西游（17.9 万，排第 1），最低的是 空间·种田·家族（6.1 万）</b>；女频 M5 均值 10.6 万 排第 4、份额 11.6% 高于部数份额 9.7%——稳，但不算爆。</p>
+</div>
+
+<h3>集数与播放：100 集是分水岭</h3>
+<table><thead><tr><th>集数段</th><th class="n">部数</th><th class="n">占比</th><th class="n">中位播放</th><th class="n">平均播放</th></tr></thead><tbody><tr><td>≤50 集</td><td class="n">11,718</td><td class="n">49.2%</td><td class="n">1,010</td><td class="n">5,063</td></tr><tr><td>51–100 集</td><td class="n">7,321</td><td class="n">30.8%</td><td class="n">2,335</td><td class="n">6.1 万</td></tr><tr><td>101–200 集</td><td class="n">3,966</td><td class="n">16.7%</td><td class="n">32,016</td><td class="n">21.8 万</td></tr><tr><td>201–400 集</td><td class="n">624</td><td class="n">2.6%</td><td class="n">151,160</td><td class="n">54.6 万</td></tr><tr><td>401–800 集</td><td class="n">125</td><td class="n">0.5%</td><td class="n">408,704</td><td class="n">117.5 万</td></tr><tr><td>800 集以上</td><td class="n">49</td><td class="n">0.2%</td><td class="n">1,098,568</td><td class="n">280.2 万</td></tr></tbody></table>
+<p class="muted">50 集以内占了近一半部数，中位播放只有约 1,010；跨过 100 集，中位播放跳到 32,016；400 集以上不过 174 部，中位 1,098,568。集数就是投流者的信心投票。</p>
+
+<h3>播放量 TOP 20</h3>
+<table><thead><tr><th>#</th><th>剧名</th><th>主类</th><th class="n">集数</th><th class="n">播放量</th><th class="n">追剧</th><th class="n">热度</th></tr></thead><tbody><tr><td>1</td><td>灵葫仙缘：凡夫问道</td><td>M10 传统修仙界·宗门升级</td><td class="n">1000</td><td class="n">35,636,778</td><td class="n">3,814,875</td><td class="n">60,159,066</td></tr><tr><td>2</td><td>家有佳人不对劲，她也来自异乡</td><td>M3 都市·灵气复苏·全球修仙</td><td class="n">573</td><td class="n">20,279,310</td><td class="n">906,214</td><td class="n">48,460,968</td></tr><tr><td>3</td><td>风刀书生之九州共主</td><td>M6 系统·签到·直播·模拟</td><td class="n">582</td><td class="n">13,598,248</td><td class="n">290,736</td><td class="n">45,414,660</td></tr><tr><td>4</td><td>糯糯下山，师兄们都慌了</td><td>M5 女频·团宠·师徒</td><td class="n">63</td><td class="n">11,938,575</td><td class="n">8,711,316</td><td class="n">46,384,122</td></tr><tr><td>5</td><td>谁让这个文盲修仙的</td><td>M9 职业流·剑丹器符阵兽</td><td class="n">144</td><td class="n">11,874,998</td><td class="n">7,794,870</td><td class="n">53,777,239</td></tr><tr><td>6</td><td>一颗凤凰蛋，助我扶摇上青云</td><td>M4 穿书·游戏·快穿</td><td class="n">300</td><td class="n">11,036,085</td><td class="n">347,080</td><td class="n">47,131,616</td></tr><tr><td>7</td><td>魔道圣心</td><td>M4 穿书·游戏·快穿</td><td class="n">172</td><td class="n">10,880,503</td><td class="n">347,348</td><td class="n">46,729,118</td></tr><tr><td>8</td><td>谁让这个文盲修仙的第八季</td><td>M10 传统修仙界·宗门升级</td><td class="n">176</td><td class="n">10,303,560</td><td class="n">1,569,428</td><td class="n">70,021,672</td></tr><tr><td>9</td><td>八十才修仙：圣女上门赐仙缘</td><td>M9 职业流·剑丹器符阵兽</td><td class="n">152</td><td class="n">10,249,021</td><td class="n">352,740</td><td class="n">50,090,673</td></tr><tr><td>10</td><td>这系统赋我长生，我熬死了所有人</td><td>M6 系统·签到·直播·模拟</td><td class="n">104</td><td class="n">9,909,023</td><td class="n">768,612</td><td class="n">43,822,811</td></tr><tr><td>11</td><td>仙界归来家人竟护了我十年肉身第一季</td><td>M3 都市·灵气复苏·全球修仙</td><td class="n">1000</td><td class="n">9,879,061</td><td class="n">1,780,401</td><td class="n">46,435,826</td></tr><tr><td>12</td><td>杂役修仙，从捡到黑珠开始</td><td>M10 传统修仙界·宗门升级</td><td class="n">113</td><td class="n">9,816,647</td><td class="n">227,119</td><td class="n">46,918,587</td></tr><tr><td>13</td><td>修仙小妖怪第一季</td><td>M10 传统修仙界·宗门升级</td><td class="n">94</td><td class="n">9,303,268</td><td class="n">2,273,727</td><td class="n">45,024,436</td></tr><tr><td>14</td><td>遮天：第一季</td><td>M2 末世·星际·赛博</td><td class="n">1000</td><td class="n">8,670,019</td><td class="n">606,518</td><td class="n">48,694,253</td></tr><tr><td>15</td><td>仙缘劫起：十年归尘</td><td>M3 都市·灵气复苏·全球修仙</td><td class="n">300</td><td class="n">8,609,785</td><td class="n">2,621,785</td><td class="n">44,790,577</td></tr><tr><td>16</td><td>仙缘劫起之红尘归来</td><td>M3 都市·灵气复苏·全球修仙</td><td class="n">160</td><td class="n">8,415,811</td><td class="n">584,633</td><td class="n">47,616,155</td></tr><tr><td>17</td><td>乱改功法：无灵根也能修仙第一季</td><td>M10 传统修仙界·宗门升级</td><td class="n">533</td><td class="n">8,253,438</td><td class="n">601,013</td><td class="n">44,081,644</td></tr><tr><td>18</td><td>皓首问道之百岁登仙路</td><td>M10 传统修仙界·宗门升级</td><td class="n">513</td><td class="n">8,247,886</td><td class="n">2,173,009</td><td class="n">44,493,397</td></tr><tr><td>19</td><td>无头仙</td><td>M10 传统修仙界·宗门升级</td><td class="n">99</td><td class="n">7,555,865</td><td class="n">502,913</td><td class="n">47,558,627</td></tr><tr><td>20</td><td>修仙满级回现代，我让全家横着走了</td><td>M3 都市·灵气复苏·全球修仙</td><td class="n">1000</td><td class="n">7,542,267</td><td class="n">658,060</td><td class="n">45,635,914</td></tr></tbody></table>
+
+<h3>观看数量是怎么更新的：一次对账</h3>
+<div class="box">
+  <p><b>逐部刷新：</b>23,803 部全部走 openhongguo 的 <code>PC.fetch</code>（<code>play_count</code> / <code>heat</code> / <code>follow_count</code>），12-25 18:11–18:30 完成，在架可读 21,194 部（89.0%）；其余 <b>2,609 部（11.0%）ohg 返回「no data in response」＝该 sid 已从红果下架</b>——平台不再返回，不补估、不写回原库，但也<b>不从统计里删掉</b>。结果存 <code>修仙短剧_播放量_2026-12-25.json</code>。</p>
+  <p><b>和库里旧值对账：</b>2026-12-25 01:xx 那批（7,923 部）与今天几乎一致（合计 -1.1%，中位变化 0%）；2026-10-24 那批（6,957 部）中，2,273 部低于旧值、368 部高于旧值，合计 -56.9%——旧批次疑有重复计数或口径变化，<b>不能拿旧值当增长基线</b>；本报告所有播放量统一采用 12-25 新快照。</p>
+  <p><b>补齐缺口：</b>库里原本没有播放量记录的 <b>6,405 部</b>（其中 6,352 部是 2026 年 10 月后上线的新剧），本次补到 6,314 部、合计 <b>13.27 亿</b>（占全盘 67.6%），最高一部是《灵葫仙缘：凡夫问道》（3563.7 万）。<b>旧库的播放榜如果不刷新，会整段漏掉今年最后两个月的新头部</b>——TOP 20 里有 15 部来自这批「库里原本没有播放量」的新剧。</p>
+</div>
+
+<h3>那 2,609 部「已下架」的剧：访问不到 ≠ 不存在</h3>
+<p class="muted">红果只是发行平台之一：同一部短剧下架后，还可能在其它平台上架、被搬运、被合集收录。所以下架只影响「播放量」这一列，不影响「它存在过、它是什么类型」。</p>
+<table><thead><tr><th>维度</th><th>已下架 · 2,609 部</th><th>在架 · 21,194 部</th></tr></thead><tbody><tr><td>占 23,803 部</td><td>11.0%</td><td>89.0%</td></tr><tr><td>集数中位 / 平均</td><td>20 / 23.2</td><td>60 / 74.4</td></tr><tr><td>2026-05-31 前上线</td><td>94.3%</td><td>—</td></tr><tr><td>主类 M10 传统修仙</td><td>36.0%</td><td>21.6%</td></tr><tr><td>主类 M6 系统流</td><td>17.8%</td><td>24.0%</td></tr><tr><td>主类 M4 穿书 · 快穿</td><td>3.3%</td><td>6.8%</td></tr><tr><td>来路：穿越系（多标签）</td><td>36.7%</td><td>47.9%</td></tr><tr><td>来路：无穿越 / 重生 / 归来标记</td><td>53.1%</td><td>39.8%</td></tr><tr><td>标签含「系统」</td><td>15.7%</td><td>31.3%</td></tr><tr><td>标签含「修仙问道」</td><td>1.3%</td><td>18.7%</td></tr><tr><td>旧快照（10-24）残留播放量</td><td>2,518 部（96.5%）· 合计 1775.6 万 · 中位 1,003</td><td>以 12-25 新快照为准</td></tr></tbody></table>
+<div class="box blue">
+  <p><b>下架群里多的是「老、短、传统修仙」：</b>这 2,609 部集中在 758–763 号段（2,444 部，93.7%），94.3% 在 2026 年 5 月底前上线，集数中位只有 20 集（在架剧 60 集）——是红果早期上架的短集修仙剧。10-24 旧快照里还有 2,518 部（96.5%）留着播放量，合计 1775.6 万、中位 1,003，其中 4 部超过百万，最高 《都市修仙，从练气境开始无敌》452.3 万、《我的师兄全是修仙界大佬》324.6 万、《修仙三万年,你让我当万人嫌女配角》289.7 万——<b>它们曾上架、曾有量，后来被平台清退</b>。</p>
+  <p><b>题材上：</b>主类以 M10 传统修仙（36.0%，在架剧 21.6%）和「无穿越 / 重生 / 归来标记」的原住民（53.1%）为主；穿越系下架 957 部（36.7%）绝对数不少，但占比低于在架剧（47.9%），系统（15.7% vs 31.3%）、穿书（3.3% vs 6.8%）也偏低——<b>「下架偏爱穿越修仙」在这批快照上不成立</b>，被清退更多的是早期短集的传统修仙剧（也提醒一点：下架群里的穿越系是被「少算」的一方，全盘穿越占比只会被低估）。</p>
+  <p><b>处理口径：</b>播放量均值 / 中位 / 份额只按在架的 21,194 部算（不补估、不拿旧值顶替）；部数、主类、来路、金手指、身份、路数、境界词、标题词等一切计数与占比仍按 <b>23,803 部</b>算——标题里的「2.38 万部」就是这 2.38 万部。跨平台口径（其它平台的播放量）留待下一版。</p>
+</div>
+
+<h2>三、谁在修仙：来路 <span class="en">ORIGIN · 多标签</span></h2>
+<p class="muted">按全部 23,803 部计（含已下架的 2,609 部）；一条可命中多个标签（例如「穿越 + 穿书」），合计可大于 100%。</p>
+<div class="bar"><span class="lb">穿越（含魂穿/身穿/穿成）</span><span class="tk"><i style="width:100.0%"></i></span><span class="vv">11,103 · 46.6%</span></div>
+<div class="bar"><span class="lb">原住民（无穿/重/穿书/归来标记）</span><span class="tk"><i class="b" style="width:88.4%"></i></span><span class="vv">9,814 · 41.2%</span></div>
+<div class="bar"><span class="lb">重生 / 转世</span><span class="tk"><i style="width:21.5%"></i></span><span class="vv">2,385 · 10.0%</span></div>
+<div class="bar"><span class="lb">修仙归来 / 重返人间</span><span class="tk"><i class="g" style="width:18.9%"></i></span><span class="vv">2,103 · 8.8%</span></div>
+<div class="bar"><span class="lb">穿书 / 穿剧 / 穿游戏</span><span class="tk"><i class="g" style="width:12.0%"></i></span><span class="vv">1,333 · 5.6%</span></div>
+<div class="box blue">
+  <p><b>穿越是水，不是类型。</b>46.6% 的修仙短剧带「穿越 / 魂穿 / 身穿 / 穿成」字样（11,103 部），拿走 45.6% 的播放；原住民（无穿、无重、无穿书、无归来标记）也有 41.2%（9,814 部），占 40.3% 的播放、均值 9.4 万——<b>不穿越也能活，穿越并不自带溢价</b>。</p>
+  <p>真正有溢价的是<b>修仙归来</b>：2,103 部（8.8%）拿走 15.4% 的播放、均值 15.4 万、中位 4,389——都是四类里最高，《仙缘劫起：十年归尘》《仙界归来家人竟护了我十年肉身》是它的头牌；<b>穿书 / 穿游戏</b> 1,333 部（5.6%）→ 7.1% 播放，是女频与「炮灰自救」的入口；<b>重生</b> 2,385 部（10.0%）→ 只 6.9% 的播放，是复仇剧的发动机，不是爆款制造机。</p>
+</div>
+
+<h2>四、外挂：金手指词频 <span class="en">CHEATS · 多标签</span></h2>
+<div class="bar"><span class="lb">系统</span><span class="tk"><i class="b" style="width:100.0%"></i></span><span class="vv">8,158 · 34.3%</span></div>
+<div class="bar"><span class="lb">传承 / 血脉 / 体质</span><span class="tk"><i style="width:47.5%"></i></span><span class="vv">3,879 · 16.3%</span></div>
+<div class="bar"><span class="lb">先知 / 剧本</span><span class="tk"><i style="width:31.8%"></i></span><span class="vv">2,596 · 10.9%</span></div>
+<div class="bar"><span class="lb">气运 / 天命</span><span class="tk"><i style="width:16.1%"></i></span><span class="vv">1,313 · 5.5%</span></div>
+<div class="bar"><span class="lb">现代知识 / 科技</span><span class="tk"><i style="width:16.0%"></i></span><span class="vv">1,308 · 5.5%</span></div>
+<div class="bar"><span class="lb">空间 / 灵田 / 灵泉</span><span class="tk"><i style="width:14.2%"></i></span><span class="vv">1,160 · 4.9%</span></div>
+<div class="bar"><span class="lb">随身老爷爷 / 残魂 / 戒指</span><span class="tk"><i style="width:7.5%"></i></span><span class="vv">609 · 2.6%</span></div>
+<div class="bar"><span class="lb">直播</span><span class="tk"><i style="width:3.6%"></i></span><span class="vv">295 · 1.2%</span></div>
+<div class="bar"><span class="lb">签到</span><span class="tk"><i style="width:2.8%"></i></span><span class="vv">230 · 1.0%</span></div>
+<div class="bar"><span class="lb">抽奖 / 抽卡</span><span class="tk"><i style="width:1.4%"></i></span><span class="vv">111 · 0.5%</span></div>
+<div class="bar"><span class="lb">模拟器</span><span class="tk"><i style="width:1.0%"></i></span><span class="vv">81 · 0.3%</span></div>
+<div class="box">
+  <p><b>系统是默认配置，不是溢价：</b>「系统」命中 8,158 部（34.3%）——每三部修仙短剧就有一部开口「叮」。带系统的剧拿走 35.1% 的播放、中位 1,044；不带系统的是 15,645 部、64.9% 播放、中位 1,043、均值 9.3 万——<b>带与不带几乎一模一样</b>：系统已经变成了标配。没系统的那六成半，靠「传承 / 血脉 / 体质」（3,879 部，16.3%）和「先知 / 剧本」（2,596 部，10.9%）顶上。</p>
+  <p>书里 7.5 单列的「新外挂」在数据里都还很小：直播 295 部、签到 230 部、抽奖 / 抽卡 111 部、模拟器 81 部、商城 64 部、聊天群 33 部——<b>它们是被写出来的新花样，还没变成红海</b>；其中抽奖 / 抽卡（中位 4,432）与模拟器（中位 4,272）的中位播放反而高。空间 / 灵田 / 灵泉 1,160 部（中位 3,729）、随身老爷爷 / 残魂 / 戒指 609 部，是老派外挂的最后阵地。</p>
+</div>
+
+<h2>五、起手身份：从哪一格开始爬 <span class="en">STARTING POSITION · 多标签</span></h2>
+<div class="bar"><span class="lb">废柴 / 废灵根</span><span class="tk"><i class="b" style="width:100.0%"></i></span><span class="vv">3,761 · 15.8%</span></div>
+<div class="bar"><span class="lb">凡人 / 无灵根</span><span class="tk"><i class="b" style="width:74.0%"></i></span><span class="vv">2,783 · 11.7%</span></div>
+<div class="bar"><span class="lb">天才</span><span class="tk"><i style="width:67.2%"></i></span><span class="vv">2,526 · 10.6%</span></div>
+<div class="bar"><span class="lb">杂役 / 扫地</span><span class="tk"><i class="b" style="width:65.9%"></i></span><span class="vv">2,479 · 10.4%</span></div>
+<div class="bar"><span class="lb">反派 / 炮灰 / 女配</span><span class="tk"><i style="width:64.6%"></i></span><span class="vv">2,429 · 10.2%</span></div>
+<div class="bar"><span class="lb">仙尊 / 仙帝 / 仙王</span><span class="tk"><i style="width:56.3%"></i></span><span class="vv">2,116 · 8.9%</span></div>
+<div class="bar"><span class="lb">师尊 / 师父</span><span class="tk"><i style="width:52.8%"></i></span><span class="vv">1,987 · 8.3%</span></div>
+<div class="bar"><span class="lb">师兄 / 大师兄</span><span class="tk"><i style="width:44.4%"></i></span><span class="vv">1,669 · 7.0%</span></div>
+<div class="bar"><span class="lb">掌门 / 宗主</span><span class="tk"><i style="width:43.2%"></i></span><span class="vv">1,624 · 6.8%</span></div>
+<div class="bar"><span class="lb">小师妹 / 师妹</span><span class="tk"><i style="width:35.2%"></i></span><span class="vv">1,322 · 5.6%</span></div>
+<div class="bar"><span class="lb">外门弟子</span><span class="tk"><i style="width:35.1%"></i></span><span class="vv">1,321 · 5.5%</span></div>
+<div class="bar"><span class="lb">师姐</span><span class="tk"><i style="width:30.6%"></i></span><span class="vv">1,149 · 4.8%</span></div>
+<div class="bar"><span class="lb">魔尊 / 魔主</span><span class="tk"><i style="width:29.0%"></i></span><span class="vv">1,089 · 4.6%</span></div>
+<div class="bar"><span class="lb">老祖 / 师祖</span><span class="tk"><i style="width:25.4%"></i></span><span class="vv">956 · 4.0%</span></div>
+<div class="bar"><span class="lb">圣女 / 圣子</span><span class="tk"><i style="width:25.2%"></i></span><span class="vv">947 · 4.0%</span></div>
+<div class="bar"><span class="lb">公主 / 千金</span><span class="tk"><i style="width:17.9%"></i></span><span class="vv">674 · 2.8%</span></div>
+<div class="box blue">
+  <p><b>低开是默认写法，高开是变奏。</b>带低开身份（废柴 / 凡人 / 杂役 / 外门 / 散修 / 弃子 / 赘婿）的 8,747 部（36.7%），拿走 29.8% 的播放、中位 1,034；带高开身份（仙尊 / 仙帝 / 魔尊 / 老祖 / 掌门 / 女帝）的 5,673 部（23.8%），22.7% 播放、中位 1,041；两者都带的 2,003 部——那就是「满级大佬装菜鸟」。<b>低开数量最多（1.5 倍于高开），但换算成播放并不占优</b>。</p>
+  <p><b>真正的「中位爆款机」是女频向身份：</b>公主 / 千金 中位 5,112、反派 / 炮灰 / 女配 3,444（2,429 部）、女帝 3,184、小师妹 2,074——都是全盘中位 1,043 的 2–5 倍；而<b>废柴 1,031、凡人 1,040、杂役 1,037、仙尊 1,043</b>全部贴着中位线。<b>写修仙，男人看起手有多低；写女频，观众看身份有多具体。</b></p>
+</div>
+
+<h2>六、宗门解剖：修仙界的社会结构 <span class="en">SECT ANATOMY</span></h2>
+<p class="muted">简介 + 片名 + 标签中出现的词频（占 23,803 部的比例）：</p>
+<div class="bar"><span class="lb">仙界</span><span class="tk"><i style="width:100.0%"></i></span><span class="vv">8,807 · 37.0%</span></div>
+<div class="bar"><span class="lb">宗门</span><span class="tk"><i style="width:84.4%"></i></span><span class="vv">7,433 · 31.2%</span></div>
+<div class="bar"><span class="lb">秘境</span><span class="tk"><i style="width:29.1%"></i></span><span class="vv">2,560 · 10.8%</span></div>
+<div class="bar"><span class="lb">功法</span><span class="tk"><i style="width:25.4%"></i></span><span class="vv">2,239 · 9.4%</span></div>
+<div class="bar"><span class="lb">杂役</span><span class="tk"><i class="b" style="width:25.1%"></i></span><span class="vv">2,208 · 9.3%</span></div>
+<div class="bar"><span class="lb">师兄</span><span class="tk"><i style="width:19.0%"></i></span><span class="vv">1,669 · 7.0%</span></div>
+<div class="bar"><span class="lb">仙门</span><span class="tk"><i style="width:18.4%"></i></span><span class="vv">1,622 · 6.8%</span></div>
+<div class="bar"><span class="lb">长老</span><span class="tk"><i style="width:17.4%"></i></span><span class="vv">1,532 · 6.4%</span></div>
+<div class="bar"><span class="lb">师妹</span><span class="tk"><i style="width:15.0%"></i></span><span class="vv">1,322 · 5.6%</span></div>
+<div class="bar"><span class="lb">外门</span><span class="tk"><i class="b" style="width:15.0%"></i></span><span class="vv">1,321 · 5.5%</span></div>
+<div class="bar"><span class="lb">师姐</span><span class="tk"><i style="width:13.0%"></i></span><span class="vv">1,149 · 4.8%</span></div>
+<div class="bar"><span class="lb">家族</span><span class="tk"><i style="width:12.8%"></i></span><span class="vv">1,129 · 4.7%</span></div>
+<div class="bar"><span class="lb">灵石</span><span class="tk"><i style="width:12.7%"></i></span><span class="vv">1,116 · 4.7%</span></div>
+<div class="bar"><span class="lb">师尊</span><span class="tk"><i style="width:12.5%"></i></span><span class="vv">1,101 · 4.6%</span></div>
+<div class="bar"><span class="lb">大比</span><span class="tk"><i style="width:11.9%"></i></span><span class="vv">1,049 · 4.4%</span></div>
+<div class="bar"><span class="lb">宗主</span><span class="tk"><i style="width:11.8%"></i></span><span class="vv">1,042 · 4.4%</span></div>
+<div class="bar"><span class="lb">丹药</span><span class="tk"><i style="width:10.5%"></i></span><span class="vv">924 · 3.9%</span></div>
+<div class="bar"><span class="lb">仙尊</span><span class="tk"><i style="width:10.2%"></i></span><span class="vv">902 · 3.8%</span></div>
+<div class="box">
+  <p><b>倒金字塔：</b>杂役 2,208 → 外门 1,321 → 内门 548 → 真传 64。<b>越低的位置被写得越多，每往上一格数量接近腰斩</b>——观众要看的不是「真传弟子怎么修炼」，是「扫地的人怎么被看见」。</p>
+  <p><b>短剧不写的那一页：</b>「贡献点」只出现 14 次、「任务堂」2 次、「坊市」185 次、「洞府」171 次、「拍卖」102 次。「仙界」8,807 次高居第一——<b>所有人都在喊顶层，没人写中间的日常</b>。3.3 宗门日常、4.3 坊市拍卖、4.2 洞府灵脉，正是留给这本书的空位。</p>
+</div>
+
+<h2>七、修行路数：剑、丹、器、符、阵、兽 <span class="en">PATHS · 多标签</span></h2>
+<div class="bar"><span class="lb">剑修（剑仙/剑宗/御剑）</span><span class="tk"><i class="b" style="width:100.0%"></i></span><span class="vv">2,945 · 12.4%</span></div>
+<div class="bar"><span class="lb">丹道（炼丹/丹师/丹方）</span><span class="tk"><i style="width:78.0%"></i></span><span class="vv">2,296 · 9.6%</span></div>
+<div class="bar"><span class="lb">器道（炼器/法宝）</span><span class="tk"><i style="width:57.1%"></i></span><span class="vv">1,683 · 7.1%</span></div>
+<div class="bar"><span class="lb">魔修（魔道/魔宗）</span><span class="tk"><i style="width:55.6%"></i></span><span class="vv">1,638 · 6.9%</span></div>
+<div class="bar"><span class="lb">御兽（灵兽/灵宠）</span><span class="tk"><i style="width:40.5%"></i></span><span class="vv">1,194 · 5.0%</span></div>
+<div class="bar"><span class="lb">阵道（阵师/阵法）</span><span class="tk"><i class="g" style="width:27.8%"></i></span><span class="vv">820 · 3.4%</span></div>
+<div class="bar"><span class="lb">妖修（妖族/化形）</span><span class="tk"><i style="width:21.6%"></i></span><span class="vv">637 · 2.7%</span></div>
+<div class="bar"><span class="lb">医（医修/医术/神医）</span><span class="tk"><i style="width:15.7%"></i></span><span class="vv">462 · 1.9%</span></div>
+<div class="bar"><span class="lb">体修（炼体/武修）</span><span class="tk"><i class="g" style="width:13.9%"></i></span><span class="vv">408 · 1.7%</span></div>
+<div class="bar"><span class="lb">符道（符箓/符师）</span><span class="tk"><i class="g" style="width:13.8%"></i></span><span class="vv">407 · 1.7%</span></div>
+<div class="bar"><span class="lb">蛊（蛊虫/蛊师）</span><span class="tk"><i style="width:6.3%"></i></span><span class="vv">185 · 0.8%</span></div>
+<div class="bar"><span class="lb">儒 / 文道（诗词/读书）</span><span class="tk"><i style="width:3.5%"></i></span><span class="vv">102 · 0.4%</span></div>
+<div class="bar"><span class="lb">佛修（佛门/金身）</span><span class="tk"><i class="g" style="width:3.2%"></i></span><span class="vv">94 · 0.4%</span></div>
+<div class="bar"><span class="lb">音修（琴/乐）</span><span class="tk"><i style="width:3.2%"></i></span><span class="vv">94 · 0.4%</span></div>
+<div class="bar"><span class="lb">毒（毒修/毒师）</span><span class="tk"><i style="width:3.1%"></i></span><span class="vv">92 · 0.4%</span></div>
+<div class="bar"><span class="lb">鬼修（鬼道/阴兵）</span><span class="tk"><i class="g" style="width:1.9%"></i></span><span class="vv">56 · 0.2%</span></div>
+<div class="box blue">
+  <p><b>剑修一家独大：</b>剑修（剑仙/剑宗/御剑） 2,945 部（12.4%）——每八个修仙故事就有一个在写剑；丹道 2,296 是第二通用语言，器道 1,683、魔修 1,638、御兽 1,194 紧随其后。</p>
+  <p><b>「阵」是打架手段，不是职业：</b>阵道命中 820 部，但「阵师」只 9 部、「阵法师」15 部；符道 407 部、「符师」37 部、「符修」29 部；体修 408 部、「体修」二字出现在 96 部；佛修 94 部（「佛修」5 部）、鬼修 56 部。书里 5.4、5.5 把符箓、阵法、体修、佛修、鬼修单列，在这份数据里就是「稀缺职业清单」。</p>
+  <p><b>而且冷门手艺的中位播放更高：</b>符道 4,737、医 3,412、体修 2,933、器道 2,616、御兽 2,450，全部高于剑修的 1,044——不拥挤，但点开的人不少（样本小、且是单日快照，只作参考）。</p>
+</div>
+
+<h2>八、境界词频：喊顶不喊底 <span class="en">REALMS</span></h2>
+<div class="bar"><span class="lb">灵根</span><span class="tk"><i style="width:100.0%"></i></span><span class="vv">4,717</span></div>
+<div class="bar"><span class="lb">天道</span><span class="tk"><i style="width:37.1%"></i></span><span class="vv">1,750</span></div>
+<div class="bar"><span class="lb">飞升</span><span class="tk"><i style="width:29.8%"></i></span><span class="vv">1,407</span></div>
+<div class="bar"><span class="lb">长生</span><span class="tk"><i style="width:29.0%"></i></span><span class="vv">1,369</span></div>
+<div class="bar"><span class="lb">大道</span><span class="tk"><i style="width:27.9%"></i></span><span class="vv">1,317</span></div>
+<div class="bar"><span class="lb">筑基</span><span class="tk"><i style="width:27.0%"></i></span><span class="vv">1,272</span></div>
+<div class="bar"><span class="lb">炼气</span><span class="tk"><i style="width:20.8%"></i></span><span class="vv">983</span></div>
+<div class="bar"><span class="lb">渡劫</span><span class="tk"><i style="width:20.7%"></i></span><span class="vv">977</span></div>
+<div class="bar"><span class="lb">金丹</span><span class="tk"><i style="width:20.7%"></i></span><span class="vv">975</span></div>
+<div class="bar"><span class="lb">仙尊</span><span class="tk"><i style="width:19.1%"></i></span><span class="vv">902</span></div>
+<div class="bar"><span class="lb">混沌</span><span class="tk"><i style="width:17.2%"></i></span><span class="vv">813</span></div>
+<div class="bar"><span class="lb">元婴</span><span class="tk"><i style="width:15.4%"></i></span><span class="vv">727</span></div>
+<div class="bar"><span class="lb">气运</span><span class="tk"><i style="width:13.1%"></i></span><span class="vv">619</span></div>
+<div class="bar"><span class="lb">化神</span><span class="tk"><i style="width:10.5%"></i></span><span class="vv">496</span></div>
+<div class="bar"><span class="lb">仙帝</span><span class="tk"><i style="width:9.1%"></i></span><span class="vv">429</span></div>
+<div class="bar"><span class="lb">练气</span><span class="tk"><i style="width:8.7%"></i></span><span class="vv">411</span></div>
+<div class="bar"><span class="lb">五灵根</span><span class="tk"><i style="width:8.5%"></i></span><span class="vv">399</span></div>
+<div class="bar"><span class="lb">寿元</span><span class="tk"><i style="width:8.0%"></i></span><span class="vv">376</span></div>
+<div class="bar"><span class="lb">法则</span><span class="tk"><i style="width:7.6%"></i></span><span class="vv">358</span></div>
+<div class="bar"><span class="lb">道心</span><span class="tk"><i style="width:7.5%"></i></span><span class="vv">352</span></div>
+<div class="box">
+  <p><b>唯一的底层词是「灵根」：</b>4,717 次（19.8%），是修仙世界真正的入场券；<b>被喊得最多的是顶端的字</b>：飞升 1,407、长生 1,369、仙尊 902、仙帝 429、天道 1,750、大道 1,317。</p>
+  <p><b>中段阶梯几乎没人写：</b>炼虚 30、合体 61、大乘 198、金仙 38、大罗金仙 19、真仙 162、仙王 85、仙君 76——全部加起来还不到「飞升」的一半；而低段 炼气 983、练气 411、筑基 1272、金丹 975、元婴 727、化神 496 合计 4,864 次，是短剧最爱喊的战斗段位。<b>炼虚 30 次、合体 61 次</b>，在 2.38 万部里近乎哑火：短剧的进度条是「炼气 → 筑基 → 金丹 → 元婴 → 化神 → 飞升」，中间那段细的，正是 2.1 境界表要替读者补上的。</p>
+</div>
+
+<h2>九、标题里喊出来的话 <span class="en">TITLES</span></h2>
+<p class="muted">从 23,803 个剧名里数出的高频词（括号为出现次数，n ≥ 100）：</p>
+<div class="chips">
+<span class="chip big">仙<b>10,457</b></span>
+<span class="chip big">修仙<b>6,611</b></span>
+<span class="chip big">仙界<b>1,909</b></span>
+<span class="chip big">剑<b>997</b></span>
+<span class="chip big">系统<b>762</b></span>
+<span class="chip big">我在<b>745</b></span>
+<span class="chip big">我靠<b>743</b></span>
+<span class="chip big">仙途<b>714</b></span>
+<span class="chip big">宗门<b>673</b></span>
+<span class="chip big">师妹<b>631</b></span>
+<span class="chip big">凡人<b>580</b></span>
+<span class="chip big">灵根<b>532</b></span>
+<span class="chip big">无敌<b>502</b></span>
+<span class="chip big">穿越<b>484</b></span>
+<span class="chip big">开局<b>422</b></span>
+<span class="chip big">归来<b>400</b></span>
+<span class="chip big">长生<b>387</b></span>
+<span class="chip big">丹<b>384</b></span>
+<span class="chip big">废柴<b>349</b></span>
+<span class="chip big">仙尊<b>335</b></span>
+<span class="chip big">仙门<b>319</b></span>
+<span class="chip big">兽<b>308</b></span>
+<span class="chip">问道<b>289</b></span>
+<span class="chip">师尊<b>281</b></span>
+<span class="chip">老祖<b>280</b></span>
+<span class="chip">都市<b>274</b></span>
+<span class="chip">逆袭<b>274</b></span>
+<span class="chip">重生<b>271</b></span>
+<span class="chip">苟<b>261</b></span>
+<span class="chip">杂役<b>257</b></span>
+<span class="chip">天道<b>243</b></span>
+<span class="chip">女帝<b>240</b></span>
+<span class="chip">反派<b>233</b></span>
+<span class="chip">师兄<b>226</b></span>
+<span class="chip">团宠<b>224</b></span>
+<span class="chip">飞升<b>213</b></span>
+<span class="chip">修真<b>173</b></span>
+<span class="chip">仙帝<b>169</b></span>
+<span class="chip">下山<b>167</b></span>
+<span class="chip">魔尊<b>166</b></span>
+<span class="chip">师姐<b>156</b></span>
+<span class="chip">穿书<b>151</b></span>
+<span class="chip">炮灰<b>128</b></span>
+<span class="chip">符<b>122</b></span>
+<span class="chip">现代<b>116</b></span>
+<span class="chip">封神<b>116</b></span>
+<span class="chip">女配<b>114</b></span>
+<span class="chip">剑仙<b>112</b></span>
+<span class="chip">仙子<b>106</b></span>
+<span class="chip">末世<b>103</b></span>
+<span class="chip">游戏<b>103</b></span>
+<span class="chip">少年<b>101</b></span>
+<span class="chip">混沌<b>101</b></span>
+</div>
+<div class="box">
+  <p><b>标题的句法：</b>三段拼起来——<b>「我在 / 我靠 / 开局」+ 数字或反差（苟、摆烂、无敌、杂役、废柴、团宠） + 「修仙 / 仙 / 剑 / 丹 / 宗门」</b>。身份钩子主打<b>师妹 631、师尊 281、老祖 280、女帝 240、反派 233、团宠 224、炮灰 128</b>；姿态钩子是<b>下山 167、归来 400、开局 422、苟 261、逆袭 274</b>。带「第 N 季」的标题有 2,495 条（第一季 813、第二季 818、第三季 293）——系列化是常态。</p>
+</div>
+
+<h2>十、十三种可复用剧本公式 <span class="en">FORMULAS</span></h2>
+<p class="muted">从十类主类与多标签交叉里归纳出来的 13 个套路骨架，每一条都指向《修仙指南》的一节；节号按第 0.1 版骨架本的目录。</p>
+<table><thead><tr><th>编号</th><th>类型</th><th>一句公式</th><th>对应《修仙指南》哪几节</th></tr></thead><tbody><tr><td>T1</td><td>废柴穿越 · 系统流</td><td>现代人穿成五灵根废柴／外门杂役 → 被退婚、被踩 → 绑定系统 → 宗门大比打脸 → 秘境夺宝 → 飞升</td><td>1.5 你的开局身份 · 7.1 系统 · 3.4 宗门大比</td></tr><tr><td>T2</td><td>杂役凡人 · 苟道流</td><td>无灵根凡人入宗 → 扫地、被欺 → 坠崖得残魂／灵田 → 藏拙发育 → 一鸣惊人</td><td>1.3 灵根 · 3.1 宗门是公司 · 7.6 无金手指</td></tr><tr><td>T3</td><td>直播 / 模拟器 / 聊天群 · 新外挂</td><td>觉醒直播修仙系统／模拟器／万界聊天群 → 观众打赏／每日模拟 → 别人苦修他开挂 → 掉马甲</td><td>7.1 系统 · 7.5 模拟器、聊天群与直播</td></tr><tr><td>T4</td><td>女频团宠 · 小师妹</td><td>穿成炮灰／被捡回宗门 → 师兄师姐师尊全宠 → 奶团、福星、团宠 → 反派来犯被全宗团灭</td><td>8.5 女频修仙 · 8.6 萌宝与团宠 · 8.1 师尊、师姐与师妹</td></tr><tr><td>T5</td><td>女频穿书 · 炮灰自救</td><td>穿进修仙小说 → 知道剧情与死法 → 抱大腿或抢机缘 → 原女主翻车 → 改写命运</td><td>1.2 怎么到修仙界 · 8.4 反派图鉴 · 8.5 女频修仙</td></tr><tr><td>T6</td><td>师尊师徒 · 护短流</td><td>拜师／收徒 → 徒弟个个是大佬（或师尊是隐藏大佬）→ 师门日常互坑 → 一句「且看为师」打回去</td><td>3.2 拜师 · 8.1 师尊、师姐与师妹</td></tr><tr><td>T7</td><td>修仙归来 · 都市隐藏大佬</td><td>修仙千年归来 → 家人被欺／女儿被欺 → 隐藏身份当司机、当同学 → 一巴掌拍碎反派 → 豪门跪服</td><td>9.2 修仙归来 · 9.1 都市修仙与灵气复苏</td></tr><tr><td>T8</td><td>都市灵气复苏 · 全球修仙</td><td>蓝星灵气复苏／武考来临 → 全球进入修仙时代 → 官方组织、宗门抢人 → 我靠系统／传承抢先一步</td><td>9.1 都市修仙与灵气复苏 · 9.3 修仙界的凡人 · 9.5 双界往返</td></tr><tr><td>T9</td><td>末世废土 · 赛博修仙</td><td>末世／废土／星际 → 异能、丧尸、机甲横行 → 我拿修仙功法当外挂 → 建基地、护人心</td><td>6.4 妖兽、魔修与天灾 · 9.1 都市修仙与灵气复苏</td></tr><tr><td>T10</td><td>剑修丹修 · 手艺流</td><td>剑宗弟子／丹房杂役 → 本命飞剑、丹炉、符笔 → 以一门手艺入道 → 别人拼境界我拼专业</td><td>5.1 炼丹 · 5.3 炼器与法宝 · 5.4 符箓与阵法 · 5.5 修行路数</td></tr><tr><td>T11</td><td>重生复仇 · 道侣背刺</td><td>前世被师尊、师兄或道侣所害 → 重生回关键日 → 先知先觉 → 退婚、断亲、抢机缘 → 杀伐果断</td><td>7.3 重生与先知 · 6.6 渡劫、陨落与重生 · 8.2 道侣与双修</td></tr><tr><td>T12</td><td>空间种田 · 修仙家族</td><td>得到灵田／随身空间 → 种灵草、催熟灵药 → 灵植师、丹师 → 养家族、养宗门 → 一人养出一界</td><td>7.4 空间与种田 · 4.5 灵田、灵植与灵兽 · 8.3 家族与血脉</td></tr><tr><td>T13</td><td>洪荒神话 · 借壳流</td><td>穿到洪荒／封神／西游 → 认准哪条大腿（石矶、通天、大圣）→ 抢气运、改命数 → 圣人之下我无敌</td><td>9.4 诸天万界 · 10.3 因果、气运与天道</td></tr></tbody></table>
+
+<h2>十一、给《修仙指南》的六条结论 <span class="en">TAKEAWAYS</span></h2>
+<div class="box">
+  <p><b>1. 电梯理论：先写公共设施，再写门。</b>十类主类只是「卖点」的差别，跨类的公共设施覆盖极广：境界词任一 55.7%、宗门系 37.2%、灵根 19.8%、秘境 / 禁地 12.0%、长老 / 掌门 / 宗主 12.2%、大比 / 考核 / 试炼 8.7%。所以书的骨架按「电梯的每一层」分卷（落地 → 境界 → 宗门 → 资源 → 手艺 → 斗法 → 外挂 → 道友 → 人间 → 大道），比按「流派」分卷更贴数据——0.1 版的目录是对的。</p>
+  <p><b>2. 外挂是电梯的发动机：为什么短剧必须有系统。</b>带至少一种「加速器」（穿越 / 重生 / 归来 / 穿书）的 13,989 部（58.8%）；「系统」34.3%、「穿越」46.6%、「重生」10.0%、「归来」8.8%。短剧只有 10–150 集，要把「苦修几百年」压进几分钟，就必须有一个把时间折叠起来的按钮。卷二「境界」与卷七「外挂」应当互为表里：境界表解释「为什么慢」，外挂解释「为什么能快」。</p>
+  <p><b>3. 低开是默认写法，高开是变奏，两种都要写。</b>低开身份 8,747 部（36.7%）、高开身份 5,673 部（23.8%）、两者都带的 2,003 部。写低开时起手越具体越好（杂役 2,208、废柴 3,761、凡人 2,783 几乎一样多）；写高开时，要给大佬一个「为什么留在低处」的理由（护家人、隐居、带娃）——这就是 9.2 修仙归来存在的理由，也是「归来」换算效率最高（1.75 倍）的原因。</p>
+  <p><b>4. 女频不是修仙的附属，是另一条主赛道。</b>M5 女频团宠 2,300 部（9.7%）拿走 11.6% 的播放、均值 10.6 万（十类第 4）；更关键的是中位：小师妹 2,074、女帝 3,184、公主 / 千金 5,112、反派 / 炮灰 / 女配 3,444，都是全盘中位（1,043）的 2–5 倍。它的核心不是「变强」，是「被看见」——团宠、小师妹、师尊、师兄师姐。8.5、8.6 两节应独立成章，把「关系」写到和「境界」一样细；这也是这本书不偏向任一既有修仙体系的底气：男频写梯子，女频写电梯里的人。</p>
+  <p><b>5. 稀疏即空位：短剧不写的，正是书要写的。</b>真传 64 部、贡献点 14、任务堂 2、符师 37、阵师 9、鬼修 56、佛修 94——短剧里近乎无人区。读者看完短剧，来这里找「外门弟子一年到底几块灵石」「贡献点怎么换丹药」的细节：这就是 3.1、3.3、4.1、4.3、5.4 的立足点。</p>
+  <p><b>6. 境界词喊顶不喊底，中段是这本书的独家内容。</b>飞升 1,407 次 vs 炼虚 30 次、合体 61 次、大乘 198 次；仙尊 902、仙帝 429、长生 1,369、天道 1,750 全是顶端词。短剧的进度条只认「炼气 / 筑基 / 金丹 / 元婴 / 化神 + 飞升」；2.1 境界表要给出一套「能在一句话里说清」的中段与顶段定义，并且不偏向任何一家小说的叫法——这是《修仙指南》最该原创的一页。</p>
+</div>
+
+<h2>十二、口径、偏差与文件 <span class="en">METHOD</span></h2>
+<table><thead><tr><th>项</th><th>说明</th></tr></thead><tbody><tr><td>数据源</td><td>manju.db · detail 表 765,325 行（含 name / intro / tags / episode_cnt / first_visible_time），左连接 work（genre、trope、publish_date）与 hongguo_series_meta（旧播放量）；只读连接，不写原库</td></tr><tr><td>召回规则</td><td>name / intro / tags 任一含「修仙」→ 23,803 部（占全库 3.11%）。另有宽口径（再加 修真、仙侠、飞升、渡劫、灵根、仙尊、剑修 等 35 个硬词）可召回 59,260 部，本版未纳入，留待下一版做敏感性对照</td></tr><tr><td>分类方式</td><td>主类：标签命中或关键词命中，按 M1→M9→M10 优先级一条只归一类；来路 / 金手指 / 开局身份 / 修行路数 / 境界词为多标签，一条可中多个，故合计可 >100%</td></tr><tr><td>播放量</td><td>openhongguo v0.4.2（ohg.exe）PC.fetch 逐部拉取：2026-12-25 18:11–18:30 刷新 21,194 部（覆盖 89.0%、合计 19.63 亿）。另 2,609 部（11.0%）ohg 返回「no data in response」——即该 sid 已从红果下架、平台不再返回，不等于剧不存在：红果只是发行平台之一，这些剧多在其它平台仍可找到（尤其早期的穿越修仙与传统修仙短剧）。它们照常保留在 23,803 部的部数、主类、标签等一切计数里，只有播放量不计入；其中 2,518 部在旧快照留过值（合计 1775.6 万、中位 1,003），仅作下架前参考，不补估、不顶替。字段：play_count（主）/ heat / follow_count；结果另存本项目，不写原库</td></tr><tr><td>旧值对账</td><td>库内 17,398 部有旧快照：12-25 01:xx 那批 7,923 部与今日几乎一致（合计 -1.1%，中位变化 0%）；10-24 那批 6,957 部中 2,273 部低于旧值（其中约四成不足旧值一半）、368 部高于旧值，合计 -56.9%——旧批次疑有重复计数或口径变化，不作增长基线；本报告一律用 12-25 新快照</td></tr><tr><td>已知偏差</td><td>①「修仙」召回会混入少量非修仙（如末世囤物资剧因简介出现「修仙」入）；②主类为规则分类，抽检每类 10 条约 8 成准确，M1 神话类误伤最多（「封神」「天庭」等词被泛用）；③带「第 N 季 / 合集」标记的 2,495 条未做系列去重（同一系列第 8 季也能单独上榜）；④2026 年入库占 93%，是库的入库节奏，不代表年度产量；⑤播放量是单日快照（12-25 18:30），次日会变，且 ohg 的 heat 与官网 hot_score 口径不同；⑥中位播放只有 1,043，88% 的剧不到 10 万播放，均值被头部 420 部千万级拉高；⑦已下架的 2,609 部不计入播放量（但仍保留在部数与标签统计中），这批剧偏老、集数偏短（中位 20 集），全盘播放均值 / 中位可能略低估老剧；⑧播放量只统计红果一个平台，已下架或未在红果上架的剧在其它平台的播放未纳入</td></tr><tr><td>交付文件</td><td>修仙短剧_明细.csv（23,803 条，含主类与多标签列）· 修仙短剧_按主类统计.csv · 修仙短剧_多标签词频.csv · 修仙短剧_播放量_2026-12-25.json（快照）· 本报告；脚本 extract_xiuxian.py / fetch_play_counts.py / xiuxian_rules.py / analyze_stats.py / build_report_html.py</td></tr></tbody></table>
+
+<footer>
+  <span>修仙指南 · 修仙短剧类型学报告 · v1.0</span>
+  <span>2026-12-25 · 数据：红果短剧 765,325 条 detail · 播放量：openhongguo 2026-12-25 快照</span>
+</footer>
+</div>
+</body>
+</html>
