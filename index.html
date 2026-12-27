@@ -262,6 +262,19 @@ td .arrow{color:var(--gold)}
 .pick .pick-qr{flex:none;width:146px;border-left:1px dashed #cdbc95;padding-left:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;z-index:1}
 .pick .pick-qr img{display:block;width:110px;height:110px;background:#fff;padding:2px}
 .pick .pick-qr p{font-family:"Noto Sans SC",sans-serif;font-size:10px;line-height:1.55;color:#6f6758;margin:6px 0 0;letter-spacing:.02em}
+/* 无红果二维码的原著/源流卡：用印章式色块占同一位置 */
+.pick-source{--seal:#9e2f23}
+.pick-source.tone-teal{--seal:#2f6b63}
+.pick-source.tone-ochre{--seal:#9a6b2e}
+.pick-source.tone-indigo{--seal:#3f5c7a}
+.pick-source.tone-red{--seal:#9e2f23}
+.pick .pick-src{flex:none;width:146px;border-left:1px dashed #cdbc95;padding-left:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;z-index:1}
+.pick .pick-src .src-block{position:relative;width:96px;height:96px;display:flex;align-items:center;justify-content:center;background:var(--seal);color:#fbf4dd;border-radius:2px;box-shadow:inset 0 0 0 2px rgba(255,248,225,.62),inset 0 0 0 5px var(--seal),inset 0 0 0 6px rgba(255,248,225,.38);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.pick .pick-src .src-block b{font-family:"Noto Serif SC",serif;font-size:39px;line-height:1;font-weight:700;letter-spacing:0;margin-top:-5px}
+.pick .pick-src .src-block span{position:absolute;bottom:7px;left:0;right:0;font-family:"Noto Sans SC",sans-serif;font-size:8px;letter-spacing:.28em;text-indent:.28em;color:rgba(255,247,224,.86)}
+.pick .pick-src p{font-family:"Noto Sans SC",sans-serif;font-size:10px;line-height:1.55;color:#6f6758;margin:7px 0 0;letter-spacing:.02em}
+.pick-source .pick-meta a{color:var(--teal);text-decoration:none;border-bottom:1px dotted rgba(47,107,99,.55)}
+.pick-source .pick-meta a:hover{border-bottom-style:solid}
 @media (max-width:640px){
   .drama-cards{width:100%}
   .pick{flex-direction:column;padding:12px 14px}
@@ -269,12 +282,19 @@ td .arrow{color:var(--gold)}
   .pick .pick-qr{width:auto;border-left:0;border-top:1px dashed #cdbc95;margin-top:10px;padding:10px 0 0;flex-direction:row;gap:12px;justify-content:flex-start;text-align:left}
   .pick .pick-qr img{width:88px;height:88px;flex:none}
   .pick .pick-qr p{margin:0}
+  .pick .pick-src{width:auto;border-left:0;border-top:1px dashed #cdbc95;margin-top:10px;padding:10px 0 0;flex-direction:row;gap:12px;justify-content:flex-start;text-align:left}
+  .pick .pick-src .src-block{width:76px;height:76px;flex:none}
+  .pick .pick-src .src-block b{font-size:31px}
+  .pick .pick-src p{margin:0}
 }
 @media print{
   .drama-cards{width:96%;max-width:174mm}
   .pick{box-shadow:none}
   .pick::after{border-color:rgba(160,140,95,.5)}
   .pick .pick-qr img{width:24mm;height:24mm}
+  .pick .pick-src .src-block{width:25mm;height:25mm}
+  .pick .pick-src .src-block b{font-size:10.5mm}
+  .pick .pick-src .src-block span{font-size:2.2mm;bottom:1.8mm}
 }
 
 /* 翻页 */
@@ -460,7 +480,7 @@ td .arrow{color:var(--gold)}
 </div>
 <div class="note-card">
 <h4>0.2 看剧版</h4>
-<p>正文里提到短剧的地方，就近附上「本节提到的短剧」卡片：剧名、集数、播放量、简介节选与红果免费短剧二维码。卡片按小节分散，同一章后文重复提到的短剧不再重复出卡；二维码只编码红果公开分享页，书里不放短剧封面，也不做外链。简介与播放量取 2026-12-25 快照，集数取红果单条作品。</p>
+<p>正文里提到短剧的地方，就近附上「本节提到的短剧」卡片：剧名、集数、播放量、简介节选与红果免费短剧二维码。卡片按小节分散，同一章后文重复提到的短剧不再重复出卡；二维码只编码红果公开分享页，书里不放短剧封面，也不做外链。简介与播放量取 2026-12-25 快照，集数取红果单条作品。正文引用的原著小说若在红果库没有对应短剧，则用同一版式的「原著」印章色块替代二维码：只给作者、简介与豆瓣读书链接，不生成假二维码，全书只在该作品首次出现处出卡。</p>
 </div>
 <div class="note-card">
 <h4>0.1 骨架本（生命周期重排）</h4>
@@ -1289,6 +1309,22 @@ td .arrow{color:var(--gold)}
 <div class="no">13.1 · 凡人流：慢就是快</div>
 <p>「凡人」2,139 部、「凡人流」18 部、「凡骨」188 部——凡人流不是“没有灵根”的意思，而是一种写法：主角资质普通、出身普通、没有天降系统，靠谨慎、算计、苦修（1,367 部）和时间一点点往上爬。它最出名的代表是《凡人修仙传》的韩立（「韩立」9 部）——一个普通山村少年，没有背景，没有天才灵根，靠一只小瓶子和一身谨慎，活到了最后。</p>
 <p>凡人流为什么让人共情？因为大多数人都是凡人。我们没有系统，没有老爷爷，没有重生记忆；我们只有一份工作、一点积蓄、一点不甘心。凡人流的信条不是“我一定能赢”，是“我先别输”：不跟天才比快，不跟宗门比富，不跟主角比命；能忍就忍，能躲就躲，能攒就攒。慢就是快，活得久就是本事。</p>
+<div class="drama-cards">
+<div class="drama-label">本节提到的原著</div>
+<div class="pick pick-source tone-teal" data-source-title="凡人修仙传">
+<div class="pick-body">
+<div class="pick-tag">仙侠小说 · 忘语</div>
+<h4>《凡人修仙传》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/subject/37309770/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">山村少年韩立资质平庸，入七玄门后得神秘小绿瓶，靠谨慎、算计与苦修，在弱肉强食的修真界步步求生。</p>
+<p class="pick-where">见 13.1 凡人流：慢就是快</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>凡</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
+</div>
+</div>
 </div>
 <div class="art" data-sec-id="6c975585-0439-5672-b553-00eae938f33e" data-sec-title="苟道流：苟到无敌">
 <div class="no">13.2 · 苟道流：苟到无敌</div>
@@ -1967,6 +2003,35 @@ td .arrow{color:var(--gold)}
 <p>修仙界最省事的写法，是把人分成两半：一边正道（871 部），一边魔道（554 部）；正道联盟（22 部）守秩序，魔教（220 部）搞破坏，名门正派（23 部）替天行道，邪修（582 部）人人得而诛之。可你仔细看数据：魔尊（734 部）和圣女（703 部）的戏份，一点不比正道魁首（43 部）少；所谓「正邪不两立」，直接这么写的只有 3 部——大部分故事里，正邪只是一块招牌，谁挂上去谁说了算。</p>
 <p>金庸先生写正邪，最出彩的地方就在这儿：<b>正派像邪派，邪派才是正派</b>。《笑傲江湖》里，五岳剑派满口仁义道德，左冷禅并派、岳不群自宫夺谱，做的事比魔教还脏；反倒魔教里有向问天这样的硬汉、任盈盈这样的深情。《倚天屠龙记》里，六大派围攻光明顶，个个自称名门正派，下手却毫不留情；明教被骂了几百年魔教，干的却是抗元救人的事。金庸写的不是「魔教变好人」，而是把「正邪」两个字拆开给你看：<b>所谓正派，常常像邪派；所谓邪派，反而更像人。</b></p>
 <figure class="fig-in"><img alt="破败山门前，一群白衣正道修士持剑进逼，一位带伤的玄衣魔修张开双臂护住身后的凡人孩童，工笔淡彩插画" src="assets/ch25-zhengxie.jpg"/><figcaption>正邪之间 · 示意插画</figcaption></figure>
+<div class="drama-cards">
+<div class="drama-label">本节提到的原著</div>
+<div class="pick pick-source tone-red" data-source-title="笑傲江湖">
+<div class="pick-body">
+<div class="pick-tag">武侠小说 · 金庸</div>
+<h4>《笑傲江湖》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/subject/4832584/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">令狐冲被逐出华山派，与魔教圣姑任盈盈相交，在五岳剑派与日月神教的争斗中看尽正派伪善与所谓邪派真情。</p>
+<p class="pick-where">见 25.1 正邪世界观</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>笑</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
+</div>
+<div class="pick pick-source tone-red" data-source-title="倚天屠龙记">
+<div class="pick-body">
+<div class="pick-tag">武侠小说 · 金庸</div>
+<h4>《倚天屠龙记》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/subject/1082319/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">张无忌身中玄冥神掌，历尽磨难，卷入光明顶与元末江湖纷争，在正邪门派和个人情感之间挣扎。</p>
+<p class="pick-where">见 25.1 正邪世界观</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>倚</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
+</div>
+</div>
 </div>
 <div class="art" data-sec-id="704528a5-96a5-5697-8042-a05a864bfa7e" data-sec-title="魔修设定：血祭、夺舍与魔功">
 <div class="no">25.2 · 魔修设定：血祭、夺舍与魔功</div>
@@ -6587,6 +6652,48 @@ td .arrow{color:var(--gold)}
 <p>先得承认一件事：我们今天嘴里说的「修仙正典」，一半是小说给的，另一半是传统 3D 年番替我们记住的。《凡人修仙传》《斗罗大陆》《遮天》《完美世界》《仙逆》这些名字，早就不只是几本书、几部动画，而是一代人共同的时间刻度：每周等更新，等韩立结丹，等张小凡抬头，等叶凡走出那口铜棺。它们动辄几百集、连更数年，体量已经接近长篇电视剧。</p>
 <p>年番的「正典」地位不是自封的，是制作方式撑出来的。建模、绑定、场景、配音、渲染，一套重资产搭起来，做一季是一季，改一个角色要动全身，所以它天然倾向于长线经营：世界观先立住，人物慢慢长，关系一集一集攒。观众付出的也不只是播放量，而是「等」——等更新、等过年、等下一季。时间一长，角色就从屏幕里走出来，变成观众自己的旧相识。这种陪伴感，是后来靠算法和投流起量的东西很难一下复制的。</p>
 <p>但也要说句扫兴的话：正典是幸存者。我们记得的《凡人修仙传》，是无数同期项目里活下来的那一个；那些建模粗糙、剧情注水、播一半就停更的年番，早被时间清场了。所以别把「年番必出精品」当规律——重资产只是逼人认真，不是保票。</p>
+<div class="drama-cards">
+<div class="drama-label">本节提到的原著</div>
+<div class="pick pick-source tone-ochre" data-source-title="斗罗大陆">
+<div class="pick-body">
+<div class="pick-tag">玄幻小说 · 唐家三少</div>
+<h4>《斗罗大陆》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/subject/6890568/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">唐门外门弟子唐三跳崖后穿越到斗罗大陆，六岁觉醒武魂，从魂师一路修炼成神。</p>
+<p class="pick-where">见 58.1 旧体系的高峰：年番为什么成了正典</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>斗</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
+</div>
+<div class="pick pick-source tone-ochre" data-source-title="完美世界">
+<div class="pick-body">
+<div class="pick-tag">玄幻小说 · 辰东</div>
+<h4>《完美世界》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/series/23762/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">少年石昊从石村走出，在诸神争霸、上古大劫中一路成长，最终面对黑暗动乱。</p>
+<p class="pick-where">见 58.1 旧体系的高峰：年番为什么成了正典</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>完</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
+</div>
+<div class="pick pick-source tone-teal" data-source-title="仙逆">
+<div class="pick-body">
+<div class="pick-tag">仙侠小说 · 耳根</div>
+<h4>《仙逆》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/subject/10795878/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">资质平庸的王林踏入修真界，以“逆”为核心，在残酷修真世界中反抗命运、追求长生并复活爱人。</p>
+<p class="pick-where">见 58.1 旧体系的高峰：年番为什么成了正典</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>逆</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
+</div>
+</div>
 </div>
 <div class="art" data-sec-id="bdbc5b18-b1fc-4198-b12c-979639063afc" data-sec-title="新体系的洪水：AI短剧把试错成本打下来">
 <div class="no">58.2 · 新体系的洪水：AI短剧把试错成本打下来</div>
@@ -6654,6 +6761,22 @@ td .arrow{color:var(--gold)}
 <p>《修仙指南》为什么要把旧正典和新数据放在同一本书里？不是和稀泥，是因为我们正站在两套体系交班的地方。前面讲灵根、宗门、资源、飞升，用的是修仙小说和短剧里反复出现的公共设定——这些设定从《飘邈之旅》《凡人修仙传》一路传下来，又在新短剧里被重新组合；卷首的长剧专题和满书的播放数据，记的却是另一套正在发生的事：观众现在在为什么样的钩子停下手指。</p>
 <p>这两套材料回答的不是一个问题。旧正典回答的是：修仙故事里最值钱的东西是什么？是韩立拿到掌天瓶的喜悦，是他离开山村时不敢回头看的那一眼，是他和墨彩环之间那点没能说出口的东西。制作工具会换，这些不会换。新短剧数据回答的是：此刻的人群往哪儿涌？哪个设定又翻身了，哪个类型正在退潮？两本账都要记，少一本，要么变成怀旧，要么被流量牵着走。</p>
 <p>转换期不会太长，等新体系稳定下来，后人可能很快忘了它曾经这么粗糙、这么热闹、这么一天一个样。我们先把这一刻记下来：旧灯还亮着，新光河已经流过山脚。至于你是从哪一边走进来的，都不重要——进了这本书，先把故事看完，再想自己要不要修仙。</p>
+<div class="drama-cards">
+<div class="drama-label">本节提到的原著</div>
+<div class="pick pick-source tone-indigo" data-source-title="飘邈之旅">
+<div class="pick-body">
+<div class="pick-tag">修真小说 · 萧潜</div>
+<h4>《飘邈之旅》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/subject/1799812/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">商人李强遭背叛后被傅山改造并传送至异星，依靠商业头脑与机缘在修真星球间冒险，是早期网络修真代表作。</p>
+<p class="pick-where">见 58.5 站在这道分水岭上</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>飘</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
+</div>
+</div>
 </div>
 <div class="appendix">
 <h3>自测三题</h3>
@@ -6997,7 +7120,7 @@ td .arrow{color:var(--gold)}
 <p>修仙不是从网络文学开始的。民国还珠楼主的《蜀山剑侠传》把剑仙、飞剑、洞府、转世、劫数写成了一整个宇宙，后来的仙侠小说几乎都在他的地图上添砖。到了网络时代，萧潜的《飘邈之旅》把「修真」做成了一套可升级的体系：旋照、开光、融合、心动、灵寂、元婴、出窍、分神、合体、渡劫、大乘——今天短剧里那些「筑基、金丹、元婴」的黑话，源头在这一脉。</p>
 <p>真正让修仙从「天才的冒险」变成「普通人的挣扎」的，是忘语 2008 年开始连载的《凡人修仙传》。韩立资质平庸、没有靠山、遇事先算退路，靠谨慎、资源和一点点运气往上爬；他开创的「凡人流」把修仙写成一门精打细算的生存学。与此同时，萧鼎的《诛仙》把仙侠和情感写成一体，梦入神机的《佛本是道》把封神、西游、山海经串成「洪荒流」，我吃西红柿、天蚕土豆、辰东、耳根等人又把升级、废柴逆袭、大帝、顺逆之争推到极致。短剧里的每一个「老梗」，背后都有一部长篇在垫着。</p>
 <div class="drama-cards">
-<div class="drama-label">本节提到的短剧</div>
+<div class="drama-label">本节提到的短剧与原著</div>
 <div class="pick" data-drama-sid="7684474835296062488">
 <div class="pick-body">
 <div class="pick-tag">玄幻修仙</div>
@@ -7007,6 +7130,32 @@ td .arrow{color:var(--gold)}
 <p class="pick-where">见 61.1 修仙小说的源流</p>
 </div>
 <div class="pick-qr"><img alt="《蜀山剑侠传》红果免费短剧扫码观看二维码" src="assets/qr/7684474835296062488.svg"/><p>红果免费短剧 App<br/>扫码观看</p></div>
+</div>
+<div class="pick pick-source tone-teal" data-source-title="诛仙">
+<div class="pick-body">
+<div class="pick-tag">仙侠小说 · 萧鼎</div>
+<h4>《诛仙》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/subject/26679379/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">张小凡从大竹峰平凡少年卷入青云门与天音寺、魔教纷争，与陆雪琪、碧瑶的情感纠葛贯穿始终。</p>
+<p class="pick-where">见 61.1 修仙小说的源流</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>诛</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
+</div>
+<div class="pick pick-source tone-indigo" data-source-title="佛本是道">
+<div class="pick-body">
+<div class="pick-tag">洪荒流小说 · 梦入神机</div>
+<h4>《佛本是道》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/series/6203/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">都市少年周青获神秘法轮，穿梭地仙界、佛道妖界，把封神、西游与洪荒神话串成一套体系。</p>
+<p class="pick-where">见 61.1 修仙小说的源流</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>佛</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
 </div>
 </div>
 </div>
@@ -7024,6 +7173,22 @@ td .arrow{color:var(--gold)}
 <tr><td>系统流</td><td>把成长做成可计算的任务</td><td>2010 年代网文</td><td>签到、返利、商城、模拟器</td></tr>
 </tbody>
 </table>
+<div class="drama-cards">
+<div class="drama-label">本节提到的原著</div>
+<div class="pick pick-source tone-ochre" data-source-title="斗破苍穹">
+<div class="pick-body">
+<div class="pick-tag">玄幻小说 · 天蚕土豆</div>
+<h4>《斗破苍穹》</h4>
+<p class="pick-meta">原著小说 · <a href="https://book.douban.com/subject/37246887/" rel="noopener" target="_blank">豆瓣读书</a></p>
+<p class="pick-intro">天才萧炎失去修炼能力、遭退婚，在戒指中的药老帮助下重拾修炼，立誓“莫欺少年穷”，一路逆袭。</p>
+<p class="pick-where">见 61.2 修仙小说的流派史</p>
+</div>
+<div class="pick-src">
+<div aria-hidden="true" class="src-block"><b>破</b><span>原著</span></div>
+<p>原著小说<br/>豆瓣读书</p>
+</div>
+</div>
+</div>
 </div>
 <div class="art" data-sec-id="53017a62-242f-5945-a376-938e71d84c71" data-sec-title="短剧时代的修仙">
 <div class="no">61.3 · 短剧时代的修仙</div>

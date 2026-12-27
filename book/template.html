@@ -262,6 +262,19 @@ td .arrow{color:var(--gold)}
 .pick .pick-qr{flex:none;width:146px;border-left:1px dashed #cdbc95;padding-left:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;z-index:1}
 .pick .pick-qr img{display:block;width:110px;height:110px;background:#fff;padding:2px}
 .pick .pick-qr p{font-family:"Noto Sans SC",sans-serif;font-size:10px;line-height:1.55;color:#6f6758;margin:6px 0 0;letter-spacing:.02em}
+/* 无红果二维码的原著/源流卡：用印章式色块占同一位置 */
+.pick-source{--seal:#9e2f23}
+.pick-source.tone-teal{--seal:#2f6b63}
+.pick-source.tone-ochre{--seal:#9a6b2e}
+.pick-source.tone-indigo{--seal:#3f5c7a}
+.pick-source.tone-red{--seal:#9e2f23}
+.pick .pick-src{flex:none;width:146px;border-left:1px dashed #cdbc95;padding-left:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;z-index:1}
+.pick .pick-src .src-block{position:relative;width:96px;height:96px;display:flex;align-items:center;justify-content:center;background:var(--seal);color:#fbf4dd;border-radius:2px;box-shadow:inset 0 0 0 2px rgba(255,248,225,.62),inset 0 0 0 5px var(--seal),inset 0 0 0 6px rgba(255,248,225,.38);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.pick .pick-src .src-block b{font-family:"Noto Serif SC",serif;font-size:39px;line-height:1;font-weight:700;letter-spacing:0;margin-top:-5px}
+.pick .pick-src .src-block span{position:absolute;bottom:7px;left:0;right:0;font-family:"Noto Sans SC",sans-serif;font-size:8px;letter-spacing:.28em;text-indent:.28em;color:rgba(255,247,224,.86)}
+.pick .pick-src p{font-family:"Noto Sans SC",sans-serif;font-size:10px;line-height:1.55;color:#6f6758;margin:7px 0 0;letter-spacing:.02em}
+.pick-source .pick-meta a{color:var(--teal);text-decoration:none;border-bottom:1px dotted rgba(47,107,99,.55)}
+.pick-source .pick-meta a:hover{border-bottom-style:solid}
 @media (max-width:640px){
   .drama-cards{width:100%}
   .pick{flex-direction:column;padding:12px 14px}
@@ -269,12 +282,19 @@ td .arrow{color:var(--gold)}
   .pick .pick-qr{width:auto;border-left:0;border-top:1px dashed #cdbc95;margin-top:10px;padding:10px 0 0;flex-direction:row;gap:12px;justify-content:flex-start;text-align:left}
   .pick .pick-qr img{width:88px;height:88px;flex:none}
   .pick .pick-qr p{margin:0}
+  .pick .pick-src{width:auto;border-left:0;border-top:1px dashed #cdbc95;margin-top:10px;padding:10px 0 0;flex-direction:row;gap:12px;justify-content:flex-start;text-align:left}
+  .pick .pick-src .src-block{width:76px;height:76px;flex:none}
+  .pick .pick-src .src-block b{font-size:31px}
+  .pick .pick-src p{margin:0}
 }
 @media print{
   .drama-cards{width:96%;max-width:174mm}
   .pick{box-shadow:none}
   .pick::after{border-color:rgba(160,140,95,.5)}
   .pick .pick-qr img{width:24mm;height:24mm}
+  .pick .pick-src .src-block{width:25mm;height:25mm}
+  .pick .pick-src .src-block b{font-size:10.5mm}
+  .pick .pick-src .src-block span{font-size:2.2mm;bottom:1.8mm}
 }
 
 /* 翻页 */
