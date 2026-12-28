@@ -11,7 +11,7 @@
 
 用法：
   python tools/build_pdf.py
-  python tools/build_pdf.py --input index.html --output 修仙指南-v0.2.pdf
+  python tools/build_pdf.py --input index.html --output 修仙指南-v0.3.pdf
   python tools/build_pdf.py --no-embeds          # 只打印正文，不含内嵌页面
   python tools/build_pdf.py --no-page-numbers    # 不加页码
   python tools/build_pdf.py --no-outline         # 不生成 PDF 书签
@@ -42,7 +42,7 @@ except ImportError as exc:  # pragma: no cover
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DEFAULT_INPUT = ROOT / "index.html"
-DEFAULT_OUTPUT = ROOT / "修仙指南-v0.2.pdf"
+DEFAULT_OUTPUT = ROOT / "修仙指南-v0.3.pdf"
 
 A4_MARGIN = {"top": "16mm", "bottom": "18mm", "left": "17mm", "right": "17mm"}
 
@@ -543,7 +543,7 @@ def merge_pdfs(
         toc = []
 
     merged.set_metadata({
-        "title": "修仙指南 · 第 0.2 版",
+        "title": "修仙指南 · 第 0.3 版",
         "author": "穿越仙人（715131524@qq.com）",
         "subject": "修仙界生存手册（A4 打印版）",
         "creator": "build_pdf.py",
