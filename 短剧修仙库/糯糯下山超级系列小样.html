@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>糯糯下山：一个无主超级系列的出现现场</title>
+<style>
+:root{--paper:#f5eedc;--paper2:#fbf7e9;--ink:#29231a;--ink2:#4c4234;--ink3:#7d725f;--line:#d8cbb0;--red:#9e2f23;--gold:#9a7a3e;--teal:#2f6b63;--ochre:#9a6b2e;--indigo:#3f5c7a;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.7}
+.wrap{max-width:1120px;margin:0 auto;padding:34px 22px 70px}
+header{padding:14px 0 26px;border-bottom:2px solid var(--ink);margin-bottom:26px;position:relative}
+.kicker{font-size:11px;letter-spacing:.28em;color:var(--gold);margin:0 0 8px;font-weight:600}
+h1{font-family:"Noto Serif SC","Songti SC",serif;font-size:38px;line-height:1.25;margin:0 0 10px;letter-spacing:.02em}
+.dek{font-family:"Noto Serif SC","Songti SC",serif;font-size:16px;color:var(--ink2);margin:0 0 18px;max-width:840px}
+.stamp{font-size:12px;color:var(--ink3);line-height:1.8}
+.stamp code{background:#ece2cb;padding:1px 6px;border-radius:2px;font-size:11.5px}
+.hero-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0 6px}
+.hero{background:var(--paper2);border:1px solid var(--line);border-top:4px solid var(--red);padding:12px 12px 10px;border-radius:2px}
+.hero b{display:block;font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums}
+.hero span{display:block;font-size:11.5px;color:var(--ink3);line-height:1.45;margin-top:4px}
+.hero:nth-child(2){border-top-color:var(--teal)} .hero:nth-child(3){border-top-color:var(--ochre)} .hero:nth-child(4){border-top-color:var(--indigo)} .hero:nth-child(5){border-top-color:#7d725f}
+.alert{background:#fbf3dc;border:1px solid #d9bd82;border-left:5px solid var(--ochre);padding:12px 16px;margin:18px 0 8px;font-size:13.5px;color:var(--ink2);border-radius:2px}
+.alert b{color:var(--red)}
+section{margin:34px 0 0}
+h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:24px;margin:0 0 4px;letter-spacing:.03em}
+.sec-num{font-family:"Noto Serif SC",serif;color:var(--red);margin-right:8px}
+.sec-sub{font-size:13px;color:var(--ink3);margin:0 0 16px}
+.panel{background:var(--paper2);border:1px solid var(--line);padding:18px 20px;border-radius:2px;margin:12px 0}
+.funnel{display:flex;flex-direction:column;gap:10px}
+.frow{display:grid;grid-template-columns:210px 1fr 100px;gap:12px;align-items:center;font-size:13px}
+.ftrack{height:30px;background:#eee4cd;border-radius:1px;overflow:hidden}
+.ftrack i{display:block;height:100%;background:var(--red)}
+.fval{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink2);font-size:12px}
+.layers{display:flex;flex-direction:column;gap:10px}
+.layer-row{display:grid;grid-template-columns:116px 1fr 160px;gap:12px;align-items:center;font-size:13px}
+.layer-name{font-weight:700}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.layer-bar{height:20px;background:#eee4cd;overflow:hidden}
+.layer-bar i{display:block;height:100%;border-radius:0 2px 2px 0}
+.layer-val{text-align:right;color:var(--ink2);font-size:12px;font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}
+.cat-card{border-left:4px solid var(--line);padding:10px 12px;background:#fffdf5;border-top:1px solid #ece2cb;border-right:1px solid #ece2cb;border-bottom:1px solid #ece2cb}
+.cat-card h3{margin:0 0 3px;font-size:14.5px}
+.cat-card p{margin:0;font-size:12.4px;color:var(--ink2)}
+.cat-card .big{float:right;font-family:"Noto Serif SC",serif;font-size:23px;color:var(--red);line-height:1}
+.hbars{display:flex;flex-direction:column;gap:9px}
+.hbar{display:grid;grid-template-columns:210px 1fr 120px;gap:10px;align-items:center;font-size:12.5px}
+.hb-track{height:18px;background:#eee4cd;overflow:hidden}
+.hb-track i{display:block;height:100%}
+.hb-val{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink2);font-size:12px}
+.season-box{display:flex;flex-direction:column;gap:8px}
+.season-row{display:grid;grid-template-columns:72px 160px 1fr 110px;gap:10px;align-items:center;font-size:12px}
+.s-name{font-weight:700;font-size:13px}.s-name span{font-weight:400;color:var(--ink3);margin-left:4px;font-size:11px}
+.s-meta{color:var(--ink2)}.s-meta em{font-style:normal;color:var(--red);margin-left:5px}
+.s-track{height:14px;background:#eee4cd;overflow:hidden}.s-track i{display:block;height:100%;background:var(--teal);min-width:3px}
+.s-play{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink2)}
+.months{display:flex;align-items:flex-end;gap:26px;height:205px;padding:10px 8px 0;border-bottom:1px solid var(--line);margin-bottom:14px}
+.m-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:100%}
+.m-bar{width:100%;max-width:58px;background:var(--ochre);display:flex;align-items:flex-start;justify-content:center;color:#fff;font-size:11.5px;font-weight:700;padding-top:3px;border-radius:2px 2px 0 0}
+.m-lab{font-size:11px;color:var(--ink3);margin:0;line-height:1.2}
+.note{font-size:12px;color:var(--ink3);line-height:1.75;margin:10px 0 0}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.metric{background:#fffdf5;border:1px solid var(--line);padding:11px 13px}
+.metric b{display:block;font-size:20px;line-height:1.3}.metric span{font-size:11.5px;color:var(--ink3)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 2px}
+.chip{display:inline-flex;align-items:baseline;gap:5px;padding:4px 9px;border:1px solid var(--line);background:#fffdf5;font-size:12px;color:var(--ink2);border-radius:2px}
+.chip b{font-size:14px;color:var(--red);font-variant-numeric:tabular-nums}
+.chip.hot{border-color:#d6a39c;background:#fbf0ed}
+.trend{display:flex;align-items:flex-end;gap:14px;height:190px;padding:8px 8px 0;border-bottom:1px solid var(--line);margin-bottom:16px}
+.tcol{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:100%}
+.tbar{width:100%;max-width:64px;background:var(--teal);border-radius:2px 2px 0 0;display:flex;align-items:flex-start;justify-content:center;color:#fff;font-weight:700;font-size:12px;padding-top:4px}
+.tlab{font-size:11.5px;color:var(--ink3);line-height:1.2}
+.bigline{font-family:"Noto Serif SC",serif;font-size:19px;line-height:1.5;margin:4px 0 8px}
+.bigline b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:12.5px;background:#fffdf5}
+th{background:#eee4ca;text-align:left;padding:9px 8px;border-bottom:2px solid #cbb88f;white-space:nowrap;font-size:12px}
+td{padding:9px 8px;border-bottom:1px solid #eee3c9;vertical-align:top}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.ttl{font-weight:600;font-size:12.8px}.sub{font-size:10.8px;color:var(--ink3);margin-top:2px}
+.badge{display:inline-block;padding:1px 7px;font-size:11px;border-radius:2px;white-space:nowrap;border:1px solid transparent}
+.c-red{background:#f4dfdc;color:#82251b;border-color:#d6a39c}.c-ochre{background:#f5ead3;color:#7d5620;border-color:#dec391}.c-indigo{background:#e3eaf1;color:#2f4f6f;border-color:#afc2d4}.c-teal{background:#e3f0ed;color:#20564f;border-color:#a9cdc6}
+.nodata{color:#a49a87;font-size:11.5px}.pnum{font-variant-numeric:tabular-nums}
+details{margin-top:12px;border:1px solid var(--line);background:#fffdf5}
+summary{cursor:pointer;padding:10px 14px;font-weight:600;font-size:13px;background:#eee4ca}
+.tablewrap{overflow-x:auto}
+ul.clean{margin:8px 0 0;padding-left:20px;font-size:13px;color:var(--ink2)} ul.clean li{margin:4px 0}
+.quote{border-left:4px solid var(--teal);padding:10px 16px;margin:12px 0;background:#eef4ed;font-family:"Noto Serif SC",serif;font-size:15px;color:#263f37}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink3);line-height:1.8}
+@media(max-width:760px){
+ .wrap{padding:20px 12px 44px} h1{font-size:28px}.hero-grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}
+ .frow{grid-template-columns:140px 1fr 72px}.layer-row{grid-template-columns:92px 1fr 110px}.hbar{grid-template-columns:140px 1fr 84px}
+ .season-row{grid-template-columns:60px 1fr 90px}.s-track{display:none}.metrics{grid-template-columns:1fr 1fr}
+}
+@media print{body{background:#fff}.wrap{max-width:none;padding:0}header{page-break-after:avoid}.panel,.cat-card,.metric,table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<p class="kicker">修仙指南 · 短剧研究 01</p>
+<h1>「糯糯下山」不是一部剧，<br>是一片森林</h1>
+<p class="dek">从 7 季正剧、30 部同题与同角色作品，到 778 次「糯糯」搜索命中：一个无主超级系列是怎样被 AI 产能和公共母题养出来的。</p>
+<div class="stamp">数据说明：AI 漫剧数据库检索接口（<code>q=糯糯下山</code> / <code>q=糯糯</code> 全文检索，2026-12-27 快照）；播放量：2026-12-25 修仙短剧快照。搜索是全文搜，不等于 IP 口径；文末附方法说明。</div>
+<div class="hero-grid">
+ <div class="hero"><b>30</b><span>同题/同角色作品<br>从 33 条搜索命中剔除 3 条误命中</span></div>
+ <div class="hero"><b>7</b><span>正季<br>4 个月从 S1 到 S7</span></div>
+ <div class="hero"><b>3,143</b><span>30 部合计集数<br>中位 107 集/部</span></div>
+ <div class="hero"><b>18.43M</b><span>正季可观测播放<br>6/7 季有快照，S1 占 64.8%</span></div>
+ <div class="hero"><b>778</b><span>「糯糯」全文命中<br>210 条标题命中，716 条简介命中</span></div>
+</div>
+<div class="alert"><b>先别把 778 当成一个超级 IP。</b> 778 条里只有 210 条标题含「糯糯」；716 条是简介提到「糯糯」，其中 563 条标题根本没有「糯糯」。大量只是「萌宝也叫糯糯」的独立故事，例如《万妖香江》《萌宝赶海：螃蟹带我去致富》《萌宝驾到，爹地别跑》。<b>严格同题 30 部，只占搜索命中的 3.9%。</b></div>
+</header>
+
+<section>
+<h2><span class="sec-num">01</span>先把 33 条搜醒</h2>
+<p class="sec-sub">搜索框按全文命中返回 33 条；按标题去伪存真后，真正与「糯糯下山」有关的只有 30 条。</p>
+<div class="panel">
+<div class="funnel">
+ <div class="frow"><div>搜「糯糯下山」</div><div class="ftrack"><i style="width:100%"></i></div><div class="fval">33 条</div></div>
+ <div class="frow"><div>标题不含「糯糯/诺诺」</div><div class="ftrack"><i style="width:9.1%;background:#7d725f"></i></div><div class="fval">−3 条</div></div>
+ <div class="frow"><div>同题 / 同角色作品</div><div class="ftrack"><i style="width:90.9%;background:#2f6b63"></i></div><div class="fval">30 条</div></div>
+</div>
+<p class="note">被剔除的 3 条：《福宝下山传》、《福星降临！将军爹爹我罩你》、《狸奴辞宫》。它们只是简介或标签里出现了相关词，片名已经不是糯糯。</p>
+</div>
+<div class="two">
+ <div class="panel">
+  <div class="layers">
+   <div class="layer-row"><div class="layer-name"><span class="dot" style="background:#9e2f23"></span>正季</div><div class="layer-bar"><i style="width:52.0%;background:#9e2f23"></i></div><div class="layer-val"><b>7</b> 部 · 878 集</div></div><div class="layer-row"><div class="layer-name"><span class="dot" style="background:#9a6b2e"></span>前传/变体</div><div class="layer-bar"><i style="width:93.6%;background:#9a6b2e"></i></div><div class="layer-val"><b>13</b> 部 · 1,580 集</div></div><div class="layer-row"><div class="layer-name"><span class="dot" style="background:#3f5c7a"></span>番外</div><div class="layer-bar"><i style="width:8.0%;background:#3f5c7a"></i></div><div class="layer-val"><b>3</b> 部 · 108 集</div></div><div class="layer-row"><div class="layer-name"><span class="dot" style="background:#2f6b63"></span>同角色衍生</div><div class="layer-bar"><i style="width:34.2%;background:#2f6b63"></i></div><div class="layer-val"><b>7</b> 部 · 577 集</div></div>
+  </div>
+  <p class="note">按集数看，<b>前传/变体 1,580 集</b> 比正季 878 集还多；正季是骨架，前传和同角色衍生才是森林。</p>
+ </div>
+ <div>
+  <div class="cat-card" style="border-left-color:#9e2f23;margin-bottom:8px"><span class="big">7</span><h3>正季</h3><p>《糯糯下山，师兄们都慌了》第 1–7 季；同一标题根，同一主线。 878 集，占 30 部总集数的 27.9%。</p></div>
+  <div class="cat-card" style="border-left-color:#9a6b2e;margin-bottom:8px"><span class="big">13</span><h3>前传 / 变体</h3><p>前传、前转、带括号/感叹号的前传，以及“云糯糯/丹糯糯/诺诺”等同题变体。 1,580 集，占 50.3%。</p></div>
+  <div class="cat-card" style="border-left-color:#3f5c7a;margin-bottom:8px"><span class="big">3</span><h3>番外</h3><p>番外篇第五季、第六季（含“全都慌了/众师兄们”写法）。 108 集，占 3.4%。</p></div>
+  <div class="cat-card" style="border-left-color:#2f6b63"><span class="big">7</span><h3>同角色衍生</h3><p>糯糯仍是主角，但故事另起：《找五个师兄》《高冷师尊》《剑仙奶爸》《寻亲》《王爷》《杏林》《萌宝糯糯下山啦》。 577 集，占 18.4%。</p></div>
+ </div>
+</div>
+</section>
+
+<section>
+<h2><span class="sec-num">02</span>四层结构：集 → 季 → 系列 → 超级系列</h2>
+<p class="sec-sub">「超级系列」不是「同名搜索数」，而是正季、前传番外、同角色衍生层层外扩后形成的一个母题簇。</p>
+<div class="panel">
+<div class="metrics">
+ <div class="metric"><b>L1 · 7 部 / 878 集</b><span>正季：同一标题根，主线连续</span></div>
+ <div class="metric"><b>L2 · 15 部 / 1,688 集</b><span>前传 12 + 番外 3；含错字、括号、标点变体</span></div>
+ <div class="metric"><b>L3 · 7 部 / 577 集</b><span>同角色衍生：糯糯在，故事另起</span></div>
+ <div class="metric"><b>L4 · 210 条标题</b><span>命名母题池：标题含「糯糯」，不等于同一 IP</span></div>
+ <div class="metric"><b>L4 · 778 条全文</b><span>716 条简介命中；563 条只是简介提到</span></div>
+ <div class="metric"><b>3.9%</b><span>严格同题 30 ÷ 全文命中 778</span></div>
+</div>
+<p class="note">名称漂移本身也是数据：<code>前转</code>（应为前传）、<code>师兄们全都慌了</code> / <code>众师兄们都慌了</code>、<code>（前传）</code> / <code>(前传)</code> / <code>前传！</code>、<code>云糯糯</code> / <code>丹糯糯</code> / <code>诺诺</code>——同一母题被不同副本反复命名，制造出「新剧」的错觉，也把搜索面撑大。</p>
+</div>
+</section>
+
+<section>
+<h2><span class="sec-num">03</span>778 的真相：一个公共萌娃名</h2>
+<p class="sec-sub">「糯糯」已经从主角名，变成了一个公共的萌娃命名池；它不是一个 IP 的 778 部，而是大量独立故事共用一个名字。</p>
+<div class="panel">
+ <div class="hbars">
+  <div class="hbar"><div class="hb-label">全文搜「糯糯」命中</div><div class="hb-track"><i style="width:100.0%;background:#7d725f"></i></div><div class="hb-val">778</div></div>
+<div class="hbar"><div class="hb-label">简介提到「糯糯」</div><div class="hb-track"><i style="width:92.0%;background:#9a6b2e"></i></div><div class="hb-val">716 （含标题也含）</div></div>
+<div class="hbar"><div class="hb-label">标题含「糯糯」</div><div class="hb-track"><i style="width:27.0%;background:#2f6b63"></i></div><div class="hb-val">210</div></div>
+<div class="hbar"><div class="hb-label">标题含「糯糯」且含「下山」</div><div class="hb-track"><i style="width:3.9%;background:#9e2f23"></i></div><div class="hb-val">30</div></div>
+<div class="hbar"><div class="hb-label">标题含「糯糯」「下山」「师兄」</div><div class="hb-track"><i style="width:3.0%;background:#3f5c7a"></i></div><div class="hb-val">18</div></div>
+ </div>
+ <p class="note">更细一层：标题含「糯糯」的 210 条里，180 条不含「下山」——例如《妈妈别哭，糯糯来找你了》《糯糯归家》《糯糯守山》《糯糯当家》。它们与「下山找师兄」不是同一系列；「糯糯」是名字，不是世界观。</p>
+</div>
+</section>
+
+<section>
+<h2><span class="sec-num">04</span>四个月七季：AI 产能的速度与衰减</h2>
+<p class="sec-sub">正季从 2026-08-27 到 2026-12-19，114 天跑完七季；第一季拿走可观测播放的 64.8%，后面六季进入百万级。</p>
+<div class="two">
+ <div class="panel">
+  <div class="season-box">
+   <div class="season-row"><div class="s-name">S1<span>08-27</span></div><div class="s-meta">63 集 <em></em></div><div class="s-track"><i style="width:100.0%"></i></div><div class="s-play">1193.9 万</div></div><div class="season-row"><div class="s-name">S2<span>09-05</span></div><div class="s-meta">93 集 <em>+9 天</em></div><div class="s-track"><i style="width:17.2%"></i></div><div class="s-play">205.5 万</div></div><div class="season-row"><div class="s-name">S3<span>09-17</span></div><div class="s-meta">152 集 <em>+12 天</em></div><div class="s-track"><i style="width:16.4%"></i></div><div class="s-play">195.5 万</div></div><div class="season-row"><div class="s-name">S4<span>10-01</span></div><div class="s-meta">136 集 <em>+14 天</em></div><div class="s-track"><i style="width:8.0%"></i></div><div class="s-play">95.1 万</div></div><div class="season-row"><div class="s-name">S5<span>11-06</span></div><div class="s-meta">142 集 <em>+36 天</em></div><div class="s-track"><i style="width:6.3%"></i></div><div class="s-play">75.3 万</div></div><div class="season-row"><div class="s-name">S6<span>11-27</span></div><div class="s-meta">128 集 <em>+21 天</em></div><div class="s-track"><i style="width:6.5%"></i></div><div class="s-play">77.3 万</div></div><div class="season-row"><div class="s-name">S7<span>12-19</span></div><div class="s-meta">164 集 <em>+22 天</em></div><div class="s-track"><i style="width:2.0%"></i></div><div class="s-play">无快照</div></div>
+  </div>
+  <p class="note">S1→S7 间隔：9、12、14、36、21、22 天。S7 在 2026-12-19 上线，2026-12-25 播放快照没有它的记录；不按 0 处理。</p>
+ </div>
+ <div class="panel">
+  <div class="months"><div class="m-col"><div class="m-bar" style="height:14px"><span>1</span></div><div class="m-lab">08月</div></div><div class="m-col"><div class="m-bar" style="height:68px"><span>5</span></div><div class="m-lab">09月</div></div><div class="m-col"><div class="m-bar" style="height:150px"><span>11</span></div><div class="m-lab">10月</div></div><div class="m-col"><div class="m-bar" style="height:136px"><span>10</span></div><div class="m-lab">11月</div></div><div class="m-col"><div class="m-bar" style="height:41px"><span>3</span></div><div class="m-lab">12月</div></div></div>
+  <p class="note">30 部同题/同角色作品的发布时间：2026-08 1 部、09 月 5 部、10 月 11 部、11 月 10 部、12 月 3 部。10 月是前传集中上线月：正季之外，前传、变体、番外在同一窗口涌入。</p>
+ </div>
+</div>
+<div class="panel">
+ <div class="metrics">
+  <div class="metric"><b>18.43M</b><span>正季可观测播放（6 季）</span></div>
+  <div class="metric"><b>11.94M</b><span>S1 单季播放，占 64.8%</span></div>
+  <div class="metric"><b>23 / 30</b><span>无 2026-12-25 修仙快照播放数据</span></div>
+ </div>
+ <p class="note">播放量口径：只统计 2026-12-25 修仙短剧快照中能查到的记录；30 部里仅 7 部有播放数（正季 6 部 + 同角色衍生 1 部），其余 23 部是缺测，不是 0，也不补估。正季 878 集，可观测总播放 18,426,879；第一季 11,938,575。</p>
+</div>
+</section>
+
+<section>
+<h2><span class="sec-num">05</span>类似超级系列有多少：三档口径</h2>
+<p class="sec-sub">不能只用一个 778 来量；用「套 / 标题根 / 名字母题」三档口径分开数，才不会把长系列、系列套和公共名字混成一锅。</p>
+<div class="panel">
+<div class="metrics">
+ <div class="metric"><b>14,205 套</b><span>季数≥2 的系列套（set_feed，2026-12-27）</span></div>
+ <div class="metric"><b>1,613 套 / 2,226 根</b><span>≥5 季 / 部的多季系列（两套口径）</span></div>
+ <div class="metric"><b>344 套 / 442 根</b><span>≥10 季 / 部</span></div>
+ <div class="metric"><b>50 套 / 61 根</b><span>≥20 季 / 部</span></div>
+ <div class="metric"><b>26 套 / 28 根</b><span>≥30 季 / 部</span></div>
+ <div class="metric"><b>2,287 部</b><span>标题含「下山」的作品</span></div>
+</div>
+<p class="note">「套」口径：8787 的 <code>set_feed.json</code>，规则为季数≥2，2026-12-27 快照；「标题根」口径：全库 776,965 部按去除季/部/集后缀和标点后的标题根归一。两套口径因前传、番外、错字的合并方式不同而略有差异，所以双列并列，不假装只有一个精确数。≥5 的超级系列约 1,600–2,200 个，≥10 约 340–440 个，≥20 约 50–60 个，≥30 只有 26–28 个。</p>
+</div>
+<div class="panel">
+<h3 style="margin:0 0 4px;font-size:15px">「名字 + 下山」：除了糯糯，还有谁？</h3>
+<div class="chips">
+<span class="chip hot">糯糯 <b>25</b></span>
+<span class="chip">萌宝 <b>17</b></span>
+<span class="chip">小满 <b>13</b></span>
+<span class="chip">萌娃 <b>10</b></span>
+<span class="chip">奶团 <b>10</b></span>
+<span class="chip">福宝 <b>10</b></span>
+<span class="chip">苏锦 <b>9</b></span>
+<span class="chip">诺诺 <b>9</b></span>
+<span class="chip">念念 <b>8</b></span>
+<span class="chip">团团 <b>8</b></span>
+<span class="chip">糖糖 <b>7</b></span>
+<span class="chip">岁岁 <b>5</b></span>
+<span class="chip">团子 <b>5</b></span>
+</div>
+<p class="note">按标题里「X下山」开头的数量数：糯糯 25 部（加上变体、衍生共 30 部），是萌娃名字里最大的一个；小满 13、福宝 10、奶团 10、苏锦 9、诺诺 9、念念 8、团团 8、糖糖 7、岁岁 5、团子 5。萌宝 17、萌娃 10 是泛称，不是单个角色。它们大多各写各的，不等于同一个世界观；真正稀缺的不是名字，而是能扩成 30 部同题/同角色的系列簇。</p>
+</div>
+<div class="panel">
+<h3 style="margin:0 0 4px;font-size:15px">另一组参照：叠字名字池</h3>
+<p style="margin:0;font-size:13px;color:var(--ink2)">标题里出现 ≥100 次的叠字名大约 17 个：念念 671、昭昭 473、清清 391、漫漫 292、云云 267、糯糯 210、浅浅 199、安安 194、茁茁 190、团团 183、卿卿 179、暖暖 171、灼灼 161、青青 140、秀秀 139、娇娇 134、朝朝 127。名字被大量复用并不稀奇；糯糯的特殊处不是 210 次标题命中，而是它真的长出了 7 季正剧 + 前传/衍生共 30 部。</p>
+</div>
+<div class="panel">
+<h3 style="margin:0 0 2px;font-size:15px">AI 萌娃：供给曲线和观察对得上</h3>
+<p class="bigline">2024 年 <b>203</b> 部 → 2025 年 <b>679</b> 部 → 2026 年 <b>6,168</b> 部</p>
+<div class="trend"><div class="tcol"><div class="tbar" style="height:47px">534</div><div class="tlab">08月</div></div><div class="tcol"><div class="tbar" style="height:72px">827</div><div class="tlab">09月</div></div><div class="tcol"><div class="tbar" style="height:106px">1216</div><div class="tlab">10月</div></div><div class="tcol"><div class="tbar" style="height:145px">1660</div><div class="tlab">11月</div></div><div class="tcol"><div class="tbar" style="height:64px">735</div><div class="tlab">12月</div></div></div>
+<p class="note">口径：标题含「萌宝/萌娃/团宠/奶团/福宝/小福星/糯糯」任一关键词，统计全部题材，不是「修仙萌宝」专属，也不是 AI 占比。2026-08 起每月 534 → 827 → 1,216 → 1,660 部，和「AI 把制作成本打下来、萌娃可批量生成」的解释一致；但库内 AI 标注在 10 月后大量为空，不能直接算 AI 占比，只能把供给曲线当观察，不当因果证明。</p>
+<p class="note">萌娃现象本身超出本书范围；这里只借它解释「新制作体系为什么先长出一批超级系列」，不展开成萌娃社会史。</p>
+</div>
+</section>
+
+<section>
+<h2><span class="sec-num">06</span>把「无主超级系列」变成可测的指标</h2>
+<p class="sec-sub">如果这不是单个作者的作品，那它应该怎么研究？下面这套指标，是本书用糯糯样本试出来的尺子。</p>
+<div class="panel">
+<div class="tablewrap"><table>
+<thead><tr><th>维度</th><th>指标</th><th>糯糯样本</th></tr></thead>
+<tbody>
+<tr><td><b>规模</b></td><td>部数 / 季数 / 集数 / 总播放</td><td>30 部、7 正季、3,143 集、可观测 18.43M</td></tr>
+<tr><td><b>速度</b></td><td>首季到第 N 季天数 / 发布间隔</td><td>114 天到 S7；间隔 9–36 天</td></tr>
+<tr><td><b>结构</b></td><td>正季 / 前传 / 番外 / 衍生占比</td><td>7 / 13 / 3 / 7（按部数）；前传变体占集数 50.3%</td></tr>
+<tr><td><b>名称漂移</b></td><td>错字、标点、别名变体数</td><td>前转、括号前传、全都慌了、云/丹/诺诺变体</td></tr>
+<tr><td><b>公共母题溢出</b></td><td>严格同题 ÷ 宽松关键词命中</td><td>30 ÷ 778 = 3.9%</td></tr>
+<tr><td><b>流量集中</b></td><td>首季占可观测总播放</td><td>S1 64.8%；S2–S6 百万级</td></tr>
+<tr><td><b>权属集中</b></td><td>作者 / 出品方 / 平台集中度</td><td>当前 8787 条目 ip_id、work_id、出品方多为空，无法判断权属；全部平台=红果</td></tr>
+</tbody>
+</table></div>
+<p class="note">「公共母题溢出」是这套研究里最值得追踪的指标：严格同题只有 30 部，但宽松关键词已经命中 778 条；说明「糯糯」这个名字被大量其他萌宝故事借走，IP 的边界已经从作品缩成一个名字。</p>
+</div>
+<div class="quote">超级 IP 过去靠组织能力养：编剧室、制作线、授权、平台分发，都是人。AI 把制作成本压下来之后，超级系列可能不再由一家公司拥有，而是由一个公共名字、一个固定人设和平台搜索结果共同养出来。它看起来像 IP，却没有 IP 的边界和授权关系——这就是「无主超级系列」。</div>
+<div class="panel">
+ <h3 style="margin:0 0 6px;font-size:15px">法律上留一句余地</h3>
+ <p style="margin:0;font-size:13px;color:var(--ink2)">「IP」不是申请制，著作权自作品完成即产生；但角色名、剧名单独维权比较弱，通常要靠商标注册、著作权登记、平台授权和投诉一起形成壁垒。原作者没做这些，不等于别人逐帧抄袭剧情也合法；更准确的说法是：<b>「糯糯」进入了事实上的公共命名池，成为无主超级系列</b>。本书用「无主超级系列 / 事实上的公共母题」来称呼它，不写「原作者放弃 IP」。</p>
+</div>
+</section>
+
+<section>
+<h2><span class="sec-num">07</span>附：30 部同题 / 同角色作品明细</h2>
+<p class="sec-sub">按发布时间排序；播放量只取 2026-12-25 快照，无记录标「无快照」。</p>
+<details open>
+<summary>展开 30 部明细</summary>
+<div class="tablewrap"><table>
+<thead><tr><th>#</th><th>作品</th><th>层级</th><th>集数</th><th>快照播放</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td><div class="ttl">糯糯下山，师兄们都慌了</div><div class="sub">玄幻修仙 · 2026-08-27</div></td><td><span class="badge c-red">正季</span></td><td class="num">63</td><td><span class="pnum">1193.9 万</span></td></tr><tr><td class="num">2</td><td><div class="ttl">糯糯下山，师兄们都慌了第二季</div><div class="sub">玄幻修仙 · 2026-09-05</div></td><td><span class="badge c-red">正季</span></td><td class="num">93</td><td><span class="pnum">205.5 万</span></td></tr><tr><td class="num">3</td><td><div class="ttl">糯糯下山，和戏精师妹闯翻杏林</div><div class="sub">古风权谋 · 2026-09-14</div></td><td><span class="badge c-teal">同角色衍生</span></td><td class="num">77</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">4</td><td><div class="ttl">糯糯下山，师兄们都慌了第三季</div><div class="sub">玄幻修仙 · 2026-09-17</div></td><td><span class="badge c-red">正季</span></td><td class="num">152</td><td><span class="pnum">195.5 万</span></td></tr><tr><td class="num">5</td><td><div class="ttl">糯糯下山，认个纨绔王爷当爹</div><div class="sub">古风权谋 · 2026-09-20</div></td><td><span class="badge c-teal">同角色衍生</span></td><td class="num">76</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">6</td><td><div class="ttl">丹糯糯下山，剑宗小师妹前传篇</div><div class="sub">玄幻修仙 · 2026-09-26</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">213</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">7</td><td><div class="ttl">糯糯下山，师兄们都慌了第四季</div><div class="sub">玄幻修仙 · 2026-10-01</div></td><td><span class="badge c-red">正季</span></td><td class="num">136</td><td><span class="pnum">95.1 万</span></td></tr><tr><td class="num">8</td><td><div class="ttl">诺诺下山前，青云剑宗那些事</div><div class="sub">玄幻修仙 · 2026-10-11</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">48</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">9</td><td><div class="ttl">云糯糯下山前传</div><div class="sub">玄幻修仙 · 2026-10-13</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">89</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">10</td><td><div class="ttl">糯糯下山，师兄们都慌了前传</div><div class="sub">玄幻修仙 · 2026-10-14</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">98</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">11</td><td><div class="ttl">糯糯下山，师兄们都慌了（前传）</div><div class="sub">玄幻修仙 · 2026-10-14</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">110</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">12</td><td><div class="ttl">糯糯下山前传：剑仙的掌心娇</div><div class="sub">玄幻修仙 · 2026-10-15</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">87</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">13</td><td><div class="ttl">云糯糯下山师兄们都慌了前传</div><div class="sub">玄幻修仙 · 2026-10-17</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">107</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">14</td><td><div class="ttl">糯糯下山：师兄们都慌了前传</div><div class="sub">玄幻修仙 · 2026-10-18</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">130</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">15</td><td><div class="ttl">糯糯下山，师兄们都慌了前传！</div><div class="sub">玄幻修仙 · 2026-10-19</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">147</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">16</td><td><div class="ttl">糯糯下山师兄们都慌了前传</div><div class="sub">玄幻修仙 · 2026-10-20</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">162</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">17</td><td><div class="ttl">糯糯下山，师兄们都慌了(前传)</div><div class="sub">玄幻修仙 · 2026-10-20</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">100</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">18</td><td><div class="ttl">糯糯下山，师兄们全都慌了番外篇第五季</div><div class="sub">玄幻修仙 · 2026-11-03</div></td><td><span class="badge c-indigo">番外</span></td><td class="num">32</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">19</td><td><div class="ttl">糯糯下山，师兄们都慌了第五季</div><div class="sub">玄幻修仙 · 2026-11-06</div></td><td><span class="badge c-red">正季</span></td><td class="num">142</td><td><span class="pnum">75.3 万</span></td></tr><tr><td class="num">20</td><td><div class="ttl">糯糯下山之剑仙奶爸</div><div class="sub">玄幻修仙 · 2026-11-07</div></td><td><span class="badge c-teal">同角色衍生</span></td><td class="num">115</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">21</td><td><div class="ttl">糯糯下山前传</div><div class="sub">玄幻修仙 · 2026-11-07</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">120</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">22</td><td><div class="ttl">糯糯下山,众师兄们都慌了番外篇第六季</div><div class="sub">玄幻修仙 · 2026-11-08</div></td><td><span class="badge c-indigo">番外</span></td><td class="num">31</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">23</td><td><div class="ttl">糯糯下山，师兄们全都慌了番外篇第六季</div><div class="sub">玄幻修仙 · 2026-11-11</div></td><td><span class="badge c-indigo">番外</span></td><td class="num">45</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">24</td><td><div class="ttl">糯糯下山寻亲</div><div class="sub">萌宝家庭 · 2026-11-13</div></td><td><span class="badge c-teal">同角色衍生</span></td><td class="num">38</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">25</td><td><div class="ttl">糯糯下山之高冷师尊变女儿奴</div><div class="sub">玄幻修仙 · 2026-11-20</div></td><td><span class="badge c-teal">同角色衍生</span></td><td class="num">122</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">26</td><td><div class="ttl">糯糯下山前转</div><div class="sub">玄幻修仙 · 2026-11-21</div></td><td><span class="badge c-ochre">前传/变体</span></td><td class="num">169</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">27</td><td><div class="ttl">糯糯下山，师兄们都慌了第六季</div><div class="sub">玄幻修仙 · 2026-11-27</div></td><td><span class="badge c-red">正季</span></td><td class="num">128</td><td><span class="pnum">77.3 万</span></td></tr><tr><td class="num">28</td><td><div class="ttl">萌宝糯糯下山啦</div><div class="sub">玄幻修仙 · 2026-12-16</div></td><td><span class="badge c-teal">同角色衍生</span></td><td class="num">106</td><td><span class="pnum">3.0 万</span></td></tr><tr><td class="num">29</td><td><div class="ttl">糯糯下山，师兄们都慌了第七季</div><div class="sub">玄幻修仙 · 2026-12-19</div></td><td><span class="badge c-red">正季</span></td><td class="num">164</td><td><span class="nodata">无快照</span></td></tr><tr><td class="num">30</td><td><div class="ttl">糯糯下山找五个师兄第一季</div><div class="sub">玄幻修仙 · 2026-12-21</div></td><td><span class="badge c-teal">同角色衍生</span></td><td class="num">43</td><td><span class="nodata">无快照</span></td></tr>
+</tbody>
+</table></div>
+</details>
+<p class="note">另有 3 条搜索误命中未列入：《福宝下山传》、《福星降临！将军爹爹我罩你》、《狸奴辞宫》。 全部 30 部平台均为红果；题材以玄幻修仙为主。</p>
+</section>
+
+<footer>
+<p><b>方法说明</b>：本页从 AI 漫剧数据库检索接口拉取 <code>q=糯糯下山</code>（33 条）与 <code>q=糯糯</code>（778 条）全部结果；按标题是否包含「糯糯/诺诺」去伪，再按标题结构分为正季、前传/变体、番外、同角色衍生。播放量来自《修仙短剧_播放量_2026-12-25.json》；不在快照里的作品不补 0。本页是《修仙指南》卷十一《短剧研究》短剧研究 01 的扩展样本，对应书中第 59.1 节；数据口径与书中一致。</p>
+</footer>
+</div>
+</body>
+</html>
