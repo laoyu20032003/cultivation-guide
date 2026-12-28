@@ -139,6 +139,9 @@ def build_sidebar(manifest: dict, chapter_by_id: dict) -> tuple[str, dict]:
             if legacy:
                 legacy_map[legacy] = f"p-{cid}"
             add_button(f"p-{cid}", f"{ch['no']:02d}", ch["nav_title"], ch.get("badge", ""))
+        for extra in vol.get("extras", []):
+            add_button(f"p-{extra['id']}", "◆", extra.get("nav_title", "本卷提到的作品"),
+                       extra.get("badge", ""), plain=True)
 
     if manifest.get("appendices"):
         parts.append('<div class="tree-group">附录 · 工艺问答录</div>')
@@ -214,12 +217,29 @@ def plan_chapter(entry: dict, ch_no: int, intro_html: str) -> dict:
         })
     return {
         "entry": entry,
+        "vol": None,
         "ch_no": ch_no,
         "soup": soup,
         "src": src,
         "sections": sections,
         "intro_html": intro_html,
     }
+
+
+def render_volume_extra(vol: dict, extra: dict, volume_by_id: dict) -> str:
+    """卷末附加页（如「本卷提到的作品」）：不计入章数、节号，只作为独立 view 排在卷末。"""
+    path = BOOK / extra["file"]
+    soup = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+    replace_tokens_in_soup(soup, {}, {}, volume_by_id)
+    view = soup.new_tag("section", attrs={
+        "class": "view works-view",
+        "id": f"p-{extra['id']}",
+        "data-volume-id": vol["id"],
+        "data-extra": "1",
+    })
+    for child in list(soup.contents):
+        view.append(child.extract() if isinstance(child, Tag) else NavigableString(str(child)))
+    return str(view)
 
 
 def render_chapter(plan: dict, section_by_id: dict, chapter_by_id: dict,
@@ -389,6 +409,7 @@ def build(output: Path) -> None:
         for idx, entry in enumerate(vol["chapters"]):
             ch = chapter_by_id[entry["id"]]
             plan = plan_chapter(entry, ch["no"], intro_html if idx == 0 else "")
+            plan["vol"] = vol
             chapter_plans.append(plan)
             section_counts[entry["id"]] = len(plan["sections"])
             for sec in plan["sections"]:
@@ -404,7 +425,18 @@ def build(output: Path) -> None:
     content_parts: list[str] = []
     for item in manifest["frontmatter"]:
         content_parts.append(render_page(item["id"], manifest, section_by_id, chapter_by_id, volume_by_id, section_counts, keywords))
-    content_parts.extend(chapter_html)
+    prev_vol_id = None
+    vol_by_id = {v["id"]: v for v in manifest["volumes"]}
+    for plan, view_html in zip(chapter_plans, chapter_html):
+        vid = plan["vol"]["id"]
+        if prev_vol_id is not None and vid != prev_vol_id:
+            for extra in vol_by_id[prev_vol_id].get("extras", []):
+                content_parts.append(render_volume_extra(vol_by_id[prev_vol_id], extra, volume_by_id))
+        content_parts.append(view_html)
+        prev_vol_id = vid
+    if prev_vol_id is not None:
+        for extra in vol_by_id[prev_vol_id].get("extras", []):
+            content_parts.append(render_volume_extra(vol_by_id[prev_vol_id], extra, volume_by_id))
     for item in manifest.get("appendices", []):
         content_parts.append(render_page(item["id"], manifest, section_by_id, chapter_by_id, volume_by_id, section_counts, keywords))
     for group in manifest.get("skills", []):

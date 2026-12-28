@@ -1,0 +1,393 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""build_volume_works.py — 为卷十一/十二生成本卷提到的作品页。
+
+设计：
+- 不把作品卡塞进正文；每卷末尾新增「本卷提到的作品」页。
+- 重点作品用大卡（复用 .pick 样式，有二维码放二维码，没有则放印章）。
+- 其余作品做成「按章速查」的紧凑小卡网格，不是纯文字 list。
+- 只收正文里用《》提到的作品；同一作品多章出现时归到首次出现章节。
+"""
+from __future__ import annotations
+
+import html
+import json
+import os
+import re
+import sqlite3
+from collections import Counter, defaultdict
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+BOOK = ROOT / "book"
+QR_DIR = ROOT / "assets" / "qr"
+DB = Path(r"D:\DeepSeek\AI漫剧数据库\data\manju.db")
+TARGET_VOLUMES = ("短剧研究", "题材研究")
+FOCUS_N = 10
+
+# 正文里出现的简称/异名，归并到统一检索词
+ALIASES = {
+    "凡人": "凡人修仙传",
+    "凡人仙葫": "凡人仙葫第一季",
+    "快穿": "快穿之肆意人生",
+    "遮天": "遮天：第一季",
+    "哪吒2": "哪吒之魔童闹海",
+    "封神2": "封神第二部：战火西岐",
+    "浪浪山": "浪浪山小妖怪",
+    "逆天萌兽": "逆天萌兽：绝世妖女倾天下了第二季",
+    "一梦青玄": "一梦青玄，团宠小师妹一剑毁天灭地",
+    "穿越七零": "穿越七零：家主是修仙者",
+    "公路求生": "公路求生：我的载具是飞剑",
+    "八十才修仙": "八十才修仙：圣女上门赐仙缘",
+    "凡人鼠鼠修仙传": "凡人鼠鼠修仙传第一季",
+    "凡人鼠鼠": "凡人鼠鼠修仙传第一季",
+    "乱改功法": "乱改功法：无灵根也能修仙第一季",
+    "无灵证道": "谁说没灵根不能修仙的？之无灵证道",
+    "糯糯下山": "糯糯下山，师兄们都慌了",
+    "星尘归途1…75": "星尘归途1",
+    "一颗凤凰蛋": "一颗凤凰蛋，助我扶摇上青云",
+    "归墟": "归墟第一季",
+    "灵葫仙缘": "灵葫仙缘：凡夫问道",
+    "凡人修仙之一罐灵草到道祖第一季": "凡人修仙之一罐灵草到道祖",
+    "我合成了全世界第1季": "我合成了全世界",
+    "皓首问道": "皓首问道之百岁登仙路",
+    "浩首问道": "皓首问道之百岁登仙路",
+}
+SKIP_EXACT = {"找爹娘/寻亲", "2025 年度中国网络文学发展报告", "2024 中国网络文学蓝皮书",
+             "浩然正气诀", "轮回诀"}  # 后两个是书内功法/道具名，不是独立作品
+EXTERNAL_KIND = {
+    "哪吒之魔童闹海": "电影", "哪吒之魔童降世": "电影", "阿凡达3": "电影", "阿凡达": "电影",
+    "流浪地球2": "电影", "熊出没·重启未来": "电影", "封神第二部：战火西岐": "电影",
+    "浪浪山小妖怪": "电影", "侏罗纪世界：重生": "电影", "哥斯拉大战金刚2：帝国崛起": "电影",
+    "我的世界大电影": "电影", "新驯龙高手": "电影", "星球大战": "电影", "星际宝贝史迪奇": "电影",
+    "沙丘": "电影", "疯狂动物城2": "电影", "超人": "电影", "鬼灭之刃": "动画",
+    "三体": "小说/剧集", "斗破苍穹": "小说/动画", "凡人修仙传：风起天南": "动画",
+    "胖灵的饭馆": "红果/其他", "小胖灵日常": "红果/其他", "胎珠传": "红果/其他",
+}
+
+CN_NUM = "零一二三四五六七八九"
+
+
+def cn_num(n: int) -> str:
+    if n < 10:
+        return CN_NUM[n]
+    tens, ones = divmod(n, 10)
+    return ("" if tens == 1 else CN_NUM[tens]) + "十" + (CN_NUM[ones] if ones else "")
+
+
+def norm(s: str) -> str:
+    s = (s or "").strip().lower()
+    s = re.sub(r"[\s《》·：:！!？?，,。.\-—–…（）()【】\[\]「」\"'“”‘’]", "", s)
+    s = s.replace("第一季", "1季").replace("第二季", "2季").replace("第三季", "3季")
+    s = re.sub(r"第(\d+)季", r"\1季", s)
+    return s
+
+
+def strip_season(s: str) -> str:
+    return re.sub(r"(第?[0-9一二三四五六七八九十]+季)$", "", norm(s))
+
+
+def load_works():
+    con = sqlite3.connect(f"file:{DB.as_posix()}?mode=ro", uri=True)
+    con.row_factory = sqlite3.Row
+    rows = con.execute(
+        """SELECT d.series_id, d.name, d.intro, d.tags, d.episode_cnt,
+                  m.play_cnt, m.episode_cnt AS meta_eps, m.status,
+                  w.ai_class
+           FROM detail d
+           LEFT JOIN hongguo_series_meta m ON m.series_id=d.series_id
+           LEFT JOIN (
+             SELECT series_id,
+               CASE
+                 WHEN djb_label='AI短剧' OR human_verdict='AI短剧' OR class3='AI短剧' OR channel='AI剧' THEN 'AI'
+                 WHEN djb_label='真人短剧' OR human_verdict='真人短剧' OR class3='真人短剧' THEN '真人'
+                 ELSE '未知' END AS ai_class
+             FROM work
+           ) w ON w.series_id=d.series_id"""
+    ).fetchall()
+    con.close()
+    exact, by_norm, list_all = {}, defaultdict(list), []
+    for r in rows:
+        if not r["name"]:
+            continue
+        item = dict(r)
+        item["episode_cnt"] = r["episode_cnt"] or r["meta_eps"]
+        try:
+            item["tags"] = json.loads(r["tags"] or "[]")
+        except Exception:  # noqa: BLE001
+            item["tags"] = []
+        exact.setdefault(r["name"], []).append(item)
+        by_norm[norm(r["name"])].append(item)
+        list_all.append(item)
+    return exact, by_norm, list_all
+
+
+def resolve_work(title: str, exact: dict, by_norm: dict):
+    q = ALIASES.get(title, title).strip()
+    cand = []
+    if q in exact:
+        cand = exact[q]
+    elif norm(q) in by_norm:
+        cand = by_norm[norm(q)]
+    else:
+        nq = norm(q)
+        base = strip_season(q)
+        # 前缀/包含匹配（长标题简称），取唯一或播放量最高的
+        for k, v in by_norm.items():
+            if len(nq) >= 4 and (k.startswith(nq) or (len(base) >= 4 and k.startswith(base)) or nq in k):
+                cand.extend(v)
+    if not cand:
+        return None
+    qr_dir = QR_DIR
+    def score(it):
+        sid = str(it["series_id"])
+        return (
+            1 if (qr_dir / f"{sid}.svg").exists() else 0,
+            it.get("play_cnt") or 0,
+            1 if it.get("name") == q else 0,
+        )
+    # 去重
+    seen, uniq = set(), []
+    for it in cand:
+        sid = str(it["series_id"])
+        if sid not in seen:
+            seen.add(sid)
+            uniq.append(it)
+    uniq.sort(key=score, reverse=True)
+    return uniq[0]
+
+
+def extract_mentions(vol: dict, chapter_meta: dict):
+    """返回 {canonical_title: {'count', 'chapters': [(no,title,id)], 'raw': set}}"""
+    mentions = {}
+    for entry in vol["chapters"]:
+        cid = entry["id"]
+        ch = chapter_meta[cid]
+        raw = (BOOK / entry["file"]).read_text(encoding="utf-8")
+        soup = BeautifulSoup(raw, "html.parser")
+        src = soup.select_one("section.chapter-source")
+        text = src.get_text(" ") if src else soup.get_text(" ")
+        for m in re.finditer(r"《([^》]{1,60})》", text):
+            t = m.group(1).strip()
+            if not t or len(t) < 2 or t in SKIP_EXACT or "/" in t or "报告" in t or "蓝皮书" in t:
+                continue
+            t = ALIASES.get(t, t)
+            rec = mentions.setdefault(t, {"canonical": t, "raw": set(), "chapters": [], "count": 0})
+            rec["raw"].add(m.group(1).strip())
+            rec["count"] += 1
+            # 同一作品在每章只记一次章节
+            if cid not in [c[2] for c in rec["chapters"]]:
+                rec["chapters"].append((ch["no"], ch["title"], cid))
+    return mentions
+
+
+def fmt_play(n):
+    if n is None:
+        return ""
+    n = int(n)
+    if n >= 100000000:
+        return f"{n / 100000000:.1f} 亿"
+    if n >= 10000:
+        return f"{n / 10000:.1f} 万"
+    return str(n)
+
+
+def trim_intro(s: str, limit: int = 96) -> str:
+    s = re.sub(r"\s+", " ", (s or "").strip())
+    if len(s) <= limit:
+        return s
+    return s[:limit].rstrip("，。； ") + "…"
+
+
+def render_big_card(rec: dict) -> str:
+    w = rec["work"]
+    sid = str(w["series_id"]) if w else ""
+    title = w["name"] if w else rec["canonical"]
+    tags = [t for t in (w.get("tags") or []) if isinstance(t, str)][:3] if w else []
+    tag_line = " · ".join(tags) if tags else ("红果短剧" if w else "书内提到的作品")
+    if w and w.get("ai_class") and w["ai_class"] != "未知":
+        tag_line = f"{tag_line} · {w['ai_class']}"
+    eps = (w or {}).get("episode_cnt")
+    play = (w or {}).get("play_cnt")
+    meta_bits = []
+    if eps:
+        meta_bits.append(f"<b>{int(eps)}</b> 集")
+    if play is not None:
+        meta_bits.append(f"播放 {fmt_play(play)}")
+    if not meta_bits and w:
+        meta_bits.append("红果站内可搜")
+    meta_html = " · ".join(meta_bits) if meta_bits else "本卷对照案例"
+    intro = trim_intro((w or {}).get("intro") or "") if w else ""
+    if not intro:
+        intro = "本卷提到的作品；尚未匹配到红果条目，不强行补数据。"
+    qr_path = QR_DIR / f"{sid}.svg" if sid else None
+    if qr_path and qr_path.exists():
+        right = (
+            f'<div class="pick-qr"><img alt="《{html.escape(title)}》红果免费短剧扫码观看二维码" '
+            f'src="assets/qr/{sid}.svg"/><p>红果免费短剧 App<br>扫码观看</p></div>'
+        )
+    elif w:
+        right = (
+            '<div class="pick-qr"><div class="qr-seal"><b>红</b><span>红果短剧</span></div>'
+            '<p>红果免费短剧 App<br>站内搜索剧名</p></div>'
+        )
+    else:
+        right = (
+            '<div class="pick-qr"><div class="qr-seal qr-seal-grey"><b>阅</b><span>书内对照</span></div>'
+            '<p>非红果条目<br>不强行配二维码</p></div>'
+        )
+    chs = "、".join(f"第{c[0]}章" for c in rec["chapters"])
+    return f'''
+<div class="pick{'' if w else ' pick-ext'}" id="work-{html.escape(sid or norm(title))}">
+<div class="pick-body">
+<div class="pick-tag">{html.escape(tag_line)}</div>
+<h4>{html.escape(title)}</h4>
+<p class="pick-meta">{meta_html}</p>
+<p class="pick-intro">{html.escape(intro)}</p>
+<p class="pick-why">本卷提到：{chs} · 提及 {rec['count']} 次</p>
+</div>
+{right}
+</div>'''
+
+
+def render_mini_card(rec: dict) -> str:
+    w = rec["work"]
+    title = w["name"] if w else rec["canonical"]
+    sid = str(w["series_id"]) if w else ""
+    kind = "红果" if w else EXTERNAL_KIND.get(title, "其他")
+    if w and w.get("ai_class") and w["ai_class"] != "未知":
+        kind += f" · {w['ai_class']}"
+    bits = []
+    if w:
+        eps = w.get("episode_cnt")
+        if eps:
+            bits.append(f"{int(eps)} 集")
+        if w.get("play_cnt") is not None:
+            bits.append(f"播放 {fmt_play(w['play_cnt'])}")
+    if not bits:
+        bits = ["书内对照 · 未匹配红果数据"]
+    tags = [t for t in ((w or {}).get("tags") or []) if isinstance(t, str)][:2]
+    tags_html = f'<p class="wm-tags">{html.escape(" / ".join(tags))}</p>' if tags else ""
+    more = ""
+    if len(rec["chapters"]) > 1:
+        more = f'<p class="wm-ch">另见 ' + "、".join(f"第{c[0]}章" for c in rec["chapters"][1:]) + "</p>"
+    qr = ' <span class="wm-qr">可扫码</span>' if (sid and (QR_DIR / f"{sid}.svg").exists()) else ""
+    return f'''
+<div class="work-mini" id="work-{html.escape(sid or norm(title))}">
+<div class="wm-top"><h4>{html.escape(title)}</h4><span class="wm-kind">{html.escape(kind)}{qr}</span></div>
+<p class="wm-meta">{html.escape(" · ".join(bits))}</p>
+{tags_html}{more}
+</div>'''
+
+
+def build_volume(vol: dict, vi: int, chapter_meta: dict, exact: dict, by_norm: dict) -> dict:
+    mentions = extract_mentions(vol, chapter_meta)
+    # 归并到 DB 条目（或保留外部作品）
+    merged = {}
+    for title, m in mentions.items():
+        w = resolve_work(title, exact, by_norm)
+        key = str(w["series_id"]) if w else ("ext:" + norm(title))
+        if key in merged:
+            merged[key]["count"] += m["count"]
+            merged[key]["raw"] |= m["raw"]
+            for ch in m["chapters"]:
+                if ch[2] not in [x[2] for x in merged[key]["chapters"]]:
+                    merged[key]["chapters"].append(ch)
+        else:
+            merged[key] = {"canonical": (w["name"] if w else title), "work": w,
+                           "count": m["count"], "raw": set(m["raw"]),
+                           "chapters": list(m["chapters"])}
+    recs = list(merged.values())
+    for r in recs:
+        r["chapters"].sort(key=lambda c: c[0])
+    # 重点：有红果条目优先；按提及次数、播放量、二维码
+    focus_pool = [r for r in recs if r["work"]]
+    focus_pool.sort(key=lambda r: (
+        -r["count"],
+        -(r["work"].get("play_cnt") or 0),
+        -len(r["chapters"]),
+    ))
+    focus = focus_pool[:FOCUS_N]
+    focus_keys = {id(r) for r in focus}
+    rest = [r for r in recs if id(r) not in focus_keys]
+    # 按首次出现章节分组
+    groups = defaultdict(list)
+    for r in rest:
+        groups[r["chapters"][0][0]].append(r)
+    for g in groups.values():
+        g.sort(key=lambda r: (-r["count"], r["canonical"]))
+    total = len(recs)
+    red = sum(1 for r in recs if r["work"])
+    qr = sum(1 for r in recs if r["work"] and (QR_DIR / f"{r['work']['series_id']}.svg").exists())
+
+    parts = []
+    parts.append('<div class="works-page">')
+    parts.append(f'''
+<div class="works-head">
+<p class="eyebrow">卷{cn_num(vi)} · 本卷提到的作品</p>
+<h2 class="title">本卷提到的作品</h2>
+<p class="works-lead">正文里用书名号提到的作品，统一收在这里。重点作品放在前面做成大卡；其余作品按首次出现的章节排成小卡，方便顺着章节回查，也不打断正文的阅读节奏。</p>
+<div class="works-stats"><span>共 <b>{total}</b> 部</span><span>可对应红果条目 <b>{red}</b> 部</span><span>有二维码 <b>{qr}</b> 部</span><span>重点卡 <b>{len(focus)}</b> 部</span></div>
+</div>''')
+    parts.append('<h3 class="sub-h">先看重点 <span>按提及频次与书内作用挑出 ' + str(len(focus)) + ' 部</span></h3>')
+    parts.append('<div class="drama-cards works-focus">')
+    for r in focus:
+        parts.append(render_big_card(r))
+    parts.append('</div>')
+    parts.append('<h3 class="sub-h">按章速查 <span>其余 ' + str(len(rest)) + ' 部；同一条目只在首次出现章节列一次</span></h3>')
+    for ch_no in sorted(groups):
+        ch_title = chapter_meta[vol["chapters"][0]["id"]]["title"]
+        for e in vol["chapters"]:
+            if chapter_meta[e["id"]]["no"] == ch_no:
+                ch_title = chapter_meta[e["id"]]["title"]
+                break
+        parts.append(f'<div class="works-group"><div class="works-group-head"><b>第 {ch_no} 章</b><span>{html.escape(ch_title)}</span><em>{len(groups[ch_no])} 部</em></div><div class="works-grid">')
+        for r in groups[ch_no]:
+            parts.append(render_mini_card(r))
+        parts.append('</div></div>')
+    parts.append('''
+<p class="works-foot">说明：这里只整理正文里用书名号提到的作品，不是完整片单；未匹配到红果条目的电影、动画或其他来源作品保留标题与“书内对照”标记，不猜集数、不补播放量。二维码仅对应红果免费短剧。</p>
+</div>''')
+    html_text = "\n".join(parts)
+    out_name = f"{vol['id']}-works.html"
+    (BOOK / "volumes" / out_name).write_text(html_text, encoding="utf-8")
+    extra = {
+        "id": f"volworks-{vol['id'][:8]}",
+        "file": f"volumes/{out_name}",
+        "nav_title": "本卷提到的作品",
+        "badge": f"{total} 部",
+    }
+    return {"extra": extra, "total": total, "red": red, "qr": qr, "focus": len(focus), "rest": len(rest)}
+
+
+def main():
+    manifest_path = BOOK / "manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    exact, by_norm, _ = load_works()
+    chapter_meta = {}
+    no = 0
+    for vol in manifest["volumes"]:
+        for e in vol["chapters"]:
+            soup = BeautifulSoup((BOOK / e["file"]).read_text(encoding="utf-8"), "html.parser")
+            src = soup.select_one("section.chapter-source")
+            if src is None:
+                raise ValueError(f"missing chapter source: {e['file']}")
+            no += 1
+            chapter_meta[e["id"]] = {
+                "no": no,
+                "title": (src.get("data-title") or src.get("data-nav-title") or "").strip(),
+                "nav_title": (src.get("data-nav-title") or src.get("data-title") or "").strip(),
+            }
+    for vi, vol in enumerate(manifest["volumes"], start=1):
+        if vol.get("name") not in TARGET_VOLUMES:
+            continue
+        res = build_volume(vol, vi, chapter_meta, exact, by_norm)
+        vol["extras"] = [res["extra"]]
+        print(json.dumps({"volume": vi, "name": vol["name"], **{k: v for k, v in res.items() if k != "extra"}}, ensure_ascii=False))
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

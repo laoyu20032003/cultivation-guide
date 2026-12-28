@@ -225,6 +225,34 @@ td .arrow{color:var(--gold)}
 .fig-in.tall figcaption{text-align:center}
 @media (max-width:900px){.fig-in.tall img{max-width:78%}}
 
+/* 数据图 */
+.data-fig{margin:18px 0;padding:14px 16px 10px;border:1px solid var(--line);background:#fcf8ec;border-radius:2px;break-inside:avoid;page-break-inside:avoid}
+.df-title{font-family:"Noto Serif SC",serif;font-size:14px;font-weight:700;color:var(--ink);line-height:1.5;margin-bottom:2px}
+.df-sub{font-size:11.5px;color:var(--ink-3);line-height:1.55;margin-bottom:8px}
+.df-bars{display:flex;align-items:flex-end;justify-content:space-around;gap:10px;height:160px;padding:8px 4px 0;border-bottom:1px solid #c9bda5}
+.df-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:5px;min-width:0}
+.df-val{font-size:11.5px;font-weight:700;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.df-bar{width:100%;max-width:62px;border-radius:2px 2px 0 0;min-height:4px}
+.df-bar.na{height:4px;background:repeating-linear-gradient(90deg,#b9ad95 0 4px,transparent 4px 8px)}
+.df-lab{font-size:11px;color:var(--ink-3);text-align:center;line-height:1.35}
+.df-lab b{color:var(--ink-2);font-weight:600}
+.df-timeline{display:flex;align-items:center;justify-content:space-between;gap:2px;padding:12px 4px 4px;overflow:hidden}
+.df-node{flex:0 0 auto;text-align:center;font-size:10.5px;line-height:1.25;color:var(--ink-2);min-width:34px}
+.df-node b{display:inline-block;width:22px;height:22px;line-height:22px;border-radius:50%;background:#2f6b63;color:#fff;font-size:10px}
+.df-node.s1 b{background:#9e2f23}
+.df-gap{flex:1;position:relative;text-align:center;font-size:10px;color:var(--ink-3);white-space:nowrap;padding-top:2px}
+.df-gap::before{content:"";display:block;height:1px;background:#c9bda5;margin:0 2px 4px}
+.df-axis{display:flex;justify-content:space-between;font-size:10.5px;color:var(--ink-3);padding-top:7px}
+.df-row{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:12px;color:var(--ink-2)}
+.df-row .name{flex:0 0 150px;line-height:1.45}
+.df-row .track{flex:1;height:16px;background:#eee4cd;overflow:hidden}
+.df-row .fill{height:100%;min-width:4px}
+.df-row .num{flex:0 0 58px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.data-fig figcaption{font-family:"Noto Sans SC",sans-serif;font-size:10.5px;color:var(--ink-3);letter-spacing:.04em;margin-top:7px;line-height:1.65}
+.data-fig table.tight{font-size:12.5px;margin:4px 0}
+.data-fig table.tight th,.data-fig table.tight td{padding:6px 8px;line-height:1.55}
+@media (max-width:700px){.df-row .name{flex-basis:105px}.df-timeline{overflow-x:auto}.df-bars{height:140px}}
+
 /* 条文 */
 .clause{margin:20px 0;padding:22px 26px;background:#211f1a;color:#e8e0cc;border-radius:2px;box-shadow:var(--shadow);font-size:15px;line-height:1.95}
 .clause-no{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.28em;color:#c9a55c;margin-bottom:8px}
@@ -274,8 +302,39 @@ td .arrow{color:var(--gold)}
 .pick .pick-src p{font-family:"Noto Sans SC",sans-serif;font-size:10px;line-height:1.55;color:#6f6758;margin:7px 0 0;letter-spacing:.02em}
 .pick-source .pick-meta a{color:var(--teal);text-decoration:none;border-bottom:1px dotted rgba(47,107,99,.55)}
 .pick-source .pick-meta a:hover{border-bottom-style:solid}
+.pick .pick-why{margin:5px 0 0;font-family:"Noto Sans SC",sans-serif;font-size:10.5px;line-height:1.55;color:var(--gold);letter-spacing:.02em}
+.pick .qr-seal{width:96px;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#9e2f23;color:#fbf4dd;border-radius:2px;box-shadow:inset 0 0 0 2px rgba(255,248,225,.62),inset 0 0 0 5px #9e2f23,inset 0 0 0 6px rgba(255,248,225,.38);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.pick .qr-seal b{font-family:"Noto Serif SC",serif;font-size:38px;line-height:1;font-weight:700;margin-top:-2px}
+.pick .qr-seal span{font-family:"Noto Sans SC",sans-serif;font-size:8px;letter-spacing:.18em;text-indent:.18em;color:rgba(255,247,224,.86);margin-top:5px}
+.pick .qr-seal-grey{background:#6f6758;box-shadow:inset 0 0 0 2px rgba(255,248,225,.5),inset 0 0 0 5px #6f6758,inset 0 0 0 6px rgba(255,248,225,.3)}
+
+/* 卷末·本卷提到的作品 */
+.works-head{margin:0 0 8px}
+.works-lead{font-size:15px;line-height:1.95;color:var(--ink-2);border-left:2px solid var(--gold);padding-left:14px;margin:14px 0 16px}
+.works-stats{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.works-stats span{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.04em;color:var(--ink-2);border:1px solid var(--line);background:#fbf6e6;padding:4px 10px;border-radius:999px}
+.works-stats b{color:var(--red);font-weight:700}
+.works-focus{margin-bottom:6px}
+.works-group{margin:0 0 22px}
+.works-group-head{display:flex;align-items:baseline;gap:10px;padding:7px 0 8px;border-bottom:1px solid var(--line);margin-bottom:10px;break-after:avoid;page-break-after:avoid}
+.works-group-head b{font-family:"Noto Sans SC",sans-serif;font-size:11.5px;letter-spacing:.08em;color:var(--red);white-space:nowrap}
+.works-group-head span{font-size:14.5px;color:var(--ink);font-weight:600;line-height:1.5}
+.works-group-head em{margin-left:auto;font-style:normal;font-family:"Noto Sans SC",sans-serif;font-size:10.5px;color:var(--ink-3);white-space:nowrap}
+.works-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.work-mini{border:1px solid var(--line);border-left:2px solid #b7a273;background:#fbf6e6;padding:11px 13px 10px;border-radius:2px;break-inside:avoid;page-break-inside:avoid}
+.wm-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.work-mini h4{margin:0;font-size:14px;line-height:1.5;letter-spacing:.01em;font-weight:700}
+.wm-kind{flex:none;font-family:"Noto Sans SC",sans-serif;font-size:9.5px;line-height:1.5;color:var(--teal);border:1px solid rgba(46,91,85,.35);background:#f7f2e2;padding:1px 5px;border-radius:999px;white-space:nowrap}
+.wm-qr{color:var(--red);font-size:9px;border:0}
+.wm-meta{margin:4px 0 0;font-family:"Noto Sans SC",sans-serif;font-size:10.5px;line-height:1.55;color:var(--ink-3)}
+.wm-tags{margin:2px 0 0;font-size:11.5px;line-height:1.55;color:var(--ink-2)}
+.wm-ch{margin:2px 0 0;font-family:"Noto Sans SC",sans-serif;font-size:10px;line-height:1.5;color:var(--gold)}
+.works-foot{margin:22px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:12px;line-height:1.8;color:var(--ink-3)}
 @media (max-width:640px){
   .drama-cards{width:100%}
+  .works-grid{grid-template-columns:1fr}
+  .works-group-head{flex-wrap:wrap}
+  .works-group-head em{margin-left:0}
   .pick{flex-direction:column;padding:12px 14px}
   .pick .pick-body{padding-right:0}
   .pick .pick-qr{width:auto;border-left:0;border-top:1px dashed #cdbc95;margin-top:10px;padding:10px 0 0;flex-direction:row;gap:12px;justify-content:flex-start;text-align:left}
@@ -294,6 +353,11 @@ td .arrow{color:var(--gold)}
   .pick .pick-src .src-block{width:25mm;height:25mm}
   .pick .pick-src .src-block b{font-size:10.5mm}
   .pick .pick-src .src-block span{font-size:2.2mm;bottom:1.8mm}
+  .pick .qr-seal{width:25mm;height:25mm}
+  .pick .qr-seal b{font-size:10.5mm}
+  .pick .qr-seal span{font-size:2.2mm;margin-top:1.2mm}
+  .work-mini{break-inside:avoid;page-break-inside:avoid}
+  .works-group-head{break-after:avoid;page-break-after:avoid}
 }
 
 /* 翻页 */
