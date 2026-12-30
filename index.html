@@ -277,8 +277,8 @@ td .arrow{color:var(--gold)}
 /* 章节内短剧卡 */
 .drama-cards{display:flex;flex-direction:column;gap:12px;width:96%;max-width:760px;margin:18px auto 2px}
 .drama-label{font-family:"Noto Sans SC",sans-serif;font-size:10.5px;letter-spacing:.18em;color:var(--gold);margin:0 0 1px;padding-left:2px}
-.pick{position:relative;display:flex;align-items:stretch;width:100%;padding:14px 18px;border:1.2px solid #b7a273;background:#faf5e5;border-radius:2px;break-inside:avoid;page-break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}
-.pick::after{content:"";position:absolute;inset:4px;border:1px solid rgba(183,162,115,.42);pointer-events:none}
+.pick{position:relative;display:flex;align-items:stretch;width:100%;padding:10px 14px;border:16px solid transparent;border-image:url("assets/frames/pick-frame.png") 120 / 16px stretch;border-radius:0;outline:1px solid rgba(165,52,42,.55);outline-offset:-1px;background:#faf5e5;break-inside:avoid;page-break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.pick::after{display:none}
 .pick .pick-body{flex:1;min-width:0;padding-right:16px;position:relative;z-index:1}
 .pick .pick-tag{font-family:"Noto Sans SC",sans-serif;font-size:10px;letter-spacing:.14em;color:var(--gold);margin:0 0 2px;line-height:1.5}
 .pick h4{margin:0 0 2px;font-size:15.5px;line-height:1.45;letter-spacing:.02em}
@@ -321,9 +321,11 @@ td .arrow{color:var(--gold)}
 .works-group-head span{font-size:14.5px;color:var(--ink);font-weight:600;line-height:1.5}
 .works-group-head em{margin-left:auto;font-style:normal;font-family:"Noto Sans SC",sans-serif;font-size:10.5px;color:var(--ink-3);white-space:nowrap}
 .works-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.work-mini{border:1px solid var(--line);border-left:2px solid #b7a273;background:#fbf6e6;padding:11px 13px 10px;border-radius:2px;break-inside:avoid;page-break-inside:avoid}
+.work-mini{position:relative;border:1px solid #cbb88f;border-left:3px solid #b08a45;background:linear-gradient(180deg,#fefbf0 0%,#f7f0da 100%);padding:11px 13px 10px 14px;border-radius:2px;break-inside:avoid;page-break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.work-mini::after{content:"";position:absolute;inset:3px;border:1px solid rgba(169,133,63,.36);border-radius:1px;pointer-events:none}
+.work-mini > *{position:relative;z-index:1}
 .wm-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
-.work-mini h4{margin:0;font-size:14px;line-height:1.5;letter-spacing:.01em;font-weight:700}
+.work-mini h4{margin:0;font-size:14.5px;line-height:1.45;letter-spacing:.01em;font-weight:700}
 .wm-kind{flex:none;font-family:"Noto Sans SC",sans-serif;font-size:9.5px;line-height:1.5;color:var(--teal);border:1px solid rgba(46,91,85,.35);background:#f7f2e2;padding:1px 5px;border-radius:999px;white-space:nowrap}
 .wm-qr{color:var(--red);font-size:9px;border:0}
 .wm-meta{margin:4px 0 0;font-family:"Noto Sans SC",sans-serif;font-size:10.5px;line-height:1.55;color:var(--ink-3)}
@@ -335,7 +337,7 @@ td .arrow{color:var(--gold)}
   .works-grid{grid-template-columns:1fr}
   .works-group-head{flex-wrap:wrap}
   .works-group-head em{margin-left:0}
-  .pick{flex-direction:column;padding:12px 14px}
+  .pick{flex-direction:column;padding:10px 12px;border-width:12px;border-image-width:12px}
   .pick .pick-body{padding-right:0}
   .pick .pick-qr{width:auto;border-left:0;border-top:1px dashed #cdbc95;margin-top:10px;padding:10px 0 0;flex-direction:row;gap:12px;justify-content:flex-start;text-align:left}
   .pick .pick-qr img{width:88px;height:88px;flex:none}
@@ -409,7 +411,7 @@ td .arrow{color:var(--gold)}
 <button class="tree-item plain" data-target="p-notes"><span class="no">·</span>凡例</button>
 <button class="tree-item plain" data-target="p-db"><span class="no">·</span>数据：修仙短剧</button>
 <button class="tree-item plain" data-target="p-longseries"><span class="no">·</span>专题：修仙长剧</button>
-<button class="tree-item plain" data-target="p-index"><span class="no">·</span>章节索引（77 章）</button>
+<button class="tree-item plain" data-target="p-index"><span class="no">·</span>章节索引（90 章）</button>
 <div class="tree-group">卷一 · 落地</div>
 <button class="tree-item" data-target="p-dec4fdfe-972e-576b-bb01-7d3c929b717f"><span class="no">01</span>修仙界的形状</button>
 <button class="tree-item" data-target="p-bc42a610-6cac-530e-af06-e5d2504d8993"><span class="no">02</span>怎么到修仙界</button>
@@ -496,12 +498,29 @@ td .arrow{color:var(--gold)}
 <button class="tree-item" data-target="p-66ee0c04-664a-441e-a816-3c89dff66fa5"><span class="no">71</span>星际修仙</button>
 <button class="tree-item" data-target="p-2f2f1eb0-1e47-49d7-81fb-2beb9c7d34c6"><span class="no">72</span>科幻与玄幻</button>
 <button class="tree-item plain" data-target="p-volworks-aacd72e2"><span class="no">◆</span>本卷提到的作品<span class="badge">116 部</span></button>
-<div class="tree-group">卷十三 · 附录</div>
-<button class="tree-item" data-target="p-6c06db19-514e-573e-9b0d-005efe63a98e"><span class="no">73</span>丹药图鉴</button>
-<button class="tree-item" data-target="p-c93a5304-76f8-5f8d-baf6-b074c81d4988"><span class="no">74</span>修仙黑话</button>
-<button class="tree-item" data-target="p-6230ee28-5485-5c63-9647-4ecd9b8482df"><span class="no">75</span>修仙源流</button>
-<button class="tree-item" data-target="p-f28d6402-2663-5269-bc32-97d510844ef2"><span class="no">76</span>关键词速查</button>
-<button class="tree-item" data-target="p-4498ac53-c6de-52ab-bd57-7911543d8d9b"><span class="no">77</span>生存自查表</button></nav>
+<div class="tree-group">卷十三 · 研究专题</div>
+<button class="tree-item" data-target="p-22dec8c1-27f7-4db6-98db-2c5a8cf8477a"><span class="no">73</span>长度甜区</button>
+<button class="tree-item" data-target="p-73db1cec-f84e-4567-a3e8-d2a2430bd3d6"><span class="no">74</span>男频修仙</button>
+<button class="tree-item" data-target="p-252f30c3-b51a-4f7c-a775-ab5925c470bb"><span class="no">75</span>AI漫剧 vs 真人</button>
+<button class="tree-item" data-target="p-628a3190-670e-4b33-b19f-5ee5a0c53748"><span class="no">76</span>黄金前五秒</button>
+<button class="tree-item" data-target="p-12d539a1-889d-49fb-be90-a634a9b803a8"><span class="no">77</span>黄金简介</button>
+<button class="tree-item" data-target="p-5274c556-f493-46ef-8ef5-c0a5cfe92a5a"><span class="no">78</span>现代职业修仙</button>
+<button class="tree-item plain" data-target="p-volworks-bc73250d"><span class="no">◆</span>本卷提到的作品<span class="badge">47 部</span></button>
+<div class="tree-group">卷十四 · 短剧出海</div>
+<button class="tree-item" data-target="p-41b99773-e99c-4012-b94c-81183d54f3a7"><span class="no">79</span>出海前史</button>
+<button class="tree-item" data-target="p-5767f36b-3d1d-40c4-9b5d-0c8f64432e50"><span class="no">80</span>平台战争</button>
+<button class="tree-item" data-target="p-759d08dc-face-4c34-9948-babe128564ac"><span class="no">81</span>付费与投流</button>
+<button class="tree-item" data-target="p-6168032b-29d6-493a-98c3-137711f66707"><span class="no">82</span>制作方式</button>
+<button class="tree-item" data-target="p-cad78682-be89-4281-884e-cadec4b33087"><span class="no">83</span>题材与人群</button>
+<button class="tree-item" data-target="p-a3ced59e-91a4-49c2-b6fc-5d955afdadc1"><span class="no">84</span>AI 之后的出海</button>
+<button class="tree-item" data-target="p-615d3f27-9b39-42de-a5e4-f295037baea1"><span class="no">85</span>海外修仙热</button>
+<button class="tree-item plain" data-target="p-volworks-2d386275"><span class="no">◆</span>本卷提到的作品<span class="badge">7 部</span></button>
+<div class="tree-group">卷十五 · 附录</div>
+<button class="tree-item" data-target="p-6c06db19-514e-573e-9b0d-005efe63a98e"><span class="no">86</span>丹药图鉴</button>
+<button class="tree-item" data-target="p-c93a5304-76f8-5f8d-baf6-b074c81d4988"><span class="no">87</span>修仙黑话</button>
+<button class="tree-item" data-target="p-6230ee28-5485-5c63-9647-4ecd9b8482df"><span class="no">88</span>修仙源流</button>
+<button class="tree-item" data-target="p-f28d6402-2663-5269-bc32-97d510844ef2"><span class="no">89</span>关键词速查</button>
+<button class="tree-item" data-target="p-4498ac53-c6de-52ab-bd57-7911543d8d9b"><span class="no">90</span>生存自查表</button></nav>
 </aside>
 <!-- ===== 右侧章节内容 ===== -->
 <main class="content" id="content">
@@ -512,11 +531,11 @@ td .arrow{color:var(--gold)}
 <p class="kicker">第 0.3 版 · 看剧版</p>
 <h1>修仙<span>指南</span></h1>
 <p class="lead">修仙不可逆，但指南会过期。</p>
-<p class="sub">13 卷，77 章，359 节。修仙界的规矩，全部来自修仙小说与短剧。先读，再背，最后自己填表。</p>
+<p class="sub">15 卷，90 章，411 节。修仙界的规矩，全部来自修仙小说与短剧。先读，再背，最后自己填表。</p>
 <ul class="meta">
-<li>卷数 <b>13</b></li>
-<li>章数 <b>77</b></li>
-<li>节数 <b>359</b></li>
+<li>卷数 <b>15</b></li>
+<li>章数 <b>90</b></li>
+<li>节数 <b>411</b></li>
 <li>修仙短剧样本 <b>23,803 部</b></li>
 <li>编者为 <b>穿越仙人（715131524@qq.com）</b></li>
 </ul>
@@ -569,7 +588,7 @@ td .arrow{color:var(--gold)}
 </div>
 <div class="note-card">
 <h4>0.1 骨架本（生命周期重排）</h4>
-<p>这一版先按「一个凡人从落地到终局」重排：<b>落地 → 外挂 → 境界 → 宗门 → 资源 → 手艺 → 斗法 → 关系 → 变体 → 大道</b>，原「备考」四章与「丹药图鉴」移入最后的<b>附录</b>。<b>卷一 · 落地</b>、<b>卷二 · 外挂</b>、<b>卷三 · 境界</b>、<b>卷四 · 宗门</b>、<b>卷五 · 资源</b>、<b>卷六 · 手艺</b>、<b>卷七 · 斗法</b>、<b>卷八 · 关系</b>、<b>卷九 · 变体</b>、<b>卷十 · 大道</b>共 58 章；0.2 新增<b>卷十一 · 短剧研究</b> 7 章（短剧研究：两个修仙萌娃、五大萌娃与各写各的十大萌娃、超级系列地图、标题学——长剧怎么给自己起名、人情母题——先有人接住，才有人飞升、外挂通胀——系统是标配，不是卖点、快餐修仙——一季一小时，仙界搬进办公室了吗？），<b>卷十二 · 题材研究</b> 7 章（短剧研究：升级仍是主流——变的是外衣，不变的是往上走、短剧研究：躺平修仙——嘴上不想升级，为什么还是升级了？、短剧研究：宗门为什么不出爆款——最大主类的百强困境、短剧研究：女频修仙——团宠是入口，关系才是升级单位、短剧研究：职业流修仙——御兽比炼丹更值钱？、短剧研究：星际修仙为什么难爆——场景不是越大越好、调研报告：科幻与玄幻——国外没有碾压，国内确实倒挂），<b>卷十三 · 附录</b> 5 章（丹药图鉴、修仙黑话、源流、关键词速查、生存自查表），全书 77 章均已按《穿越指南》的写法写满正文与自测三题。章节顺序以 <code>book/manifest.json</code> 为准；写满一章，就把该章小节里的「要目」占位换成正文，再运行 <code>python tools/build_book.py</code>。</p>
+<p>这一版先按「一个凡人从落地到终局」重排：<b>落地 → 外挂 → 境界 → 宗门 → 资源 → 手艺 → 斗法 → 关系 → 变体 → 大道</b>，原「备考」四章与「丹药图鉴」移入最后的<b>附录</b>。<b>卷一 · 落地</b>至<b>卷十 · 大道</b>共 58 章；<b>卷十一 · 短剧研究</b> 7 章（第 59–65 章），<b>卷十二 · 题材研究</b> 7 章（第 66–72 章），<b>卷十三 · 研究专题</b> 6 章（第 73–78 章：长度甜区、男频修仙、AI 漫剧 vs 真人修仙、黄金前五秒、黄金简介、现代职业修仙），<b>卷十四 · 短剧出海</b> 7 章（第 79–85 章：出海前史、平台战争、付费与投流、制作方式、题材与人群、AI 之后的出海、海外修仙热），<b>卷十五 · 附录</b> 5 章（第 86–90 章：丹药图鉴、修仙黑话、源流、关键词速查、生存自查表）。全书 15 卷 90 章均已按《穿越指南》的写法写满正文与自测三题。章节顺序以 <code>book/manifest.json</code> 为准；写满一章，就把该章小节里的「要目」占位换成正文，再运行 <code>python tools/build_book.py</code>。</p>
 </div>
 <div class="note-card">
 <h4>数据口径</h4>
@@ -693,7 +712,7 @@ td .arrow{color:var(--gold)}
 <p class="eyebrow">INDEX</p>
 <h2 class="title">章节索引</h2>
 <div class="rule"></div>
-<p class="muted">全书 13 卷，共 77 章、359 节。正文按章内节号编排（如 30.1、30.2）；章、节顺序由全书目录统一维护，构建时自动生成编号、目录与交叉引用。左边栏选章，或在这里按节号查。</p>
+<p class="muted">全书 15 卷，共 90 章、411 节。正文按章内节号编排（如 30.1、30.2）；章、节顺序由全书目录统一维护，构建时自动生成编号、目录与交叉引用。左边栏选章，或在这里按节号查。</p>
 <table>
 <thead><tr><th>卷</th><th>章</th><th>节号</th><th>节数</th></tr></thead>
 <tbody>
@@ -769,15 +788,28 @@ td .arrow{color:var(--gold)}
 <tr><td>70 职业流修仙</td><td>70.1–70.3</td><td>3</td></tr>
 <tr><td>71 星际修仙</td><td>71.1–71.3</td><td>3</td></tr>
 <tr><td>72 科幻与玄幻</td><td>72.1–72.3</td><td>3</td></tr>
-<tr><td rowspan="5">卷十三 · 附录</td><td>73 丹药图鉴</td><td>73.1–73.5</td><td>5</td></tr>
-<tr><td>74 修仙黑话</td><td>74.1–74.5</td><td>5</td></tr>
-<tr><td>75 修仙源流</td><td>75.1–75.5</td><td>5</td></tr>
-<tr><td>76 关键词速查</td><td>76.1–76.6</td><td>6</td></tr>
-<tr><td>77 生存自查表</td><td>77.1–77.5</td><td>5</td></tr>
+<tr><td rowspan="6">卷十三 · 研究专题</td><td>73 长度甜区</td><td>73.1–73.4</td><td>4</td></tr>
+<tr><td>74 男频修仙</td><td>74.1–74.4</td><td>4</td></tr>
+<tr><td>75 AI漫剧 vs 真人</td><td>75.1–75.4</td><td>4</td></tr>
+<tr><td>76 黄金前五秒</td><td>76.1–76.4</td><td>4</td></tr>
+<tr><td>77 黄金简介</td><td>77.1–77.4</td><td>4</td></tr>
+<tr><td>78 现代职业修仙</td><td>78.1–78.4</td><td>4</td></tr>
+<tr><td rowspan="7">卷十四 · 短剧出海</td><td>79 出海前史</td><td>79.1–79.4</td><td>4</td></tr>
+<tr><td>80 平台战争</td><td>80.1–80.4</td><td>4</td></tr>
+<tr><td>81 付费与投流</td><td>81.1–81.4</td><td>4</td></tr>
+<tr><td>82 制作方式</td><td>82.1–82.4</td><td>4</td></tr>
+<tr><td>83 题材与人群</td><td>83.1–83.4</td><td>4</td></tr>
+<tr><td>84 AI 之后的出海</td><td>84.1–84.4</td><td>4</td></tr>
+<tr><td>85 海外修仙热</td><td>85.1–85.4</td><td>4</td></tr>
+<tr><td rowspan="5">卷十五 · 附录</td><td>86 丹药图鉴</td><td>86.1–86.5</td><td>5</td></tr>
+<tr><td>87 修仙黑话</td><td>87.1–87.5</td><td>5</td></tr>
+<tr><td>88 修仙源流</td><td>88.1–88.5</td><td>5</td></tr>
+<tr><td>89 关键词速查</td><td>89.1–89.6</td><td>6</td></tr>
+<tr><td>90 生存自查表</td><td>90.1–90.5</td><td>5</td></tr>
 </tbody>
 </table>
 <h3 class="sub-h">关键词速查</h3>
-<p>灵根 <b>3.2</b>　天灵根 <b>3.3</b>　混沌体 <b>4.1</b>　血脉 <b>4.2</b>　炼气 <b>14.1</b>　筑基 <b>14.1</b>　金丹 <b>14.1</b>　元婴 <b>14.1</b>　寿元 <b>15.1</b>　瓶颈 <b>16.1</b>　走火入魔 <b>16.5</b>　天劫 <b>18.1</b>　飞升 <b>19.1</b>　宗门 <b>20.1</b>　杂役 <b>20.3</b>　师尊 <b>21.3</b>　宗门大比 <b>23.1</b>　散修 <b>24.1</b>　魔修 <b>25.2</b>　灵石 <b>26.1</b>　洞府 <b>27.1</b>　灵脉 <b>27.2</b>　坊市 <b>28.1</b>　拍卖会 <b>28.2</b>　储物袋 <b>29.1</b>　随身空间 <b>29.3</b>　灵田 <b>30.2</b>　灵兽 <b>30.3</b>　秘境 <b>38.1</b>　炼丹 <b>32.1</b>　丹毒 <b>32.4</b>　破境丹 <b>73.2</b>　法宝 <b>33.1</b>　本命法宝 <b>33.2</b>　符箓 <b>34.1</b>　阵法 <b>34.3</b>　剑修 <b>17.1</b>　体修 <b>17.2</b>　御剑 <b>35.1</b>　越级 <b>37.1</b>　扮猪吃虎 <b>37.3</b>　杀人夺宝 <b>40.1</b>　夺舍 <b>41.3</b>　系统 <b>8.1</b>　签到 <b>8.1</b>　老爷爷 <b>9.1</b>　重生 <b>10.1</b>　种田 <b>11.2</b>　模拟器 <b>12.1</b>　聊天群 <b>12.2</b>　直播 <b>12.3</b>　凡人流 <b>13.1</b>　苟道 <b>13.2</b>　道侣 <b>43.2</b>　双修 <b>43.1</b>　退婚 <b>43.3</b>　老祖 <b>44.2</b>　魔尊 <b>45.2</b>　圣女 <b>45.3</b>　女配 <b>46.1</b>　团宠 <b>46.2</b>　萌宝 <b>47.1</b>　灵气复苏 <b>48.1</b>　都市修仙 <b>48.3</b>　修仙归来 <b>49.1</b>　洪荒 <b>51.1</b>　封神 <b>51.2</b>　两界贸易 <b>52.1</b>　长生 <b>53.3</b>　心魔 <b>54.1</b>　道心 <b>54.2</b>　天道 <b>55.1</b>　气运 <b>55.2</b>　因果 <b>55.3</b>　逆天改命 <b>56.1</b></p>
+<p>灵根 <b>3.2</b>　天灵根 <b>3.3</b>　混沌体 <b>4.1</b>　血脉 <b>4.2</b>　炼气 <b>14.1</b>　筑基 <b>14.1</b>　金丹 <b>14.1</b>　元婴 <b>14.1</b>　寿元 <b>15.1</b>　瓶颈 <b>16.1</b>　走火入魔 <b>16.5</b>　天劫 <b>18.1</b>　飞升 <b>19.1</b>　宗门 <b>20.1</b>　杂役 <b>20.3</b>　师尊 <b>21.3</b>　宗门大比 <b>23.1</b>　散修 <b>24.1</b>　魔修 <b>25.2</b>　灵石 <b>26.1</b>　洞府 <b>27.1</b>　灵脉 <b>27.2</b>　坊市 <b>28.1</b>　拍卖会 <b>28.2</b>　储物袋 <b>29.1</b>　随身空间 <b>29.3</b>　灵田 <b>30.2</b>　灵兽 <b>30.3</b>　秘境 <b>38.1</b>　炼丹 <b>32.1</b>　丹毒 <b>32.4</b>　破境丹 <b>86.2</b>　法宝 <b>33.1</b>　本命法宝 <b>33.2</b>　符箓 <b>34.1</b>　阵法 <b>34.3</b>　剑修 <b>17.1</b>　体修 <b>17.2</b>　御剑 <b>35.1</b>　越级 <b>37.1</b>　扮猪吃虎 <b>37.3</b>　杀人夺宝 <b>40.1</b>　夺舍 <b>41.3</b>　系统 <b>8.1</b>　签到 <b>8.1</b>　老爷爷 <b>9.1</b>　重生 <b>10.1</b>　种田 <b>11.2</b>　模拟器 <b>12.1</b>　聊天群 <b>12.2</b>　直播 <b>12.3</b>　凡人流 <b>13.1</b>　苟道 <b>13.2</b>　道侣 <b>43.2</b>　双修 <b>43.1</b>　退婚 <b>43.3</b>　老祖 <b>44.2</b>　魔尊 <b>45.2</b>　圣女 <b>45.3</b>　女配 <b>46.1</b>　团宠 <b>46.2</b>　萌宝 <b>47.1</b>　灵气复苏 <b>48.1</b>　都市修仙 <b>48.3</b>　修仙归来 <b>49.1</b>　洪荒 <b>51.1</b>　封神 <b>51.2</b>　两界贸易 <b>52.1</b>　长生 <b>53.3</b>　心魔 <b>54.1</b>　道心 <b>54.2</b>　天道 <b>55.1</b>　气运 <b>55.2</b>　因果 <b>55.3</b>　逆天改命 <b>56.1</b></p>
 </section>
 
 <section class="view chapter-view" data-chapter-id="dec4fdfe-972e-576b-bb01-7d3c929b717f" data-legacy-id="" id="p-dec4fdfe-972e-576b-bb01-7d3c929b717f"><div class="vol-band">
@@ -7447,7 +7479,7 @@ td .arrow{color:var(--gold)}
 <p class="eyebrow">卷十一 · 本卷提到的作品</p>
 <h2 class="title">本卷提到的作品</h2>
 <p class="works-lead">正文里用书名号提到的作品，统一收在这里。重点作品放在前面做成大卡；其余作品按首次出现的章节排成小卡，方便顺着章节回查，也不打断正文的阅读节奏。</p>
-<div class="works-stats"><span>共 <b>92</b> 部</span><span>可对应红果条目 <b>88</b> 部</span><span>有二维码 <b>34</b> 部</span><span>重点卡 <b>10</b> 部</span></div>
+<div class="works-stats"><span>共 <b>92</b> 部</span><span>可对应红果条目 <b>88</b> 部</span><span>有二维码 <b>36</b> 部</span><span>重点卡 <b>10</b> 部</span></div>
 </div>
 <h3 class="sub-h">先看重点 <span>按提及频次与书内作用挑出 10 部</span></h3>
 <div class="drama-cards works-focus">
@@ -7944,7 +7976,7 @@ td .arrow{color:var(--gold)}
 <p class="wm-tags">都市 / 都市玄幻</p>
 </div>
 <div class="work-mini" id="work-7699404840157334552">
-<div class="wm-top"><h4>修仙归来，我的未婚妻藏不住了</h4><span class="wm-kind">红果</span></div>
+<div class="wm-top"><h4>修仙归来，我的未婚妻藏不住了</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
 <p class="wm-meta">332 集</p>
 <p class="wm-tags">玄幻 / 都市</p>
 </div>
@@ -7959,7 +7991,7 @@ td .arrow{color:var(--gold)}
 <p class="wm-tags">奇幻 / 奇幻脑洞</p>
 </div>
 <div class="work-mini" id="work-7695826946726317080">
-<div class="wm-top"><h4>我在动物园当御兽师</h4><span class="wm-kind">红果</span></div>
+<div class="wm-top"><h4>我在动物园当御兽师</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
 <p class="wm-meta">120 集 · 播放 129.7 万</p>
 <p class="wm-tags">脑洞 / 系统</p>
 </div>
@@ -8623,7 +8655,7 @@ td .arrow{color:var(--gold)}
 <li>红果标签口径：精确科幻 0.43%、含「科幻末世」复合标签 1.50%，但官网搜「科幻」第一位是《归墟第一季》（4563 万热度、AI 剧收藏榜 No.1）。这两个数据矛盾吗？为什么说静态标签不能代表平台态度？</li>
 <li>如果要做一部小成本科幻短剧，按本章建议，你选什么现实场景、什么异常规则、什么情感锚点？为什么这比「先建一个宇宙」更可行？</li>
 </ol>
-<p class="muted" style="font-size:13px;margin:10px 0 0">卷十二未完 · 下一篇：丹药图鉴：按功能盘点。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十二完 · 下一篇：修仙短剧的长度甜区——头部不是 30 分钟，是 2 到 4 小时。</p>
 </div>
 </section>
 
@@ -9265,22 +9297,1529 @@ td .arrow{color:var(--gold)}
 <p class="works-foot">说明：这里只整理正文里用书名号提到的作品，不是完整片单；未匹配到红果条目的电影、动画或其他来源作品保留标题与“书内对照”标记，不猜集数、不补播放量。二维码仅对应红果免费短剧。</p>
 </div></section>
 
-<section class="view chapter-view" data-chapter-id="6c06db19-514e-573e-9b0d-005efe63a98e" data-legacy-id="" id="p-6c06db19-514e-573e-9b0d-005efe63a98e"><div class="vol-band">
-<span class="vol-tag">卷十三 · 附录</span>
-<p class="vol-lead">正文走完，这一卷是给你查的：丹药图鉴按功能排，黑话、源流、关键词和自查表按需翻。不按故事顺序读，遇到不认识的东西再回来查。</p>
+<section class="view chapter-view" data-chapter-id="22dec8c1-27f7-4db6-98db-2c5a8cf8477a" data-legacy-id="" id="p-22dec8c1-27f7-4db6-98db-2c5a8cf8477a"><div class="vol-band">
+<span class="vol-tag">卷十三 · 研究专题</span>
+<p class="vol-lead">短剧的容器、套路和题材前面已经拆过；这一卷换六把更细的尺子：长度——一季 50 分钟是常态，头部却落在 2–4 小时；性别——男频不是没人写，是默认到没有专题；工艺——AI 短剧与真人修仙的供给、单集长度和更新速度；开场——黄金前五秒怎么把最香的一口先塞给观众；简介——黄金简介，短剧里被折叠，小说里才是门面；职业——外卖员、保安、保姆、程序员进仙门，职业是位置不是换皮。六章仍先摆数据，再落到写作者、观众和研究者各自能用的判断。口径先说清楚：缺时长的季不猜不补，标不出工艺的剧不当对照组。</p>
 </div>
 <article class="ch">
-<div class="ch-head"><div class="ch-num" data-ch-num="">73</div><div><h3>丹药图鉴：按功能盘点</h3><p class="ch-pos">修仙界没有一种病不能用丹药解决，如果有，就两颗。</p></div></div>
-<ol class="secs" data-secs=""><li><b>73.1</b>疗伤与回气丹</li><li><b>73.2</b>破境丹</li><li><b>73.3</b>延寿与驻颜丹</li><li><b>73.4</b>洗髓与改命丹</li><li><b>73.5</b>毒丹与禁丹</li></ol>
+<div class="ch-head"><div class="ch-num" data-ch-num="">73</div><div><h3>短剧研究：长度甜区——头部不是 30 分钟，是 2 到 4 小时</h3><p class="ch-pos">一季 50 分钟是常态；但想进头部，总时长要跨过 2 小时，甜区在 2–4 小时，单集反而要更短。</p></div></div>
+<ol class="secs" data-secs=""><li><b>73.1</b>先摆尺子：55.7% 在一小时内，但头部不在那里</li><li><b>73.2</b>头部画像：2–4 小时是甜区，4 小时以上是长尾</li><li><b>73.3</b>单集时长：总时长要长，单集要短</li><li><b>73.4</b>写作者怎么用：把 2–4 小时拆成 60–90 秒的钩子</li></ol>
+<ul class="points">
+<li>有总时长记录的 16,988 部修仙短剧（覆盖率 71.4%）中位总时长 50.2 分钟、中位单集 72.4 秒，55.7% 在一小时内结束。但在时长与播放双全的 14,475 部里，≤1 小时的 7,015 部没有一部进本样本前 100，前 500 也只有 23 部。</li>
+<li>头部明显偏长：≥2 小时只占供给 22.7%，却占双全样本前 100 的 86 席；2–4 小时以 21.1% 的供给占 58 席，中位播放 6,825，是全盘中位 1,043 的 6.5 倍。4–8 小时、8 小时以上命中率更高，但样本只有 213 部和 60 部。</li>
+<li>单集不是越长越好：全样本单集时长与播放量的秩相关只有 0.011；在 2–4 小时内部，单集 &lt;60 秒 / 60–90 秒的中位播放是 32,564 / 16,780，&gt;120 秒只剩 1,039。双全前 100 的单集中位 64.0 秒——甜区是「总时长够长 + 单集够短」。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 73.1–73.4 节</span></h3>
+<div class="art" data-sec-id="2c0287b2-ae71-41bd-ae08-afc6377cef46" data-sec-title="先摆尺子：55.7% 在一小时内，但头部不在那里">
+<div class="no">73.1 · 先摆尺子：55.7% 在一小时内，但头部不在那里</div>
+<p>先把三个容易混在一起的口径分开：总时长、集数、单集均时长。总时长来自 <code>hongguo_media_total</code>（2026-10-17 快照），23,803 部里只有 16,988 部有记录，覆盖率 71.4%；这 16,988 部中位总时长 50.2 分钟、单集中位 72.4 秒，55.7% 在一小时内结束，77.3% 在两小时内结束。这个分布和第 65 章的「快餐修仙」完全一致：一季一小时是多数。</p>
+<p>但「多数」不等于「头部」。把总时长和 2026-12-25 播放快照取交集，得到 14,475 部双全样本（有总时长、也有播放量；另有 2,513 部有总时长但没有播放量，多为下架或不再返回数据的旧短剧，仍留在供给统计里）。在这 14,475 部里，按播放排前 100 名，再按总时长分桶，结果很直白：一小时内结束的 7,015 部，前 100 里是 0 部，前 500 里只有 23 部；而 2–4 小时、4–8 小时、8 小时以上三个桶，供给加起来只占 22.7%，却拿走了前 100 里的 86 席。</p>
+<p><b>先说明这套数据不能回答什么：它只知道「剧有多长、累计有多少播放」，不知道「观众在哪一分钟放弃」。</b>真正的弃剧点、留存曲线、完播率在 YouTube Studio、抖音创作者中心这类平台后台，只对视频拥有者开放；公开库拿不到每部剧的逐分钟留存。所以本章说的「头部偏长」，是供给形态与累计播放量的相关，不是「观众愿意看更久」的证据；「一季 50 分钟」也不等于观众看到第 50 分钟才走，它只是这一季刚好在那里结束。观众为什么停在第 8 集而不是第 18 集，只能回到故事本身去找——最常见的那个原因不是时长，是<b>悬念耗尽</b>。</p>
+<figure class="data-fig">
+<div class="df-title">表 73-1 · 总时长分桶：供给在海里，头部在长尾</div>
+<table class="tight">
+<thead><tr><th>总时长</th><th>供给部数（占 16,988）</th><th>双全样本（有播放）</th><th>中位播放</th><th>前 100</th><th>前 500</th></tr></thead>
+<tbody>
+<tr><td>≤0.5 小时</td><td>5,478（32.2%）</td><td>3,425</td><td>1,002</td><td>0</td><td>2</td></tr>
+<tr><td>0.5–1 小时</td><td>3,978（23.4%）</td><td>3,590</td><td>1,009</td><td>0</td><td>21</td></tr>
+<tr><td>1–2 小时</td><td>3,680（21.6%）</td><td>3,630</td><td>1,033</td><td>14</td><td>76</td></tr>
+<tr><td>2–4 小时</td><td>3,579（21.1%）</td><td>3,559</td><td>6,825</td><td>58</td><td>319</td></tr>
+<tr><td>4–8 小时</td><td>213（1.3%）</td><td>211</td><td>36,486</td><td>20</td><td>61</td></tr>
+<tr><td>8 小时以上</td><td>60（0.4%）</td><td>60</td><td>84,224</td><td>8</td><td>21</td></tr>
+</tbody>
+</table>
+<figcaption>口径：修仙短剧 23,803 部（2026-12-25 快照）；总时长取 hongguo_media_total（16,988 部有记录，未记录的 6,815 部不猜不补、不并入）；中位播放、前 100、前 500 均在「有时长且有播放」的 14,475 部双全样本内计算；前 100 是双全样本内部前 100，不是全盘榜。</figcaption>
+</figure>
+<figure class="data-fig">
+<div class="df-title">图 73-1 · 中位播放：≤2 小时都贴着基线，2–4 小时才起跳</div>
+<div class="df-sub">中位播放（双全样本）；条长按 84,224 等比缩放；4–8 小时、8 小时以上样本分别只有 211 部和 60 部，仅作方向参考。</div>
+<div class="df-row"><span class="name">8 小时以上（60）</span><div class="track"><div class="fill" style="width:100%;background:#2f6b63"></div></div><span class="num">84,224</span></div>
+<div class="df-row"><span class="name">4–8 小时（211）</span><div class="track"><div class="fill" style="width:43.3%;background:#2f6b63"></div></div><span class="num">36,486</span></div>
+<div class="df-row"><span class="name">2–4 小时（3,559）</span><div class="track"><div class="fill" style="width:8.1%;background:#2f6b63"></div></div><span class="num">6,825</span></div>
+<div class="df-row"><span class="name">1–2 小时（3,630）</span><div class="track"><div class="fill" style="width:1.2%;background:#8a8578"></div></div><span class="num">1,033</span></div>
+<div class="df-row"><span class="name">0.5–1 小时（3,590）</span><div class="track"><div class="fill" style="width:1.2%;background:#8a8578"></div></div><span class="num">1,009</span></div>
+<div class="df-row"><span class="name">≤0.5 小时（3,425）</span><div class="track"><div class="fill" style="width:1.2%;background:#8a8578"></div></div><span class="num">1,002</span></div>
+<figcaption>口径：双全样本 14,475 部；全盘中位播放 1,043。2 小时以内中位都在 1,002–1,033，几乎贴线；2–4 小时中位 6,825，但 4 小时以上样本量小且可能是多季长系列或老式长视频，不能直接当「越长越赚」。</figcaption>
+</figure>
+</div>
+<div class="art" data-sec-id="ae990785-aeaa-4add-b7bf-f5a6edcc5b4b" data-sec-title="头部画像：2–4 小时是甜区，4 小时以上是长尾">
+<div class="no">73.2 · 头部画像：2–4 小时是甜区，4 小时以上是长尾</div>
+<p>双全样本的前 100 名，总时长中位是 168.4 分钟（2.8 小时），P25 124.4 分钟、P75 270.3 分钟；前 10 名的中位更推到 233.8 分钟（3.9 小时）。前 100 里 86 部在 2 小时以上，其中 2–3 小时 42 部、3–4 小时 16 部、4–6 小时 17 部、6–8 小时 3 部、8 小时以上 8 部。换句话说：<b>30 分钟不是头部，2 小时也不够，2–4 小时才是头部最密的那一格。</b></p>
+<p>你可能要问：全盘播放前 100 里，不是只有 23 部有时长记录吗？确实，2026-10-17 的时长快照漏掉了不少新头部，所以不能拿双全样本的前 100 冒充全盘前 100。但把全盘前 100 里有时长的 23 部单独看，方向没变：19 部在 2 小时以上（82.6%），0 部在 1 小时以内，中位 191.1 分钟；全盘前 500 里有时长的 129 部，110 部在 2 小时以上（85.3%），中位 156.8 分钟。缺时长的 6,815 部不猜不补，但已经抓住的头部样本都在往「长」走。</p>
+<p>头部具体长什么样？双全前 100 的集数中位 138.5 集、单集中位 64.0 秒：不是「每集 20 分钟、十几集」的老式长视频，而是「一百多集、每集一分钟上下、总时长两三个小时」的短剧形态。看排在前面的：《谁让这个文盲修仙的》2.8 小时 / 144 集 / 70 秒，1,187.5 万播放；《修仙小妖怪第一季》3.19 小时 / 94 集 / 106 秒，930.3 万；《仙缘劫起：十年归尘》4.44 小时 / 300 集 / 53 秒，861.0 万；《皓首问道之百岁登仙路》6.12 小时 / 513 集 / 43 秒，824.8 万。排第一的《糯糯下山，师兄们都慌了》是少数例外：1.05 小时 / 63 集 / 59.8 秒，1,193.9 万——它是萌娃超级系列的第一块敲门砖，不能当「一小时也能出头部」的普遍证据。</p>
+<p>4 小时以上确实更「浓」：4–8 小时的 211 部中位播放 36,486，前 100 占 20 席；8 小时以上的 60 部中位 84,224，前 100 占 8 席。但样本只有 211 和 60 部，而且里面混着《问鼎仙途：踏碎仙凡》《创立反卷仙门，弟子越猛我越强：第 1 季》这种 1,000 集、13–15 小时的长系列，以及最长 66 小时、1,367 集的合集型条目。它们是幸存下来的长尾，不是新手可以直接照抄的起手式。</p>
+</div>
+<div class="art" data-sec-id="dcabe6b2-f221-4e56-8491-5552d22c265d" data-sec-title="单集时长：总时长要长，单集要短">
+<div class="no">73.3 · 单集时长：总时长要长，单集要短</div>
+<p>总时长拉长，有两种做法：把集数堆多，或者把单集拉长。数据说，头部选的是前者。全样本里，单集均时长与播放量的秩相关只有 0.011，几乎无关；但在 2–4 小时内部，单集越短，播放越高（秩相关 −0.333）。把 2–4 小时这一档拆开看：单集 60–90 秒的 1,149 部中位播放 16,780、前 100 占 32 席；单集 &lt;60 秒的 387 部中位 32,564、前 100 占 13 席；90–120 秒的 1,261 部中位跌到 4,031、前 100 占 11 席；&gt;120 秒的 762 部中位只剩 1,039、前 100 只有 2 席。</p>
+<figure class="data-fig">
+<div class="df-title">表 73-2 · 同样是 2–4 小时，单集越长越吃亏</div>
+<table class="tight">
+<thead><tr><th>单集均时长</th><th>部数</th><th>中位播放</th><th>双全前 100</th></tr></thead>
+<tbody>
+<tr><td>&lt;60 秒</td><td>387</td><td>32,564</td><td>13</td></tr>
+<tr><td>60–90 秒</td><td>1,149</td><td>16,780</td><td>32</td></tr>
+<tr><td>90–120 秒</td><td>1,261</td><td>4,031</td><td>11</td></tr>
+<tr><td>&gt;120 秒</td><td>762</td><td>1,039</td><td>2</td></tr>
+</tbody>
+</table>
+<figcaption>口径：总时长在 2–4 小时、有时长与播放的 3,559 部；单集均时长取 hongguo_media_total.avg_sec；全盘中位播放 1,043。单集 &lt;60 秒样本只有 387 部，中位虽高但样本较小；60–90 秒是样本量与头部席位的平衡点。</figcaption>
+</figure>
+<p>为什么？因为短剧的播放量是整个系列的累计值，集数越多，被点到的机会越多，可承载的「钩子—反转—升级」也越多。但单集一旦拉长到两分钟以上，单位时间里的钩子密度就下降：观众不是不肯看两小时，而是不肯看「每集两分钟、却只有一次小推进」的两小时。2–4 小时 + 60–90 秒，等于「用一百到两百个一分钟的小台阶，搭一个两三个小时的小长线」——这才是数据里的长度甜区。</p>
+<p>也别把「长」理解成注水。1–2 小时的 3,630 部中位播放 1,033，几乎就是全盘基线；单集时长从 &lt;60 秒到 &gt;120 秒，中位也只在 1,003–1,598 之间晃。说明总时长没跨过 2 小时这道坎时，怎么调单集都救不了量；跨过 2 小时之后，单集长短才开始决定你能不能挤进头部。</p>
+</div>
+<div class="art" data-sec-id="5196f9dd-5f51-455b-9737-af5fe6db22e0" data-sec-title="写作者怎么用：把 2–4 小时拆成 60–90 秒的钩子">
+<div class="no">73.4 · 写作者怎么用：把 2–4 小时拆成 60–90 秒的钩子</div>
+<p>这一章不是劝所有人都去写 2–4 小时。它回答的是「如果想冲头部，长度该往哪摆」；如果只是试水或控成本，一季 50 分钟仍是合理的默认。但两者要用不同的预期：一季 50 分钟是「上架试水」，2–4 小时才是「冲榜配置」。</p>
+<ul>
+<li><b>先定总时长，再倒推集数。</b>目标是 2–4 小时，按单集 70–85 秒算，大约是 85–205 集；按 60 秒算，是 120–240 集。别用「30 集 × 10 分钟」去凑两小时——那是老式长视频的节奏，不是短剧的。</li>
+<li><b>单集守住 60–90 秒，最多不要常态超过 120 秒。</b>2–4 小时里 &gt;120 秒的 762 部中位只剩 1,039，前 100 只有 2 部。每集至少要完成一件事：一次打脸、一次得宝、一次关系推进、一次境界/身份变化；没有推进的对话和世界观讲解，宁可拆散塞进前后集。</li>
+<li><b>把「长」写在主线上，不是写在集数上。</b>《谁让这个文盲修仙的》2.8 小时能撑住，是因为「看图逆修功法、浩然气转魔气」这条线一直在升级；《皓首问道》6.12 小时能撑住，是因为 513 集都在走「百岁登仙」的寿元倒计时。集数是果，主线才是因。</li>
+<li><b>超过 4 小时要有系列化能力。</b>4 小时以上样本更高，但要么是多季长系列，要么是 1,000 集上下的超长连载；没有稳定钩子和续季能力，先别把一季写到 8 小时。</li>
+<li><b>把「悬念」当长度的一部分来设计，而不是靠集数硬撑。</b>看剧多的人往往不是被时长劝退，而是在猜出后续全部剧情、确认「没有新问题」的那一刻弃剧：复仇线如果本季就报完了，后面再拍只能复读；复仇的终点应当放在本季最后一集，同时留一个更大的、下一季必须回答的问题（身世、幕后、更大的敌人、关系里没说出口的那句话）。但「留悬念」不是故意不结案：本季的小仇要报、阶段目标要兑现，只是把它接到一个更大的未解问题上——给观众一个追下去的理由，而不是一个等下去的借口。</li>
+</ul>
+<p>边界也要交代：播放量是系列累计值，长剧天然比短剧多出更多「被看到」的机会；时长与播放是相关，不是「把 30 集注水成 130 集就有人看」。头部里也有《糯糯下山》这种 1.05 小时的例外，也有 6,815 部缺时长的剧没进入这张表。但对写作者来说，方向足够清楚：<b>短剧不是越短越安全；想上桌，先让总时长过 2 小时，再用 60–90 秒一集的密度把它撑住。</b>数据能告诉你头部有多长、累计播放有多少，不能告诉你观众在哪一集关掉；那一集只能靠悬念结构自己守。这也是第 65 章留给下一卷的问题：一季一小时是常态，但常态不等于头部。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>16,988 部有总时长的修仙短剧里，55.7% 在一小时内结束；但双全样本前 100 里，一小时内是 0 部。这两个数字矛盾吗？请用「供给」和「头部」两个口径解释。</li>
+<li>2–4 小时内部，单集 60–90 秒的 1,149 部中位 16,780、前 100 占 32 席；单集 &gt;120 秒的 762 部中位 1,039、前 100 只占 2 席。为什么说「总时长要长、单集要短」，而不是「每集拉长把总时长做上去」？</li>
+<li>如果让你给一部修仙短剧选起手式，你会选「30 集 × 60 分钟」还是「120 集 × 70 秒」？请用本章的 2 小时门槛、单集时长和头部席位数据说明理由，并指出这个选择的风险。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三未完 · 下一篇：男频修仙——大男主是标签，升级流才是发动机。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="73db1cec-f84e-4567-a3e8-d2a2430bd3d6" data-legacy-id="" id="p-73db1cec-f84e-4567-a3e8-d2a2430bd3d6">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">74</div><div><h3>短剧研究：男频修仙——大男主是标签，升级流才是发动机</h3><p class="ch-pos">男频不是没专题，是太像默认设置；真正有溢价的是大男主标签和升级流，不是打脸、师兄师姐、宗门这些口头梗。</p></div></div>
+<ol class="secs" data-secs=""><li><b>74.1</b>男频不是小众，是默认：先分清 audience、大男主和升级流</li><li><b>74.2</b>大男主 × 升级流：两张牌各干各的活</li><li><b>74.3</b>打脸、师兄师姐、御兽、宗门：中位溢价不等于头部溢价</li><li><b>74.4</b>男频怎么写：把大男主写成每集往前走的人</li></ol>
+<ul class="points">
+<li>平台「男频」audience 字段 21,101 部（88.6%），占前 100 的 90 席、前 50 的 46 席——供给与头部都一边倒，区分度很低；真正有区分度的是「大男主」标签：3,694 部（15.5%），中位播放 11,617（全盘 1,043 的 11.1 倍），占前 100 的 43 席、前 50 的 22 席。</li>
+<li>把大男主与升级流拆成 2×2：大男主 + 升级流 1,514 部，中位 13,566、前 100 占 27 席；大男主但不带升级流 2,180 部，中位仍有 10,404、前 100 占 16 席；不带大男主但带升级流 346 部，中位 7,308、前 100 占 4 席；两者都没有的 19,763 部，中位 1,031、前 100 占 53 席。</li>
+<li>其他男频梗：标签「打脸」628 部中位 16,077，但前 100 只有 3 席；关键词「打脸」1,578 部中位 2,200、前 100 5 席；师兄/师姐/师尊关键词 3,160 部中位 1,048、前 100 12 席；宗门关键词 8,865 部（37.2% 供给）中位 1,036、前 100 23 席，反而低于供给占比；御兽 491 部中位 5,652、前 100 5 席；逆袭 8,514 部中位 1,028、前 100 13 席，已经饱和。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 74.1–74.4 节</span></h3>
+<div class="art" data-sec-id="f184e424-a4ef-4cb5-9fd0-0108ba1d27b0" data-sec-title="男频不是小众，是默认：先分清 audience、大男主和升级流">
+<div class="no">74.1 · 男频不是小众，是默认：先分清 audience、大男主和升级流</div>
+<p>第 69 章写女频时说过一句话：平台「女频」主类不等于全女主视角。男频这边正好反过来——它不是一个需要被「发现」的小众题材，而是整个修仙短剧的默认背景。库里 `audience` 字段标「男频」的有 21,101 部，占 88.6%；播放前 100 里 90 部是男频，前 50 里 46 部。你拿「男频」两个字去做卖点，就像拿「中文」去做卖点：它不是差异化，它是地板。</p>
+<p>更细一层，平台给的「大男主」标签才是明确的主角视角信号：3,694 部，占 15.5%，中位播放 11,617，是全书全盘中位 1,043 的 11.1 倍；贡献了 38.5% 的总播放，却只占 15.5% 的供给；前 100 占 43 席，前 50 占 22 席。作为对照，「大女主」标签只有 685 部（2.9%），中位 7,885、前 100 占 8 席；`audience=女频` 1,220 部（5.1%），中位 4,516、前 100 占 8 席。女频是「小而中位高」，男频是「大而内部极度分层」——真正的分层线，不在男频/女频，而在有没有被标成「大男主」。</p>
+<figure class="data-fig">
+<div class="df-title">表 74-1 · 「男频」是海，「大男主」才是标签</div>
+<table class="tight">
+<thead><tr><th>口径</th><th>部数（占 23,803）</th><th>中位播放</th><th>前 100</th><th>前 50</th></tr></thead>
+<tbody>
+<tr><td>全盘</td><td>23,803（100%）</td><td>1,043</td><td>100</td><td>50</td></tr>
+<tr><td>audience=男频</td><td>21,101（88.6%）</td><td>1,044</td><td>90</td><td>46</td></tr>
+<tr><td>标签「大男主」</td><td>3,694（15.5%）</td><td>11,617</td><td>43</td><td>22</td></tr>
+<tr><td>标签「升级流」</td><td>1,860（7.8%）</td><td>12,086</td><td>31</td><td>17</td></tr>
+<tr><td>标签「大女主」</td><td>685（2.9%）</td><td>7,885</td><td>8</td><td>2</td></tr>
+<tr><td>audience=女频</td><td>1,220（5.1%）</td><td>4,516</td><td>8</td><td>2</td></tr>
+</tbody>
+</table>
+<figcaption>口径：修仙短剧 23,803 部（2026-12-25 快照）；中位播放取在架可读 21,194 部，全盘中位 1,043；前 100、前 50 按全盘播放排序。audience 为库内平台/规则字段，88.6% 为男频，说明它更像默认值，不能当细分标签用；大男主、大女主、升级流为平台标签。</figcaption>
+</figure>
+<p>这也解释了为什么「男频专题」一直没人写：不是男频不重要，而是它太像空气，所有图表都默认在男频里做的。真正值得拆的，是男频内部谁在拿头部——也就是下一节的两张牌：大男主，和升级流。</p>
+</div>
+<div class="art" data-sec-id="85aa4de2-7279-4155-b9f5-fb84d37b1fba" data-sec-title="大男主 × 升级流：两张牌各干各的活">
+<div class="no">74.2 · 大男主 × 升级流：两张牌各干各的活</div>
+<p>把「大男主」和「升级流」交叉，能看出它们不是同一件事的两种说法。大男主 + 升级流 1,514 部（6.4%），中位 13,566、前 100 占 27 席；大男主不带升级流 2,180 部（9.2%），中位仍有 10,404、前 100 占 16 席；不带大男主但带升级流 346 部（1.5%），中位 7,308、前 100 占 4 席；两者都没有的 19,763 部（83.0%），中位 1,031、前 100 占 53 席。全盘前 100 里，47 部至少占了一张牌，其中 27 部两张都有。</p>
+<figure class="data-fig">
+<div class="df-title">表 74-2 · 大男主 × 升级流：两条腿都能走路，合起来最快</div>
+<table class="tight">
+<thead><tr><th>组合</th><th>部数（占比）</th><th>中位播放</th><th>前 100</th></tr></thead>
+<tbody>
+<tr><td>大男主 + 升级流</td><td>1,514（6.4%）</td><td>13,566</td><td>27</td></tr>
+<tr><td>大男主 + 非升级流</td><td>2,180（9.2%）</td><td>10,404</td><td>16</td></tr>
+<tr><td>非大男主 + 升级流</td><td>346（1.5%）</td><td>7,308</td><td>4</td></tr>
+<tr><td>非大男主 + 非升级流</td><td>19,763（83.0%）</td><td>1,031</td><td>53</td></tr>
+</tbody>
+</table>
+<figcaption>口径：全量 23,803 部；大男主为平台标签，升级流为平台标签；前 100 按全盘播放排序。大男主不带升级流的样本仍有 10,404 中位，说明大男主不是单纯靠升级流借光；非大男主带升级流只有 346 部，样本小，7,308 的中位仅作方向。</figcaption>
+</figure>
+<p>再看一层：大男主内部，带升级流的占 41.0%（1,514 / 3,694），中位 13,566；带系统的占 31.9%（1,177 部），中位 18,002；系统 + 升级流同时带的 561 部，中位 22,410.5、前 100 占 14 席；关键词带宗门的有 1,094 部（29.6%），中位 7,397.5。也就是说，大男主不是一个「吼得响」的标签，它内部真正起量的是「有一个要往上爬的人 + 一条能看见的升级线 + 偶尔一个系统加速器」。系统单独并不稀奇（全盘 7,048 部，中位 1,178），但放在大男主身上，它就变成了升级线的加速器。</p>
+<p>头部例子基本都长这样：《灵葫仙缘：凡夫问道》3,563.7 万播放、1,000 集，标签是「大男主 + 升级流 + 法宝神器」；《风刀书生之九州共主》1,359.8 万、582 集，大男主 + 系统 + 升级流；《魔道圣心》1,088.1 万，大男主 + 系统 + 升级流；《谁让这个文盲修仙的第八季》1,030.4 万，大男主 + 势力纷争；《八十才修仙：圣女上门赐仙缘》1,024.9 万，大男主 + 升级流 + 法宝神器；《杂役修仙，从捡到黑珠开始》981.7 万，大男主 + 升级流；《遮天：第一季》867.0 万，大男主 + 升级流 + 传承觉醒；《乱改功法：无灵根也能修仙第一季》825.3 万，大男主 + 升级流 + 废柴；《无头仙》755.6 万，大男主 + 升级流；《莫欺老年穷，我一个铜板一年功力第一季》746.0 万，大男主 + 升级流 + 系统。</p>
+</div>
+<div class="art" data-sec-id="d43403f2-f696-4968-9343-ba5c3e5e7077" data-sec-title="打脸、师兄师姐、御兽、宗门：中位溢价不等于头部溢价">
+<div class="no">74.3 · 打脸、师兄师姐、御兽、宗门：中位溢价不等于头部溢价</div>
+<p>男频评论区最常被当成「流量密码」的几样东西，数据摆出来后要分成三档：第一档是真正在大样本上超配的「大男主」和「升级流」；第二档是中位看起来高、但头部席位很少的「打脸」「御兽」；第三档是几乎人人都有、中位贴着 1,043 基线的「师兄师姐」「宗门」「逆袭」。后两类不是没用，它们是世界设施和情绪结果，不是发动机。</p>
+<figure class="data-fig">
+<div class="df-title">表 74-3 · 男频常见信号：谁在溢价，谁只是基线</div>
+<table class="tight">
+<thead><tr><th>信号</th><th>部数（占全盘）</th><th>中位播放</th><th>前 100</th><th>前 500</th></tr></thead>
+<tbody>
+<tr><td>标签「大男主」</td><td>3,694（15.5%）</td><td>11,617</td><td>43</td><td>198</td></tr>
+<tr><td>标签「升级流」</td><td>1,860（7.8%）</td><td>12,086</td><td>31</td><td>114</td></tr>
+<tr><td>标签「系统」</td><td>7,048（29.6%）</td><td>1,178</td><td>34</td><td>173</td></tr>
+<tr><td>标签「逆袭」</td><td>8,514（35.8%）</td><td>1,028</td><td>13</td><td>94</td></tr>
+<tr><td>标签「打脸」</td><td>628（2.6%）</td><td>16,077</td><td>3</td><td>15</td></tr>
+<tr><td>关键词「打脸」</td><td>1,578（6.6%）</td><td>2,200</td><td>5</td><td>34</td></tr>
+<tr><td>关键词「师兄/师姐/师尊」</td><td>3,160（13.3%）</td><td>1,048</td><td>12</td><td>64</td></tr>
+<tr><td>关键词「宗门」</td><td>8,865（37.2%）</td><td>1,036</td><td>23</td><td>145</td></tr>
+<tr><td>关键词「御兽」</td><td>491（2.1%）</td><td>5,652</td><td>5</td><td>22</td></tr>
+<tr><td>关键词「归来」</td><td>1,131（4.8%）</td><td>5,683</td><td>11</td><td>52</td></tr>
+</tbody>
+</table>
+<figcaption>口径：全盘 23,803 部；标签来自平台 tags，关键词在片名、简介、标签中命中；同一部可同时命中多个口径，不做互斥；前 100 / 前 500 按全盘播放排序；全盘中位 1,043。小样本（打脸标签 628 部、御兽 491 部）的中位容易受单部大剧影响，只能看方向。</figcaption>
+</figure>
+<p>逐条拆：<b>「打脸」标签 628 部，中位 16,077 很亮眼，但前 100 只有 3 席</b>；把口径放宽成片名/简介/标签任意位置命中「打脸」，1,578 部中位立刻掉到 2,200，前 100 也只有 5 席。说明「打脸」作为标题/标签可以吸引一部分口味，但它不是规模化出头部的引擎——观众要看的不是「又打脸了」，而是「他凭什么打脸」的那条升级线。<b>「御兽」491 部中位 5,652、前 100 5 席</b>，和第 70 章的结论一致：御兽有中位溢价，但它赢在腰部，不在头部。<b>「师兄/师姐/师尊」3,160 部中位 1,048、前 100 12 席</b>，基本就是基线；这些关系词是宗门戏的默认人际关系，不是题材卖点。<b>「宗门」8,865 部占 37.2% 的供给，中位 1,036、前 100 只有 23 席</b>，明显低于供给占比——宗门是世界观，不是钩子。<b>「逆袭」8,514 部占 35.8%，中位 1,028、前 100 13 席</b>，也一样：它是结果承诺，不是差异化。</p>
+<p>那为什么大男主 + 升级流能同时拿到 43 席和 31 席？因为它们回答的是观众真正在追的两个问题：<b>「谁在往上走？」（大男主）和「他这一集走到哪了？」（升级流）。</b>「系统」拿到 34 席，略高于 29.6% 的供给占比，是因为它能把升级节奏量化成任务/奖励；但单独说系统已经没用了——全盘 7,048 部系统，中位 1,178，只比基线高 13%。真正有效的不是任何一个词，而是「一个明确的人 + 一条可见的升级线」。</p>
+</div>
+<div class="art" data-sec-id="bda852e5-1cf1-498c-9d24-06faf6966584" data-sec-title="男频怎么写：把大男主写成每集往前走的人">
+<div class="no">74.4 · 男频怎么写：把大男主写成每集往前走的人</div>
+<p>对写作者，这一章的结论可以压成四句话。</p>
+<ul>
+<li><b>「大男主」不是免死金牌，是一个承诺。</b>3,694 部大男主里，带升级流的 1,514 部中位 13,566；不带升级流的 2,180 部中位也有 10,404——说明观众看到「大男主」三个字就会点进来，但能不能留住，要看他每一集有没有做一个只有他能做的决定、拿到一个只有他能拿的东西、护住一个只有他能护的人。</li>
+<li><b>先把升级线写清楚，再决定用不用系统。</b>升级流 1,860 部中位 12,086、前 100 占 31 席；大男主 + 升级流 + 系统 561 部中位 22,410.5。系统是加速器，不是发动机；如果主角的目标只是「系统说下一步升级」，观众会疲；目标得是「救谁、护谁、夺回什么、证明什么」。</li>
+<li><b>打脸是结果，不要当卖点。</b>打脸标签 628 部中位 16,077 但前 100 只有 3 席，关键词打脸 1,578 部中位 2,200、前 100 5 席。把打脸写成「升级之后的自然结果」，而不是「主角站着等人来送脸」；前者是爽点，后者是段子。</li>
+<li><b>师兄师姐、宗门、逆袭都是布景。</b>师兄/师姐/师尊关键词 3,160 部中位 1,048，宗门 8,865 部中位 1,036，逆袭 8,514 部中位 1,028——它们不会把你从基线里捞出来。能捞你出来的是：大男主（11,617）、升级流（12,086）、系统（1,178 的轻微超配），以及它们背后的「每集可见的变化」。</li>
+</ul>
+<p>边界也要说明：tags 是平台标注，关键词是片名/简介/标签的文字命中，两者不是同一套口径；大男主标签只有 3,694 部，打脸 628 部、御兽 491 部都是小样本；播放是累计值，长系列天然占优；大男主标签与升级流标签高度相关，不能把全部溢价都归因于某一个词。但有一点可以确定：<b>男频不缺观众，缺的是把「大男主」写成「每集都在往前走的人」的耐心。升级流不是境界播报，是每一集都让观众看见他比上一集多了一点什么。</b></p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>audience=男频占供给 88.6%、前 100 占 90%，大男主标签只占供给 15.5%、前 100 却占 43%。为什么说「男频」是地板，「大男主」才是标签？</li>
+<li>大男主 + 升级流 1,514 部中位 13,566，大男主不带升级流 2,180 部中位 10,404，不带大男主但带升级流 346 部中位 7,308。这组 2×2 说明大男主和升级流是什么关系？</li>
+<li>打脸标签 628 部中位 16,077，前 100 却只有 3 席；宗门关键词 8,865 部中位 1,036，前 100 只有 23 席。为什么「中位溢价」不等于「头部溢价」？请各举一个原因。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三未完 · 下一篇：AI 漫剧 vs 真人修仙——能认出来的 AI 更能打，但 90.8% 没标工艺。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="252f30c3-b51a-4f7c-a775-ab5925c470bb" data-legacy-id="" id="p-252f30c3-b51a-4f7c-a775-ab5925c470bb">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">75</div><div><h3>短剧研究：AI 漫剧 vs 真人修仙——能认出来的 AI 更能打，但 90.8% 没标工艺</h3><p class="ch-pos">AI 与真人的差别不在「会不会做」，而在供给速度、单集长度和头部集中；只是 90.8% 的剧没标工艺，任何全盘占比都是猜。</p></div></div>
+<ol class="secs" data-secs=""><li><b>75.1</b>先交底：能认出工艺的只有 9.2%</li><li><b>75.2</b>分工：AI 更爱系统与宗门，真人一半在都市</li><li><b>75.3</b>系列长度与更新速度：AI 把一季压成几周</li><li><b>75.4</b>对写作者和观众的用法：用产能看风向，别用标签站队</li></ol>
+<ul class="points">
+<li>23,803 部里，明确标注 AI 短剧的 1,261 部（5.3%），明确真人 922 部（3.9%），未标注 21,620 部（90.8%）；把 YouTube 标题自标 AI 的也算进来，宽口径 AI 只有 3,258 部（13.7%）——只能当下限，不能当真实占比。</li>
+<li>在明确可识别的样本里，AI 中位播放 27,834（真人 20,862 的 1.33 倍），占全盘前 100 的 17 席、真人 0 席；AI 单集中位 70.2 秒 vs 真人 99.6 秒，总时长中位 2.01 小时 vs 2.10 小时——用更短的集、相近的总时长，把头部做得更大。但未标注占 90.8%，且标注与热度相关，不能直接推「AI 全面强于真人」。</li>
+<li>系列更新：1,190 套有分季记录的修仙系列里，有 AI 标签的 471 套中位 2 季 / 258 集 / 44 天（约 1.98 季/30 天），明确真人 17 套中位 2 季 / 160 集 / 151 天（0.48 季/30 天）；≥10 季的 AI 19 套、真人 0 套。AI 的长是「季数 × 短集」堆出来的，不是单集拉长；真人样本太少，不能把 17 套当全部真人。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 75.1–75.4 节</span></h3>
+<div class="art" data-sec-id="c280e432-ce2d-47e2-a721-f8ba2d38a0cd" data-sec-title="先交底：能认出工艺的只有 9.2%">
+<div class="no">75.1 · 先交底：能认出工艺的只有 9.2%</div>
+<p>第 58 章说 AI 短剧把试错周期从「年」压到「周、天」，那是定性判断。三年后再回头看，最尴尬的事实是：连「谁是谁」都标不清。库里能明确判成 AI 短剧的只有 1,261 部（5.3%），明确真人 922 部（3.9%），剩下 21,620 部（90.8%）的 `class3` 是「未标注」。把 YouTube 标题里自标 AI 的 1,997 部也算上，宽口径 AI 也只有 3,258 部（13.7%）——这是下限，不是份额。</p>
+<p>这三个桶的播放表现差得很大：AI 明确 1,261 部，中位播放 27,834、均值 26.4 万、合计 3.29 亿（占全盘 16.8%），前 100 占 17 席、前 500 占 90 席，2 部破千万；真人明确 922 部，中位 20,862、均值 7.6 万、合计 0.70 亿（3.6%），前 100 是 0 席、前 500 只占 8 席，破千万 0 部；未标注 21,620 部中位只有 1,037，前 100 占 83 席、前 500 占 402 席——数量占绝对多数，头部却少。</p>
+<p>宽口径 AI 把部数从 1,261 拉到 3,258，中位播放却从 27,834 摊薄到 3,146，前 100 还是那 17 席。这说明两件事：第一，YouTube 自标的 1,997 部大多没有起量；第二，能进头部的 AI，集中在被短剧百科、平台频道或腾讯声明明确标出的那批里。换句话说，<b>标签不是随机缺失：越是能被认出来、越有热度的剧，越容易被标注。</b>拿「明确 AI vs 明确真人」做对照可以，拿它推全盘「AI 占多少」不行。</p>
+<figure class="data-fig">
+<div class="df-title">表 75-1 · 工艺标签四桶：AI 明确、真人明确、未标注、AI 宽口径</div>
+<table class="tight">
+<thead><tr><th>口径</th><th>部数（占 23,803）</th><th>中位播放</th><th>播放占比</th><th>前 100</th><th>前 500</th><th>中位总时长</th><th>单集中位</th></tr></thead>
+<tbody>
+<tr><td>AI 明确</td><td>1,261（5.3%）</td><td>27,834</td><td>16.8%</td><td>17</td><td>90</td><td>2.01 小时</td><td>70.2 秒</td></tr>
+<tr><td>真人明确</td><td>922（3.9%）</td><td>20,862</td><td>3.6%</td><td>0</td><td>8</td><td>2.10 小时</td><td>99.6 秒</td></tr>
+<tr><td>未标注</td><td>21,620（90.8%）</td><td>1,037</td><td>79.7%</td><td>83</td><td>402</td><td>0.72 小时</td><td>71.2 秒</td></tr>
+<tr><td>AI 宽口径</td><td>3,258（13.7%）</td><td>3,146</td><td>19.4%</td><td>17</td><td>98</td><td>1.96 小时</td><td>70.8 秒</td></tr>
+</tbody>
+</table>
+<figcaption>口径：修仙短剧 23,803 部（2026-12-25 快照）；中位播放取在架可读 21,194 部；AI 明确 = 库内 class3 标「AI短剧」；真人明确 = class3 标「真人短剧」；AI 宽口径 = AI 明确 + YouTube 标题自标 AI 且未被标成真人；中位总时长、单集中位取 hongguo_media_total（有记录者），不猜不补；播放占比合计因四舍五入约 100%。</figcaption>
+</figure>
+<figure class="data-fig">
+<div class="df-title">图 75-1 · 明确可识别样本里，AI 中位播放高于真人</div>
+<div class="df-sub">中位播放；条长按 27,834 等比缩放；未标注桶不是「真人对照组」，它只说明 90.8% 的剧工艺不明。</div>
+<div class="df-row"><span class="name">AI 明确（1,261）</span><div class="track"><div class="fill" style="width:100%;background:#2f6b63"></div></div><span class="num">27,834</span></div>
+<div class="df-row"><span class="name">真人明确（922）</span><div class="track"><div class="fill" style="width:75.0%;background:#2f6b63"></div></div><span class="num">20,862</span></div>
+<div class="df-row"><span class="name">AI 宽口径（3,258）</span><div class="track"><div class="fill" style="width:11.3%;background:#8a8578"></div></div><span class="num">3,146</span></div>
+<div class="df-row"><span class="name">未标注（21,620）</span><div class="track"><div class="fill" style="width:3.7%;background:#8a8578"></div></div><span class="num">1,037</span></div>
+<figcaption>口径：同表 75-1；全盘中位 1,043。AI 明确与真人明确都是「被标出来的子样本」，不能代表全部 AI 或全部真人；宽口径多出的 1,997 部自标 AI 大多没有起量，把中位摊薄到 3,146。</figcaption>
+</figure>
+</div>
+<div class="art" data-sec-id="6e4f2e2c-ba48-46c6-921f-677d2775f9da" data-sec-title="分工：AI 更爱系统与宗门，真人一半在都市">
+<div class="no">75.2 · 分工：AI 更爱系统与宗门，真人一半在都市</div>
+<p>把两组的题材分布摆在一起，分工就出来了。AI 宽口径 3,258 部里，系统·签到·直播·模拟 856 部（26.3%）、传统修仙界·宗门升级 693 部（21.3%）、都市·灵气复苏 388 部（11.9%）、职业流 337 部（10.3%）、女频·团宠·师徒 270 部（8.3%）；真人明确 922 部里，都市·灵气复苏 530 部（57.5%）、系统 140 部（15.2%）、女频 78 部（8.5%）、传统宗门 60 部（6.5%）、重生·复仇·归来 39 部（4.2%）。</p>
+<figure class="data-fig">
+<div class="df-title">表 75-2 · 工艺与题材的分工：真人偏都市，AI 偏系统与宗门</div>
+<table class="tight">
+<thead><tr><th>组别</th><th>前三大主类（部数 / 组内占比）</th></tr></thead>
+<tbody>
+<tr><td>AI 宽口径（3,258）</td><td>系统 856（26.3%）· 传统宗门 693（21.3%）· 都市 388（11.9%）</td></tr>
+<tr><td>真人明确（922）</td><td>都市 530（57.5%）· 系统 140（15.2%）· 女频 78（8.5%）</td></tr>
+</tbody>
+</table>
+<figcaption>口径：主类为规则互斥单分类；AI 宽口径与真人明确按表 75-1 定义；组内占比为该项部数除以组内总部数；未标注组不列入，避免把工艺不明的剧当成对照组。</figcaption>
+</figure>
+<p>这个分工不难理解：系统、宗门、职业流要的是「境界面板、宗门大殿、灵兽/法宝」这类奇观，AI 生成便宜、迭代快；都市灵气复苏要的是「小区、公司、家庭饭桌」这类观众一眼能认出假的地方，真人实拍反而更稳。真人明确样本里 57.5% 压在都市，不是偶然；AI 明确样本里系统 + 传统宗门 + 职业流合计 58.0%，也不是偶然。</p>
+<p>头部也沿着这条分工站：AI 明确的前五名是《糯糯下山，师兄们都慌了》1,193.9 万（63 集 / 1.05 小时 / 59.8 秒）、《谁让这个文盲修仙的》1,187.5 万（144 集 / 2.8 小时 / 70.0 秒）、《修仙小妖怪第一季》930.3 万（94 集 / 3.19 小时 / 106.2 秒）、《仙缘劫起：十年归尘》861.0 万（300 集 / 4.44 小时 / 53.3 秒）、《皓首问道之百岁登仙路》824.8 万（513 集 / 6.12 小时 / 43.0 秒）；真人明确的前五是《武极天尊》288.1 万（80 集 / 2.39 小时 / 107.5 秒）、《不好意思，我修仙的》168.7 万（98 集 / 2.84 小时 / 104.4 秒）、《云渺1：我修仙多年强亿点怎么了》165.5 万（77 集 / 2.37 小时 / 111.0 秒）、《下山即巅峰：神级未婚妻藏不住了》148.3 万（78 集 / 2.97 小时 / 137.2 秒）、《修仙回来后我儿孙满堂了》146.1 万（80 集 / 3.02 小时 / 135.7 秒）。</p>
+<p>把这两组和第 73 章对上：AI 头部更符合长度甜区——总时长 1–6 小时、单集 43–106 秒；真人头部的单集中位 100–137 秒，靠更长的单集演情绪和表演，总时长也在 2.4–3 小时。不是说真人不能短，而是真人实拍的成本结构决定了它更愿意用 80 集 × 100 秒来讲一个都市故事；AI 则可以用 100–500 集 × 50–70 秒，把同一个故事拆成更细的升级台阶。</p>
+</div>
+<div class="art" data-sec-id="c2aa1493-cace-46a5-b0ca-8f2ef813c3d1" data-sec-title="系列长度与更新速度：AI 把一季压成几周">
+<div class="no">75.3 · 系列长度与更新速度：AI 把一季压成几周</div>
+<p>单部剧的播放是「点」，系列才是「线」。在 1,190 套有分季记录的修仙系列里（至少 2 季，来自系列卡明细，3,730 张季卡），用成员剧集的 `class3` / AI 自标去判整套的工艺：有 AI 标签的 471 套，明确真人的只有 17 套，剩下 702 套全部未标注。三组的中位季数都是 2 季，但时间跨度完全不同：AI 有标组首末季中位跨 44 天，真人明确组 151 天，全未标组 21 天。</p>
+<figure class="data-fig">
+<div class="df-title">表 75-3 · 修仙系列更新：AI 有标组 44 天走完，真人组 151 天</div>
+<table class="tight">
+<thead><tr><th>组别</th><th>套数</th><th>季数中位</th><th>总集数中位</th><th>首末跨度中位</th><th>季/30 天中位</th><th>≥10 季</th></tr></thead>
+<tbody>
+<tr><td>AI 有标</td><td>471</td><td>2</td><td>258</td><td>44 天</td><td>1.98</td><td>19</td></tr>
+<tr><td>真人明确</td><td>17</td><td>2</td><td>160</td><td>151 天</td><td>0.48</td><td>0</td></tr>
+<tr><td>全未标</td><td>702</td><td>2</td><td>164.5</td><td>21 天</td><td>3.16</td><td>18</td></tr>
+</tbody>
+</table>
+<figcaption>口径：修仙系列 1,190 套、3,730 张季卡（有分季记录的系列，不是全量 23,803 部）；首末跨度 = 首季与末季上线日期之差；季/30 天 = 季数 ÷（跨度天数 / 30），只对跨度 &gt;0 且季数 ≥2 的系列计算中位；AI 有标组含混标系列（任一季有 AI 标签），纯 AI 100 套、纯真人 7 套；真人组仅 17 套，样本很小，不能外推全体真人。</figcaption>
+</figure>
+<p>换算成「多久出一季」：AI 有标组大约 24 天新增一季，真人明确组约 96 天；AI 组有 19 套做到 10 季以上，真人组 0 套。最极端的还是那两部长跑：《凡人修仙之一罐灵草到道祖》49 季、7,220 集，从首季到第 49 季跨 187 天，约 7.9 季/30 天、平均不到 4 天新增一季；《谁说没灵根不能修仙的？之无灵证道》49 季、5,042 集，跨 200 天，约 7.35 季/30 天。真人组最长的是《云渺1：我修仙多年强亿点怎么了》5 季、385 集、跨 313 天——不是真人做不出多季，是成本与排期让它快不起来。</p>
+<p>但这里必须踩刹车：<b>「AI 有标 471 套」不是全部 AI，「真人明确 17 套」更不是全部真人。</b>702 套全未标系列里，中位跨度 21 天、3.16 季/30 天，跑得比 AI 有标组还快；里面还有 43 季、6,741 集、175 天的《太玄胎珠传》这种长跑，只是没被打上工艺标签。纯 AI 的 100 套中位 2 季 / 210 集 / 29.5 天，纯真人只有 7 套、中位 2 季 / 159 集 / 96 天。真实世界里，「未标注」是一口大杂烩，既有人类团队做的快节奏短剧，也有平台还没补标的 AI 长系列。把 471 和 17 当成胜负判决，会赢得太轻易。</p>
+</div>
+<div class="art" data-sec-id="bd1920ee-f0a2-4cb1-85d9-b55d7406c1a1" data-sec-title="对写作者和观众的用法：用产能看风向，别用标签站队">
+<div class="no">75.4 · 对写作者和观众的用法：用产能看风向，别用标签站队</div>
+<p>这一章最该带走的不是「AI 赢了」或「真人赢了」，而是三个更具体的判断。</p>
+<ul>
+<li><b>AI 不是题材，是产能。</b>AI 明确样本里中位 27,834、前 100 占 17 席，说明它已经能稳定产出头部；但它偏系统、宗门、职业流，靠的是「短集 × 多集 × 快迭代」。如果你写的是都市家庭、职场情感、需要演员微表情的戏，真人实拍仍有优势；如果你写的是境界面板、宗门升级、灵兽/法宝奇观，AI 的成本曲线更友好。</li>
+<li><b>别被「一季 44 天」骗去堆季数。</b>AI 有标组 44 天走完 2 季，是因为它把一季压成 100–250 集、每集 50–70 秒的短台阶；不是把 20 集注水成 40 集再叫两季。真正该抄的是它的「短集 + 连续钩子 + 快速试错」，不是「三个月上 49 季」的产能表演。</li>
+<li><b>标签问题会越来越贵。</b>90.8% 未标注意味着：平台说不清自己是 AI 还是真人，研究者说不清市场份额，观众只能靠画风猜。下一轮数据最该补的不是再多一个「AI 爆款榜」，而是把 `class3`、平台 AI 标签、制作方声明补齐；否则所有「AI 占比」「真人复兴」的结论都只是拿 9.2% 的可见样本推 100% 的市场。</li>
+</ul>
+<p>边界最后再说一遍：AI 明确 1,261 部、真人明确 922 部、纯真人系列 7 套，都是被标注筛选过的子样本；标注与热度正相关，未标注组中位只有 1,037，不能当真人对照组；播放是累计值，长系列天然占优；系列卡只覆盖有分季记录的 1,190 套，不等于全量。但数据已经足够说明：<b>AI 已经把「修仙短剧」的生产函数改了一遍——更短的集、更快的季、更低的试错；真人要守的不是「真人」两个字，而是 AI 暂时替不了的那些东西：一个能让人记住的表演，一段能让人相信的关系。</b></p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>库里明确 AI 短剧 1,261 部（5.3%）、明确真人 922 部（3.9%）、未标注 21,620 部（90.8%），宽口径 AI 也只有 13.7%。为什么不能把 5.3% 或 13.7% 当成「AI 在修仙短剧里的真实占比」？</li>
+<li>AI 明确组中位播放 27,834、前 100 占 17 席；真人明确组中位 20,862、前 100 占 0 席。这个对比能说明「AI 全面强于真人」吗？请从标注偏差、样本量、题材分工三个角度回答。</li>
+<li>AI 有标系列 471 套中位 44 天、1.98 季/30 天；真人明确系列 17 套中位 151 天、0.48 季/30 天；全未标 702 套中位 21 天、3.16 季/30 天。这组数字说明「AI 一定比真人快」还是「标签还没跟上产能」？请结合《太玄胎珠传》回答。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三未完 · 下一篇：黄金前五秒——把最香的一口先塞给观众。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="628a3190-670e-4b33-b19f-5ee5a0c53748" data-legacy-id="" id="p-628a3190-670e-4b33-b19f-5ee5a0c53748">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">76</div><div><h3>短剧研究：黄金前五秒——把最香的一口先塞给观众</h3><p class="ch-pos">前 5 秒决定划走还是点进来；前 2 分钟决定小仇报不报；正片第一集要兑现预告片许诺的那口气，又不能把后面全泄完。</p></div></div>
+<ol class="secs" data-secs=""><li><b>76.1</b>为什么是前 5 秒：手指比剧情快</li><li><b>76.2</b>提前泄题：猫为什么要把未来老婆说出来</li><li><b>76.3</b>2 分钟一个小兑现：小仇不过集，主仇留季末</li><li><b>76.4</b>预告片式第一集：素材是样品，正片是货</li></ol>
+<ul class="points">
+<li>修仙短剧的单集中位只有 72.4 秒：16,988 部有单集均时长记录，24.4% 在 60 秒以内、44.7% 在 60–90 秒、20.5% 在 90–120 秒，合计 89.5% 不超过 2 分钟。所谓「2 分钟内必须出彩」，不是平台口诀，是单集长度本身决定的；一集只铺垫、不结一个小账，观众还没等到下一集就已经划走了。</li>
+<li>「提前泄题」不是把结局说出来，而是先给「是什么」、再留「怎么办」：猫一开口就交代「前面是公司总裁 + 三分钟后会被车撞 + 救下她她就是你未来老婆」，一句话给完身份、危机、关系和任务；观众不再等「他们会不会相遇」，而是等「他救不救得下、她信不信、两人怎么走到未来」。泄掉的是背景，留下的是执行悬念。</li>
+<li>前几秒不只属于正片，更是投流素材的战场：行业数据说一部 80–100 集的短剧，八成以上预算花在投流上，投手第一天就把上千种素材丢进流量池测试，短剧寿命常常只有半个月。观众看到的「黄金 5 秒」，往往不是导演灵光一现，是几百条素材 A/B 测试后筛出来的那一条。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 76.1–76.4 节</span></h3>
+<div class="art" data-sec-id="157f5e75-d9fd-4bb2-a5c6-3dc9727b8085" data-sec-title="为什么是前 5 秒：手指比剧情快">
+<div class="no">76.1 · 为什么是前 5 秒：手指比剧情快</div>
+<p>短剧的第一观众不是坐在客厅里的人，是在信息流里上下滑的手指。红果短剧 2026 年 7–8 月的人均单日使用时长约 151 分钟，用户已经习惯「一集接一集」；界面新闻写红果头部《持械入宋》，第一集开场就是装甲车从山路坠崖，每集只有 2 分 15 秒，「没有多余铺垫，主要人物和悬念一并被抛到观众眼前」。这不是某部剧的审美，而是信息流舞台的物理规则：观众不需要先决定「我要看剧」，手指已经替他在 3 秒内投了票。</p>
+<p>行业把这个战场叫「黄金三秒」「前五秒留存」。火山引擎的短剧高光智剪文档，把「智能精彩前置（开场钩子）」做成默认开启的功能：从高光片段里自动挑冲突、对峙、追逐、打斗、强情绪、身份揭露、关键台词放在开头，明确要求「在极短时间内制造明确钩子」；同时规避纯空镜、慢节奏铺垫、无信息量寒暄。东方财富的 AI 短剧行业报告，则把「前 5 秒留存率」列为观看留存的第一项指标，影响因素写得很直白：开场的视觉冲击力、台词信息量及冲突感。行业稿里常引用「前 3 秒没抓住，多数人 5 秒内划走」的说法，这个百分比没有公开的统计方法，别把它当精密数据；但「前几秒是生死线」这个方向，平台工具、研报和创作教程是一致的。</p>
+<figure class="data-fig">
+<div class="df-title">图 76-1 · 修仙短剧单集时长：89.5% 在 2 分钟内结束</div>
+<div class="df-sub">口径：23,803 部修仙短剧中有单集均时长记录的 16,988 部（hongguo_media_total，2026-10-17 快照）；条长按 44.7% 等比缩放；中位 72.4 秒。</div>
+<div class="df-row"><span class="name">60 秒以内（24.4%）</span><div class="track"><div class="fill" style="width:54.6%;background:#2f6b63"></div></div><span class="num">4,142 部</span></div>
+<div class="df-row"><span class="name">60–90 秒（44.7%）</span><div class="track"><div class="fill" style="width:100%;background:#2f6b63"></div></div><span class="num">7,589 部</span></div>
+<div class="df-row"><span class="name">90–120 秒（20.5%）</span><div class="track"><div class="fill" style="width:45.9%;background:#2f6b63"></div></div><span class="num">3,480 部</span></div>
+<div class="df-row"><span class="name">120–180 秒（8.5%）</span><div class="track"><div class="fill" style="width:19.0%;background:#8a8578"></div></div><span class="num">1,436 部</span></div>
+<div class="df-row"><span class="name">180 秒以上（2.0%）</span><div class="track"><div class="fill" style="width:4.5%;background:#8a8578"></div></div><span class="num">341 部</span></div>
+<figcaption>口径：单集均时长 = 总时长 ÷ 集数，取 hongguo_media_total.avg_sec；16,988 部有记录，未记录的 6,815 部不猜不补。≤120 秒合计 15,211 部（89.5%），≤90 秒合计 11,731 部（69.1%）。这不是「观众平均只看 2 分钟」的证据，只是「一集本身只有 2 分钟」的供给事实。</figcaption>
+</figure>
+<p>这张图把「2 分钟内给出彩」的谜底揭开了一半：修仙短剧的典型单集不是 45 分钟电视剧，而是 72 秒的竖屏片段；89.5% 的集在 120 秒内结束。也就是说，所谓「2 分钟内必须出彩」并不是额外加码，而是这一集的全部时间只有 2 分钟。你不在这 2 分钟里结一个小账，观众等不到第 3 分钟——因为第 2 分钟已经进片尾了。</p>
+</div>
+<div class="art" data-sec-id="ee93d4c3-3dad-444d-b334-0a78b6be6ca4" data-sec-title="提前泄题：猫为什么要把未来老婆说出来">
+<div class="no">76.2 · 提前泄题：猫为什么要把未来老婆说出来</div>
+<p>一个常见的都市感情剧开场是这样的：第一秒，一只猫跳上桌告诉角色——前面是公司总裁，三分钟后会被车撞，你必须救她，她就是你未来老婆。一句话把四件事全说了：<b>身份</b>（公司总裁）、<b>危机</b>（被车撞）、<b>关系</b>（未来老婆）、<b>任务</b>（救下她）。观众脑子里立刻挂上三个问题：救不救得下？她信不信这个突然冒出来的男人？他们怎么从这里走到「未来老婆」？</p>
+<p>所以「提前泄题」不是把结局剧透掉，而是把「是什么」先给，把「怎么办、能不能成、要付什么代价」留下。对照第 73 章说的「悬念耗尽」：观众在猜出全部剧情、确认没有新问题的那一刻才会弃剧；猫把背景和终点先说了，却没有说执行过程，悬念反而更集中。反过来，如果第一秒就说「他最后成了仙帝，她成了仙后」，那才叫剧透——「怎么成」的路线如果也被观众一眼看穿，就只剩快进。</p>
+<p>红果短剧的编剧教程把好开场拆成四件事：清晰的人设、明确的主线目标、强烈的困境代入、持续的情绪推进；并且强调「开场要像爆破，而不是铺陈」，一集通常只有 500–800 字，不要用两集才交代主角是谁。火山引擎给开场钩子的选片标准也一样：冲突、对峙、强情绪、高能反转、关键台词；不要空镜、慢铺垫、寒暄。把这些标准压进 3–5 秒，就是一张「钩子类型表」。</p>
+<figure class="data-fig">
+<div class="df-title">表 76-1 · 六种前 3–5 秒开场：泄掉背景，留下问题</div>
+<table class="tight">
+<thead><tr><th>开场办法</th><th>前 3–5 秒给出什么</th><th>观众马上问什么</th><th>修仙短剧示例</th></tr></thead>
+<tbody>
+<tr><td>结果前置 / 倒叙</td><td>先给最爽或最惨的结果，再回到起因</td><td>他怎么可能做到？</td><td>宗门大比最后一刻，他一剑劈开护山大阵——画面一转：三个月前，他还是连引气都不会的杂役。</td></tr>
+<tr><td>旁白 / 系统泄题</td><td>直接交代身份、关系、即将发生的事</td><td>那他接下来怎么办？</td><td>系统：宿主三分钟后将被师姐一剑穿心；唯一解法：现在把手里这颗糖给她。</td></tr>
+<tr><td>危机倒计时</td><td>把后果和截止时间摆到眼前</td><td>来得及吗？</td><td>丹炉只剩十息，炉里是救妹妹命的解药，门外掌门正在踹门。</td></tr>
+<tr><td>身份反差</td><td>用一个动作暴露或暗示隐藏身份</td><td>他到底是谁？</td><td>外门杂役一抬手，把元婴老祖的飞剑捏成铁球：「这剑，我三千年前用过。」</td></tr>
+<tr><td>萌宠 / 灵兽开口</td><td>让局外存在一句话把任务和关系说清</td><td>救不救得下？她信不信？</td><td>一只猫跳上桌：「前面那位女总裁三分钟后会被车撞，救下她，她就是你未来老婆。」</td></tr>
+<tr><td>秘密 / 误会</td><td>让观众知道、主角还不知道</td><td>他什么时候会发现？</td><td>师尊把徒弟的命牌藏进袖子里：命牌上的裂纹，她没敢让他看见。</td></tr>
+</tbody>
+</table>
+<figcaption>口径：钩子类型参考 StoryTeardown 的冲突、身份反差、秘密/误会、倒计时、身份揭示五类，以及红果短剧编剧教程的「人设—目标—困境—情绪」四要素；示例为按短剧常见桥段改写的修仙版，不是对某一部剧的实录。一个开场可以叠两类，但 3–5 秒内只宜让观众记住一个核心问题。</figcaption>
+</figure>
+<p>竖屏还有两个硬约束。第一，<b>静音也看得懂</b>：把变化画出来——一张正在反应的脸、一件出现在不该出现位置的东西、一个已经开始出错的动作；别依赖一句藏在配乐里的解释。第二，<b>关键信息放中间三分之一</b>：顶部有状态栏和平台按钮，底部有字幕、账号名和按钮，脸、手、道具要避开这两块。把这些细节和「猫说未来老婆」放在一起看：猫可以土、可以离谱，但它把身份、危机、关系、任务四件事在 3 秒内说清，而且画面里能演出来。</p>
+</div>
+<div class="art" data-sec-id="354ddffb-52e0-4a49-a466-d137c4e8fcd0" data-sec-title="2 分钟一个小兑现：小仇不过集，主仇留季末">
+<div class="no">76.3 · 2 分钟一个小兑现：小仇不过集，主仇留季末</div>
+<p>「小仇必报，不会留到下一集」——这句话在短剧里不是夸张，是集长逼出来的节奏。前面已经算了：修仙短剧单集中位 72.4 秒，89.5% 的集不超过 120 秒；也就是说，观众对一集的耐心大约就是「一次小反转 + 一个小结果」。如果这一集女主被扇了耳光，男主只说了句「你等着」，然后片尾黑屏，观众得到的是「被吊着」而不是「被爽到」；下一集如果开头又拖 30 秒回忆，手指已经划走了。</p>
+<p>但「小仇必报」不等于「主仇每集都报完」。一个更准确的结构是：<b>每集报一个小账，每季报一个中账，最后一集才报最大的那一笔，同时留下下一季要算的新账。</b>这正好接上第 73 章的续集原则：主复仇线可以在本季最后一集收束，但收束的同时要打开一个更大的未解问题；小仇如果每集都留到下一集，观众等不到主仇就散了；主仇如果第一集就报完，后面只能复读。红果编剧教程说的「开场像爆破，不是铺陈」，和火山引擎高光选中要求的「高能—推进—高潮—收束/留悬念」，讲的是同一件事：一集要自己站得住，不能只当下一集的预告。</p>
+<figure class="data-fig">
+<div class="df-title">表 76-2 · 一集 72 秒的开场节拍卡（按 60–90 秒集长）</div>
+<table class="tight">
+<thead><tr><th>时间</th><th>任务</th><th>必须出现的东西</th><th>失败信号</th></tr></thead>
+<tbody>
+<tr><td>0–3 秒</td><td>截停手指</td><td>一个可见的异常：冲突、危机、身份反差、结果前置、一句关键台词</td><td>空镜、片头音乐、人物自我介绍、寒暄</td></tr>
+<tr><td>3–10 秒</td><td>交代三件事</td><td>谁想要什么、谁挡着、失败会怎样；一句话带过身份和关系</td><td>花 10 秒解释世界观，还没说清主角要干嘛</td></tr>
+<tr><td>10–35 秒</td><td>加压 + 第一转</td><td>对手加码、误会加深、倒计时出现、主角第一次出手</td><td>原地吵架、重复羞辱、只有解释没有行动</td></tr>
+<tr><td>35–60 秒</td><td>第一次小兑现</td><td>小仇报掉、打脸落地、救人成功、得宝、身份局部揭露</td><td>把爽点全压到下一集，这一集只留一句「你等着」</td></tr>
+<tr><td>60–90 秒 / 集末</td><td>结小账，开大口子</td><td>本集小目标兑现；同时出现更大的未解问题</td><td>用「未完待续」四个字代替悬念；或在集末把问题全解答</td></tr>
+</tbody>
+</table>
+<figcaption>口径：节拍按修仙短剧单集中位 72.4 秒、60–90 秒为最常见区间设计；90–120 秒集可把「10–35 秒」拉长到 10–45 秒、把「35–60 秒」拉长到 45–80 秒；120 秒以上的集只占 10.5%，不按常规集建议。参考：红果短剧编剧教程「黄金开场」、StoryTeardown 开场三秒、Drama.so 60 秒节拍卡、火山引擎高光智剪「高能—推进—高潮—收束/留悬念」。</figcaption>
+</figure>
+<p>具体到「小仇」的定义，可以很土：被岳母泼茶、被师兄嘲讽没灵根、被掌柜扣工钱、被同门抢走丹药、被未婚妻退婚——这些都算「小仇」。它不需要拖三集才报，最晚在本集 60 秒前要给出第一次回声：主角回一句狠话不算报，要让对方损失点什么（面子、资源、靠山、地位），或者让主角拿到一点本来拿不到的东西。观众每 2 分钟拿到一次「世界按我的意修正了一点点」的确认，才愿意把主线更大的仇留到季末。第 65 章说的「一季一小时」，拆到每一集，就是「两分钟一个小兑现」。</p>
+</div>
+<div class="art" data-sec-id="bb45b2f0-b7b2-448f-a41a-5aadb37eec7b" data-sec-title="预告片式第一集：素材是样品，正片是货">
+<div class="no">76.4 · 预告片式第一集：素材是样品，正片是货</div>
+<p>有一种常见现象：有的短剧看上去像一段很精彩的宣传片，观众觉得好看才点进去从第一集开始看。这个现象要拆成两层：一层是观众刷到的投流素材/高光切片，它通常不是正片第一集的完整内容，而是把全剧最炸的 15–60 秒剪出来钓观众；另一层是正片第一集里的「预告式开场」，比如先放一段高能倒叙或「前情预告」，再回到正片时间线。两者都可以做，但都不是「随便拍一条假预告」。中国企业家杂志的行业报道写得很直白：一部 80–100 集的短剧，拍 6–8 天、成本 20–50 万元，超过八成预算花在投流上；投手第一天就把上千种素材丢进流量池测试，短剧寿命往往只有半个月。观众看到的那 5 秒，是工业化筛选出来的「样品」。</p>
+<p>平台也把素材做成了基础设施。抖音集团短剧版权中心的宣发指南，把宣传流程分成拍摄期储备物料、预热期花絮与话题、上线后高光剧情切片/幕后花絮/口碑亮点；抖音短剧创作者中心 2026 年 10 月上线真人短剧素材上传功能：上线前可传预告片、花絮、路透，挂预约线索卡；上线后可传高光片段、剧情回顾、剧情解析，挂剧目锚点，同步分发到抖音和红果；单部剧预约线索素材最多 200 条、正片挂载素材上限 30 条。也就是说，剧方不是在「做一条预告片」，是在运营一个素材库：同一个剧可以剪出「身份反差版」「危机版」「甜宠版」「打脸版」，投给不同人群，看哪条前 5 秒留得住。</p>
+<p>但「预告片式」有一个硬边界：<b>素材可以比正片更浓缩，不能比正片更离谱。</b>2026 年 9 月 1 日施行的《微短剧发展管理办法》第 28 条明确：微短剧推广信息应当与微短剧内容相适配，不得出现禁止性内容。巨量引擎 2026 年 10 月 28 日的治理公告更具体：禁止用与正片无关的「前贴」素材拼接、虚构片段诱导点击，广告展示的剧情、人设、结局必须与正片一致；公告说近期已对 142 部违规剧目限流、封停违规广告账户近 3 万个、清退 6 千余个屡次违规主体。翻译成写作者的话：如果你拍了一条「猫说女总裁三分钟后被车撞」的爆款素材，正片里却根本没有这只猫、也没有这个设定，观众点进去发现被骗，轻则划走差评，重则素材下架、账户被罚。反过来，如果猫的预告就是正片第一场的真实内容，或者正片第一集确实用这段高能倒叙开场，那它就不是「骗」，而是「把最香的一口先给观众尝」。</p>
+<p>DataEye 在澎湃新闻拆解短剧素材时总结过五条：标题准确、剪辑逻辑能让片段独立看懂、高光展示、收尾带钩、情绪共鸣；最后还补了一句「素材的好坏取决于正片内容的优劣」。这和第 75 章的数据能对上：AI 短剧可以用更短的集、更快的季把素材产能拉满，但真正留住人的还是正片里那条升级线；预告片只能负责「让人点进来」，不能替正片「把人留下来」。</p>
+<ul>
+<li><b>前 3 秒先给画面，不给片头说明书。</b>用冲突、危机、身份反差、结果前置或一句能听懂的关键台词开场；片头剧名/备案信息按《微短剧发展管理办法》要求在明显位置标注，可以压在画面上或与剧情融合，但别用 10 秒片头曲把观众送走。</li>
+<li><b>前 5 秒把「泄题三件套」说清：身份/关系 + 危机/目标 + 一个倒计时或规则。</b>「猫说未来老婆」就是三件套全中；但只泄设定，不泄解决过程和结局。</li>
+<li><b>每 2 分钟至少结一个小账。</b>打脸、救人、得宝、揭穿、关系推进都行；主仇留到季末，但每集必须有一次「世界按主角的意修正了一点点」。</li>
+<li><b>预告素材只用正片真实镜头。</b>要做「预告式第一集」，就把高能倒叙放进正片第一集；要做投流，就剪正片里真实存在的高光，别拍正片里没有的「前贴」。</li>
+<li><b>把「猜出全部剧情」当警报。</b>观众不是被 5 秒吓跑的，是在确认「下面我全猜到了」时划走的；每集结尾给一个新问题，但本集的小问题要结掉。<b>短剧不是靠悬念拖着人走，是靠「小兑现 + 大问题」一轮一轮把人留下来。</b></li>
+</ul>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>「猫告诉角色：前面是公司总裁，三分钟后会被车撞，救下她她就是你未来老婆」——这句话提前泄了什么、留下了什么？为什么说它不是剧透，而是把「是什么」换成「怎么办」？</li>
+<li>修仙短剧单集中位 72.4 秒，89.5% 不超过 120 秒。为什么「小仇必须在 2 分钟内报」不等于「主仇也要每集报完」？请用「小兑现 + 大问题」解释。</li>
+<li>《微短剧发展管理办法》第 28 条和巨量引擎公告都要求推广素材与正片相适配。如果你用正片里根本不存在的「猫说未来老婆」片段做投流，会有什么风险？请给出一个既保留钩子、又不骗人的替代方案。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料：火山引擎《高光智剪-短剧》文档（2026-06-26，<a href="https://www.volcengine.com/docs/6448/2381966?lang=zh" rel="noopener" target="_blank">volcengine.com</a>）；东方财富研报《AI短剧：注意力经济新兴市场，AI赋能工业化生产》（2026-10-25，<a href="https://pdf.dfcfw.com/pdf/H3_AP202610251830896179_1.pdf" rel="noopener" target="_blank">pdf.dfcfw.com</a>）；中国企业家杂志《短剧凶猛，三次洗牌》（2026-11-11，<a href="http://m.toutiao.com/group/7706862452696285736/" rel="noopener" target="_blank">今日头条</a>）；抖音集团短剧版权中心《短剧宣发怎么做才有效？》（2026-09-08，<a href="https://www.sina.cn/news/detail/5340937531163325.html" rel="noopener" target="_blank">新浪新闻</a>）；搜狐科技《抖音短剧创作者中心上线真人短剧素材上传功能》（2026-10-14，<a href="https://it.sohu.com/a/1087764669_121423427" rel="noopener" target="_blank">搜狐</a>）；澎湃新闻·DataEye《一个片段，百万播放，比剧播放还高?》（2025-03-21，<a href="https://www.thepaper.cn/newsDetail_forward_30453872" rel="noopener" target="_blank">澎湃</a>）；华语剧本网转载红果短剧官方《短剧编剧教程》03（2026-01-16，<a href="https://www.juben.pro/a/1-1781.html" rel="noopener" target="_blank">juben.pro</a>）；中国纪检监察杂志微短剧创作圆桌（2026-05-18，<a href="https://zgjjjc.ccdi.gov.cn/bqml/bqxx/202605/t20260518_490935.html" rel="noopener" target="_blank">ccdi.gov.cn</a>）；《微短剧发展管理办法》（中国政府网，2026-09-30，<a href="https://www.gov.cn/gongbao/2026/issue_13006/202609/content_7082247.html" rel="noopener" target="_blank">gov.cn</a>）；巨量引擎《关于持续深化短剧广告违规问题治理的公告》（2026-10-28，<a href="http://m.toutiao.com/group/7701671672335696447/" rel="noopener" target="_blank">今日头条</a>）；界面新闻《让4亿用户上头，红果为什么这么红?》（2026-11-11，<a href="https://www.jiemian.com/article/15318066.html" rel="noopener" target="_blank">界面</a>）；StoryTeardown《短剧钩子结构：开场三秒与结尾悬念》（2026-11-30，<a href="https://storyteardown.com/zh/guides/short-drama-hook-structure" rel="noopener" target="_blank">storyteardown.com</a>）。本地集长口径：修仙短剧 23,803 部中 16,988 部有单集均时长记录（hongguo_media_total，2026-10-17 快照）。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三未完 · 下一篇：黄金简介——短剧里被折叠，小说里才是门面。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="12d539a1-889d-49fb-be90-a634a9b803a8" data-legacy-id="" id="p-12d539a1-889d-49fb-be90-a634a9b803a8">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">77</div><div><h3>短剧研究：黄金简介——短剧里被折叠，小说里才是门面</h3><p class="ch-pos">先说清位置：短剧 App 里简介默认折叠，多数观众根本不看，决定划不划走的是封面、标题和前五秒。23,803 条简介的数据仍然有用，但它服务于小说、出版物和详情页，不解释短剧为什么爆；而且套路钩子词单独看都贴着基线，头部简介赢在「具体」。</p></div></div>
+<ol class="secs" data-secs=""><li><b>77.1</b>简介到底多长：先摆正位置，短剧里它是被折叠的第二道门</li><li><b>77.2</b>五类钩子单独看：几乎全都贴着基线</li><li><b>77.3</b>头部第一句赢在哪：具体的人、数字、物件和下一步</li><li><b>77.4</b>怎么写第一句：四个模板、一个改写示范和三条禁忌</li></ol>
+<ul class="points">
+<li>本地 23,803 部修仙短剧的简介中位 153 字、约 4 句，第一句中位 35 字；播放前 100 的第一句中位 32.5 字。但先要承认：短剧界面里简介默认折叠，大多数观众不展开也不关心，简介不是短剧的点击入口，更像是给小说读者、出版物读者和会点开详情页的人看的一段梗概。简介本身不是一句 slogan，而是一段 150 字的剧情梗概，第一句负责把「谁 + 具体处境 + 一个不对劲」立住。</li>
+<li>把第一句按五类钩子打标签：受辱/被弃 23.2%、金手指到账 28.9%、身份反转 9.5%、亲情/师门 12.5%、悬念/危机 14.9%；它们的中位播放分别是 1,034 / 1,041 / 1,040 / 1,050 / 1,043，全部贴着全盘 1,043，没有哪一类靠一个词就能抬盘。唯一明显抬头的是「家庭伦理」子类：6.9% 的供给，中位 3,072。</li>
+<li>播放前 100 里，有 34 部第一句不含任何常见钩子词（也不含穿越/重生），但都给了具体的人、数字、物件或动作，比如「三枚包子换来《浩然正气诀》」「在仓库盘货时被白光卷走」「十九岁的工厂保安……要在这待满一亿年」。简介第一句越短越稳：≤25 字中位 1,222，超过 70 字中位 1,032——但这只说明简介文本与作品表现的弱相关，不能当成短剧点击的原因。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 77.1–77.4 节</span></h3>
+<div class="art" data-sec-id="22c692dd-3885-4cfb-8ccf-2b43fbb38f67" data-sec-title="简介到底多长：先摆正位置，短剧里它是被折叠的第二道门">
+<div class="no">77.1 · 简介到底多长：先摆正位置，短剧里它是被折叠的第二道门</div>
+<p>先把一个前提说清楚：<b>以今天刷短剧的方式，观众其实看不到简介。</b>在短剧 App 里，简介默认是折叠在详情页里的一小行，很多人从第一集刷到大结局都没点开过；大多数观众也不关心它。决定他们停不停下来的，是封面、标题、投流素材和前五秒，不是简介第一句。把简介当成短剧的「第一道门」，是写作者的一厢情愿；真要找短剧的入口，请往前翻到「黄金前五秒」。</p>
+<p>那为什么还要研究简介？因为它的主战场本来就不在短剧播放页。对小说读者、出版物读者、有声书和长视频页面的观众，简介是真正摊开在他们面前的门面——一本书拿在手里，翻到内容简介那一眼，读到的就是这段文字；一篇网文的简介被放在标题下面，读者点不点开第一章，往往先看这里。短剧简介则更常被用来写小说、做详情页、投搜索词和给改编文案打底。所以这一章的数据适合两类人用：写小说、写书、做出版简介的人，以及要把短剧改编成小说、有声书或长视频、需要重写简介的人。它不负责解释短剧为什么爆。</p>
+<p>这层前提也决定了怎么读后面的播放数据：一部剧的简介写得像不像回事，与它拍得好不好、投流多不多，很可能是两回事。下面的中位播放只能说明「简介写法和作品表现是否有关系」，不能证明「简介把观众拉了进来」——观众多半根本没展开过它。</p>
+<p>再把「简介」这个词拆开。这一章说的「黄金简介」，不是把整段简介写成金句，而是指简介开头那 35 字的黄金位置——当有人真的点开详情页、或者在书店和阅读平台翻到这一页时，最先撞进眼里的第一句。平台里的简介不是海报上的一句宣传语，也不是投流视频的标题，而是一段完整的剧情梗概：23,803 部修仙短剧中，简介覆盖率 100%，长度中位 153 字、均值 152.2 字，25% 在 129 字以内，75% 在 177 字以内，90% 在 192 字以内；按句号、问号、感叹号切分，中位 4 句，只有 4.1% 的简介是一句话。第一句长度中位 35 字、均值 40.9 字，25% 在 27 字以内，75% 在 46 字以内。</p>
+<p>播放前 100 的简介并不更长：第一句中位 32.5 字，整段中位 156 字，和全盘几乎一样。也就是说，头部作品没有靠「写得更长、塞更多设定」取胜；它们只是更早把人和事说清楚。这个差异不能解释它们的播放，但能说明它们的简介文案写得更干净。</p>
+<p>拿播放 3,564 万的《灵葫仙缘：凡夫问道》做解剖，它的第一句是：「别人穿越修仙，二狗子原地修仙——还是被老骗子忽悠的那种。」没有「系统」，没有「逆袭」，也没有「无敌」，但它同时干了三件事：给了反差（别人穿越 vs 原地修仙）、给了语气（老骗子忽悠）、给了具体的人（二狗子）。紧接着第二句才交代金手指：「一个连猪食都要偷吃的苦命庄稼汉，意外捡到神葫芦，水能种地、能疗伤，还能随心变大变小。」——身份、功能、限制，全是有画面的细节。后面三句才依次加压、给目标、许承诺。第一句的任务不是把全剧卖完，而是让愿意展开简介的人愿意读第二句。对短剧观众，这一页通常是折叠在详情里、很少有人翻开的附页；对小说读者，它就是决定往不往下读的第一句。</p>
+</div>
+<div class="art" data-sec-id="b0f8a4dd-9107-4298-b1ba-e099674130ab" data-sec-title="五类钩子单独看：几乎全都贴着基线">
+<div class="no">77.2 · 五类钩子单独看：几乎全都贴着基线</div>
+<p>那么，简介第一句里常见的「身份反转、被欺负、金手指到账、亲情羁绊、悬念」到底哪种更抓人？我们把第一句按关键词做多标签分类，再看每一类的供给占比、中位播放和头部席位。结果先说在前面：<b>单看某一类钩子词，几乎全都贴着全盘基线 1,043，差别小到不能当规律卖。</b>而且这些差异只属于简介文本，别把它当成短剧观众被简介打动的证据。</p>
+<figure class="data-fig">
+<div class="df-title">表 77-1 · 第一句钩子类型：供给不少，中位播放都在 1,043 附近</div>
+<table class="tight">
+<thead><tr><th>第一句钩子类型</th><th>供给部数（占 23,803）</th><th>中位播放</th><th>前 100</th><th>前 500</th><th>判断</th></tr></thead>
+<tbody>
+<tr><td><b>受辱 / 被弃 / 惨开局</b></td><td>5,517（23.2%）</td><td>1,034</td><td>12</td><td>71</td><td>最常见，但不自动溢价</td></tr>
+<tr><td><b>金手指到账</b></td><td>6,880（28.9%）</td><td>1,041</td><td>20</td><td>129</td><td>供给最多，前 100 只占 20 席</td></tr>
+<tr><td><b>身份反转 / 隐藏身份</b></td><td>2,269（9.5%）</td><td>1,040</td><td>7</td><td>40</td><td>单看不拉盘</td></tr>
+<tr><td><b>亲情 / 师门羁绊</b></td><td>2,976（12.5%）</td><td>1,050</td><td>15</td><td>61</td><td>略高，靠关系温度</td></tr>
+<tr><td><b>悬念 / 危机</b></td><td>3,537（14.9%）</td><td>1,043</td><td>10</td><td>86</td><td>问号极少，靠具体代价</td></tr>
+<tr><td>（对照）穿越 / 重生</td><td>8,906（37.4%）</td><td>1,039</td><td>32</td><td>180</td><td>是入场设定，不是钩子</td></tr>
+<tr><td>（子类）家庭伦理</td><td>1,641（6.9%）</td><td><b>3,072</b></td><td>9</td><td>39</td><td>萌宝/团宠/亲情冲突才抬头</td></tr>
+<tr><td>（对照）不含常见套路词</td><td>5,183（21.8%）</td><td>1,054</td><td>34</td><td>135</td><td>具体处境反而稳</td></tr>
+</tbody>
+</table>
+<figcaption>口径：23,803 条简介的「第一句」（按句号、问号、感叹号切分后的第一句）做规则匹配，同一句可命中多类，因此各行供给相加超过 100%；播放取 2026-12-25 快照，21,194 部有播放记录。全盘播放中位 1,043；匹配用的是一组人工清洗过的关键词，「不含常见套路词」指不含表中五类及穿越/重生、逆袭/变强、搞笑/摆烂、婚恋/道侣等常见词。规则分类只说明相关性，不是因果；短剧 App 中简介默认折叠，观众多数不展开，因此这些数据不能解释播放来源。</figcaption>
+</figure>
+<p>把表读一遍：受辱/被弃占 23.2%，前 100 只占 12 席；金手指到账占 28.9%，前 100 占 20 席；悬念/危机占 14.9%，前 100 占 10 席；身份反转占 9.5%，前 100 占 7 席；亲情/师门占 12.5%，前 100 占 15 席。除了亲情/师门略微高配，其余全部低于或接近供给占比。中位播放更直白：五类分别是 1,034、1,041、1,040、1,050、1,043——全部在基线上下 1% 以内。</p>
+<p>只有「家庭伦理」子类明显抬头：1,641 部，中位 3,072，接近全盘的 3 倍；前 100 占 9 席。但拆开看，它靠的不是「亲情」这个抽象词，而是<b>「萌娃/团宠/真假千金/亲人失散」这种具体关系冲突</b>：六岁的糯糯被师父派下山找五位师兄（《糯糯下山，师兄们都慌了》，1,193.9 万）；高考结束那天为救妹妹被车撞成植物人（《仙界归来家人竟护了我十年肉身》，987.9 万）；提亲途中被高人带走、十年后归来发现父母离世、妹妹受尽欺凌（《仙缘劫起：红尘归来》，841.6 万）。展开简介的人一眼就能看见「谁欠了谁、谁要护谁」，而不是只看见一个「亲情」标签。</p>
+<p>反过来，<b>问号式的悬念几乎没有存在感</b>：第一句含问号的只有 312 部（1.5%），中位播放 1,038，前 100 占 0 席。不是悬念没用，而是「他到底是谁？」这种空问句不算悬念；真正的悬念得给具体代价或倒计时，比如「寿元将尽」「每天少一个数」「只剩三天」「退婚当天」。同样，第一句含转折词的 4,523 部（21.3%），中位 1,034，前 100 占 17 席，也没有比整体更好；转折词是语气，不是结构。</p>
+</div>
+<div class="art" data-sec-id="06ff424b-c2e2-49c0-b449-ad6a8562a6f1" data-sec-title="头部第一句赢在哪：具体的人、数字、物件和下一步">
+<div class="no">77.3 · 头部第一句赢在哪：具体的人、数字、物件和下一步</div>
+<p>既然五类钩子词都拉不开差距，那头部作品的第一句靠什么？看前 100 名里那 34 部「不含任何常见钩子词（也不含穿越/重生）」的作品，会发现它们几乎都做对了同一件事：<b>给一个具体处境</b>，而不是给一个类型标签。再次提醒：这说明的是简介文案的写法，不是它们播放高的原因。</p>
+<p>第一种具体，是<b>具体数字或期限</b>。《我被关了一亿年》第一句：「十九岁的工厂保安唐天爬山失足，坠进一座只有黄沙、怪石和一块板砖的荒岛，天上的数字云每天少一个数，他要在这待满一亿年。」——十九岁、一块板砖、每天少一个数、一亿年，四个细节把「绝望」写成了可计算的东西。《八十才修仙：圣女上门赐仙缘》第一句：「八十岁张元寿元将尽，意外救下圣女柳如雪获赠修仙功法……」——不是「老人修仙」，是「八十岁」和「寿元将尽」。《谁让这个文盲修仙的》第一句：「穿越者陈极流落玄天大陆，因目不识丁，以三枚包子换来《浩然正气诀》……」——「三枚包子」比「意外获得神功」具体一百倍。</p>
+<p>第二种具体，是<b>具体身份加一个反差动作</b>。《灵葫仙缘》的「二狗子原地修仙——还是被老骗子忽悠的那种」；《糯糯下山》的「六岁那年，云糯糯被师父派下山历练，顺便寻找失散多年的五位师兄」；《杂役修仙，从捡到黑珠开始》的「瘸腿少年夏林身负五系废灵根，偶得天降神秘黑珠……」。这些句子没有喊「逆袭」，但展开简介的人已经能看见主角站在哪里、缺什么、下一步要干什么。</p>
+<p>第三种具体，是<b>具体关系或责任</b>。《仙界归来家人竟护了我十年肉身》第一句就把「高考结束那天」「为救妹妹」「被车撞成植物人」三件事压在一起，读简介的人立刻知道主角欠了谁、谁在护谁；《仙缘劫起：红尘归来》第一句把「提亲途中被带走」「十年后归来」「父母离世、妹妹受辱、初恋为救女儿嫁入豪门」全部摆在眼前——不是「亲情」，是具体到每个人都在受什么苦。</p>
+<p>第四种具体，是<b>具体规则或一句态度</b>。《莫欺老年穷，我一个铜板一年功力》的第一句只有六个字：「莫欺老年穷。」没有世界观，没有人物小传，但把「穷—老—被看不起—要翻盘」全压进去了。短句不等于好，但它逼作者删掉所有「在一个强者为尊的世界里」之类的开场白。</p>
+<figure class="data-fig">
+<div class="df-title">表 77-2 · 第一句长度与播放：短不一定赢，但长句子大多在漏水</div>
+<table class="tight">
+<thead><tr><th>第一句长度</th><th>供给部数（占 21,194 有播放样本）</th><th>中位播放</th><th>前 100</th><th>前 500</th></tr></thead>
+<tbody>
+<tr><td>≤25 字</td><td>4,572（21.6%）</td><td><b>1,222</b></td><td>19</td><td>109</td></tr>
+<tr><td>26–45 字</td><td>11,150（52.6%）</td><td>1,045</td><td>65</td><td>295</td></tr>
+<tr><td>46–70 字</td><td>3,906（18.4%）</td><td>1,036</td><td>13</td><td>75</td></tr>
+<tr><td>&gt;70 字</td><td>1,566（7.4%）</td><td>1,032</td><td>3</td><td>21</td></tr>
+</tbody>
+</table>
+<figcaption>口径：23,803 条简介中，21,194 部有播放记录；第一句长度按字符数计。播放前 100 的第一句长度中位 32.5 字。相关性不等于因果：短句更常出现在「口语化、冲突前置」的简介里，长句则常用来铺世界观；不是把句子砍短就能提高播放。</figcaption>
+</figure>
+<p>长度数据说明一个朴素的道理：≤25 字的第一句中位 1,222，是唯一明显高于基线的区间；26–45 字中位 1,045，46–70 字 1,036，超过 70 字 1,032。头部 100 第一句中位 32.5 字，超过 70 字的只有 3 部。但别把「短」当因果：短句之所以有效，是因为它通常只装一个人、一件事、一个数字；长句之所以吃亏，是因为前 70 字还在交代「九洲四海、宗门林立、灵根为尊」，人还没出来，愿意读简介的人已经不想读第二句了。</p>
+<p>还要看到另一面：前 100 里也有第一句很长、甚至先写世界观的作品（比如《风刀书生之九州共主》第一句 57 字，先把大魏边关和青年盛怀安投身军营说清；《遮天：第一季》第一句 31 字，九龙拉棺横渡星河）。它们要么有 IP 认知打底，要么画面本身足够具体。对新作品来说，先写人、先写事、先写一个具体的不对劲，是更稳的起手式。</p>
+</div>
+<div class="art" data-sec-id="06b4defa-c391-441e-ad78-b040eccabdfc" data-sec-title="怎么写第一句：四个模板、一个改写示范和三条禁忌">
+<div class="no">77.4 · 怎么写第一句：四个模板、一个改写示范和三条禁忌</div>
+<p>把上面的观察收成可操作的写法，第一句先问自己四个空：<b>谁？在什么具体处境里？丢了什么/缺什么/被什么卡住？下一步要怎么办？</b>四样不必全说完，但至少要有三样。下面四个模板，对应最常见的四种开法：</p>
+<ol>
+<li><b>受辱/危机型：具体损失 + 一个反常机会。</b>不要写「废柴少年受尽欺负，意外获得系统」；写成「测试灵根那天，林小满被测出五系废灵根；他把仅剩的三枚铜钱塞给瞎眼老道，换来一本缺页的《引气诀》——第一页写着：此法只适合废物。」（示范句，非库内作品。）具体物件、具体价格、具体羞辱，点开简介的人才会想知道「这破书怎么用」。</li>
+<li><b>身份反转型：低身份岗位 + 一个不该属于他的秘密/任务。</b>「修仙十九载的满级少女下山炼心，本想低调当个小保安，入职第一天就被安排给总裁看大门。」重点不是「她是仙帝」，而是「她得先站好这班岗」。</li>
+<li><b>亲情/羁绊型：具体的人 + 一个必须马上做的选择。</b>「六岁那年，云糯糯被师父派下山历练，顺便寻找失散多年的五位师兄。」年龄、任务、关系都在一句里；不要只写「她有个宠爱她的师兄」。亲情的钩子不是「有人宠」，是「这个人现在需要她」。</li>
+<li><b>规则/悬念型：一条具体规矩 + 谁被迫入局。</b>「妖魔当道，人如牲畜，被圈养按斤售卖。」（《屠妖录》第一句）一句话把世界的残酷写成交易规则；悬念不是问「他是谁」，是读简介的人立刻想知道「主角怎么从秤上下来」。</li>
+</ol>
+<p>这里给一个<strong>改写示范</strong>（非库内作品）：原句「平凡少年意外获得修仙系统，从此逆袭成为最强仙帝」——问题是每个词都对，但没有任何具体的人、数字、动作。改成：「被宗门退婚那天，外门伙夫陈九把最后一笼灵馒头留给师妹，自己揣着三个冷馒头下山；山神庙里，那枚沾了锅灰的铜钱突然开口：『想不想让退婚书变成聘礼？』」——身份（外门伙夫）、动作（让馒头）、代价（揣冷馒头下山）、具体物件（沾锅灰的铜钱）、下一步问题（退婚书怎么变聘礼）都在，字数还不到 80 字。第一句不一定要这么长，但这个练习能帮你删掉空词。</p>
+<figure class="data-fig">
+<div class="df-title">表 77-3 · 第一句的四格检查表</div>
+<table class="tight">
+<thead><tr><th>格子</th><th>要写出来的东西</th><th>常见空话</th><th>自检问题</th></tr></thead>
+<tbody>
+<tr><td>人</td><td>名字/年龄/职业/身份，至少一个具体坐标</td><td>「少年」「废柴」「大佬」</td><td>把名字遮住，还认得出这是谁吗？</td></tr>
+<tr><td>处境</td><td>一个具体动作、物件、数字或期限</td><td>「受尽欺凌」「获得奇遇」</td><td>能拍成一个画面吗？</td></tr>
+<tr><td>不对劲</td><td>不公平、反常、反差或代价</td><td>「从此逆袭」「震惊全场」</td><td>具体丢了什么、欠了谁、还剩几天？</td></tr>
+<tr><td>下一步</td><td>一个未解决但可感知的问题</td><td>「他到底是谁？」</td><td>读简介的人能说出「那然后呢」吗？</td></tr>
+</tbody>
+</table>
+<figcaption>口径：写作检查工具，不是平台算法结论。表中「常见空话」指规则统计里高频、但本身不提供具体处境的词。</figcaption>
+</figure>
+<p>三条禁忌也要说清。第一，<b>第一句就喊结果</b>：「无敌」「最强」「逆袭」「打脸」都是承诺，不是处境；没有具体的人和损失，承诺就是空头支票。第二，<b>第一句塞世界观说明书</b>：「九洲四海，宗门林立，灵根优劣便是仙途天命」不是不能写，但它不适合作为新作品唯一的第一句——除非你后面马上给一个具体的人把这句世界观撞出裂缝。第三，<b>用空问号硬造悬念</b>：「他到底是谁？为何人人怕他？」——数据里第一句含问号的只有 1.5%，没有一个进前 100；悬念要靠代价、期限和选择，不靠提问句。</p>
+<p>最后把这一章和前后文接上：第 62 章讲标题怎么起，第 64 章讲系统、穿越这些词已经通胀，第 76 章讲前 5 秒怎么把最香的一口塞给观众。三者的分工要说准：在短剧里，封面、标题、投流素材和前 5 秒负责让人停下来，简介被折叠在详情页里，大多数观众根本不会展开；真正把简介当门面的，是小说、出版物、有声书、长视频页面和搜索结果。但不管写给短剧详情页还是写给小说读者，用的是同一种能力——<b>把抽象卖点翻译成一个具体处境</b>。短剧别指望简介救点击，先把前五秒拍好；可一旦你要把故事写成书、改成小说，或者给一部剧写一段点开详情页能看的说明，第一句就值得当成门面来写。谁先把「具体」写出来，谁就先拿到愿意展开的人的下一眼。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>受辱/被弃、金手指到账、身份反转、亲情/师门、悬念/危机五类第一句，供给占比从 9.5% 到 28.9% 不等，中位播放却都在 1,034–1,050 之间。这说明「钩子词」和「爆款」是什么关系？为什么前 100 里还有 34 部第一句不含常见钩子词？再想一步：短剧界面里简介默认折叠、多数观众不展开，这对解读这些数据意味着什么？</li>
+<li>拿《我被关了一亿年》或《谁让这个文盲修仙的》的第一句，拆出四样东西：具体的人、具体的数字/物件、具体的不公平或反常、下一步要怎么办。再说说它为什么不需要「逆袭」两个字。</li>
+<li>给下面这句「废柴少年意外获得修仙系统，从此逆袭成为最强仙帝」重写一版第一句：40 字以内，必须有具体的年龄/职业/物件/损失中的至少两样，不能出现「最强」「无敌」「震惊」。写完后用表 77-3 的四格检查。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料：本地修仙短剧明细（2026-12-25 快照，23,803 部；简介覆盖率 100%；21,194 部有可读播放量；播放中位 1,043）与简介第一句规则分类。分类口径：按句号、问号、感叹号切分第一句，用人工清洗的关键词做多标签匹配，同一句可命中多类；长度按字符数计；播放前 100 门槛约 301.3 万、前 500 门槛约 86.0 万。规则分类只说明相关性，不代表平台推荐机制或因果。口径提醒：短剧 App 中简介默认折叠、多数观众不展开，本章不把播放差异解释为简介带来的点击，数据更适合用于小说/出版物简介、详情页和改编文案的写作。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三未完 · 下一篇：现代职业修仙——外卖员、保安、程序员，谁在仙门里上桌？</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="5274c556-f493-46ef-8ef5-c0a5cfe92a5a" data-legacy-id="" id="p-5274c556-f493-46ef-8ef5-c0a5cfe92a5a">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">78</div><div><h3>短剧研究：现代职业修仙——外卖员、保安、程序员，谁在仙门里上桌？</h3><p class="ch-pos">现代职业不是新外挂，它卖的是一种位置感：谁被看轻，谁被重新定价，谁坐在屏幕外。</p></div></div>
+<ol class="secs" data-secs=""><li><b>78.1</b>先看盘子：14.7% 写了现代职业，整体没跑赢大盘</li><li><b>78.2</b>四种写法：伪装、带艺、草根，以及只把职业当背景板</li><li><b>78.3</b>把「底层」加引号：职业背后，是观众坐的位置</li><li><b>78.4</b>怎么写：四问、三禁，和一张职业卡</li></ol>
+<ul class="points">
+<li>本地 23,803 部修仙短剧中，标题或简介命中现代职业词的有 3,499 部（14.7%）；有播放的 21,194 部里，这组的中位播放是 1,029，低于全盘 1,043；播放前 100 占 11 席、前 500 占 59 席。换成外卖员、程序员、医生，并不会自动把剧抬进头部。</li>
+<li>真正冒头的是两种「位置」：保安 69 部，中位 2,597，前 100 占 2 席；总裁/董事长 170 部，中位 3,332，前 100 占 1 席。按大类看，蓝领/服务业组 662 部、中位 1,038、前 100 占 5 席；白领/专业/体制组 761 部、中位 1,018、前 100 只占 1 席。职业外壳不保证成功，位置落差才保证有戏。</li>
+<li>最常见的写法不是「普通劳动者靠修仙翻身」，而是「高位者归来或下凡，假装成保安、外卖员、保洁」，或者「穿越者把程序员、医生、销售的旧技能带进仙门」。要让职业真正长在人物身上，先回答三件事：这份工作让他每天受什么气、会什么别人不会的、他最想被谁看见。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 78.1–78.4 节</span></h3>
+<div class="art" data-sec-id="4e065646-7b66-4f03-a469-913409487876" data-sec-title="先看盘子：14.7% 写了现代职业，整体没跑赢大盘">
+<div class="no">78.1 · 先看盘子：14.7% 写了现代职业，整体没跑赢大盘</div>
+<p>先把口径说清楚：这一章用的是 2026-12-25 修仙短剧快照 23,803 部，其中 21,194 部有可读播放量；全盘播放中位 1,043，前 100 门槛约 301.3 万，前 500 门槛约 86.0 万。我们在标题和简介里检索现代职业词，并用一套尽量高精度的词表，把明显属于古代/修仙语境的词（比如「老师」「村长」「看门」）剔除，最后归成「蓝领/服务业」「白领/专业/体制」「主播/网红」「总裁/董事长」「学生」「打工人/社畜」「下岗/失业」几组。</p>
+<p>先给结论：<b>现代职业修仙是一个不小的盘子，但不是一个稳赚的标签。</b>并集 3,499 部，占全盘的 14.7%；有播放的样本中位 1,029，比全盘 1,043 还低一点；前 100 占 11 席、前 500 占 59 席，按供给占比算不算高配。真正拉开差距的，是职业背后的「位置」，不是职业名称本身。</p>
+<p>还要提醒一句：关键词命中只说明作品在标题或简介里<b>提到</b>了这个职业，不等于主角就是这行。有些是主角的父亲在工地、姐姐开网约车、孙子送外卖——职业属于「被仙帝护着的家人」，不是主角本人。这个区别后面会专门讲，因为它恰好暴露了现代职业修仙最常见的一种偷懒写法。</p>
+<figure class="data-fig">
+<div class="df-title">表 78-1 · 现代职业修仙：供给不少，中位播放大多贴着基线</div>
+<table class="tight">
+<thead><tr><th>职业 / 分组</th><th>命中部数（占 23,803）</th><th>中位播放</th><th>前 100</th><th>前 500</th></tr></thead>
+<tbody>
+<tr><td><b>全盘修仙短剧（基准）</b></td><td>23,803（有播放 21,194）</td><td><b>1,043</b></td><td>—</td><td>—</td></tr>
+<tr><td>现代职业并集</td><td>3,499（14.7%）</td><td>1,029</td><td>11</td><td>59</td></tr>
+<tr><td>打工人 / 社畜</td><td>1,189（5.0%）</td><td>1,027</td><td>2</td><td>19</td></tr>
+<tr><td>　白领 / 专业 / 体制</td><td>761（3.2%）</td><td>1,018</td><td>1</td><td>7</td></tr>
+<tr><td>　蓝领 / 服务业</td><td>662（2.8%）</td><td>1,038</td><td>5</td><td>14</td></tr>
+<tr><td>主播 / 网红</td><td>364（1.5%）</td><td>1,029</td><td>0</td><td>2</td></tr>
+<tr><td>外卖 / 骑手</td><td>215（0.9%）</td><td>1,039</td><td>2</td><td>5</td></tr>
+<tr><td>程序员 / IT</td><td>192（0.8%）</td><td>1,012</td><td>1</td><td>2</td></tr>
+<tr><td><b>总裁 / 董事长</b></td><td>170（0.7%）</td><td><b>3,332</b></td><td>1</td><td>3</td></tr>
+<tr><td>工厂 / 工地</td><td>120（0.5%）</td><td>1,026</td><td>2</td><td>4</td></tr>
+<tr><td>下岗 / 失业</td><td>84（0.4%）</td><td>1,016</td><td>0</td><td>0</td></tr>
+<tr><td><b>保安</b></td><td>69（0.3%）</td><td><b>2,597</b></td><td>2</td><td>4</td></tr>
+<tr><td>医护</td><td>60（0.3%）</td><td>1,038</td><td>0</td><td>1</td></tr>
+<tr><td>保姆 / 保洁 / 护工</td><td>35（0.1%）</td><td>1,024</td><td>0</td><td>0</td></tr>
+</tbody>
+</table>
+<figcaption>口径：表格按供给占比从高到低排序（「全盘修仙短剧」为基准行置顶；保安与医护同为 0.3%，按部数 69 部 &gt; 60 部排在前面）。标题 + 完整简介关键词命中，允许同一部剧命中多个职业，分组有重叠；播放量取 2026-12-25 快照，仅 21,194 部有播放记录。<br/>表外补充：网约车/司机 25 部、中位 1,050、前 500 1 席；餐饮/摆摊 193 部、中位 1,044、前 100 1 席；教师 39 部、中位 1,032；律师/法律 10 部、中位 1,112；公务员/干部 42 部、中位 1,036；警察/军人 55 部、中位 1,010、前 500 1 席；金融/销售/中介 50 部、中位 1,024；设计师/文艺 97 部、中位 1,044；会计/财务 32 部、中位 1,005；科学家/研究员 197 部、中位 1,024；学生 673 部、中位 1,033、前 500 17 席。关键词只代表「提到」，不等于主角职业；样本中不少作品是把保安、外卖员写成仙帝归来后的伪装岗位，或把工地、外卖写成主角家人的苦难背景。</figcaption>
+</figure>
+<p>看表很容易发现一个反直觉的地方：外卖员 215 部，中位 1,039，几乎就是全盘基线；程序员 192 部，中位 1,012，反而略低；保姆/保洁/护工只有 35 部，中位 1,024；医生、教师、律师、公务员这些「体面职业」也都没有拉起中位。只有两组明显抬头：<b>保安</b>（69 部，中位 2,597）和<b>总裁/董事长</b>（170 部，中位 3,332）。这不是说写保安、写总裁就一定爆，而是说这两个身份天然带着「位置落差」：一个是最容易被呼来喝去的岗位，一个是默认站在上位的人；一旦把两者放进同一场戏，冲突不用铺垫就成立。</p>
+</div>
+<div class="art" data-sec-id="293b80dc-688a-48ff-bf6a-6320a4c911c1" data-sec-title="四种写法：伪装、带艺、草根，以及只把职业当背景板">
+<div class="no">78.2 · 四种写法：伪装、带艺、草根，以及只把职业当背景板</div>
+<p>把库里的现代职业修仙逐类翻一遍，能看到四种完全不同的写法。它们都用了现代职业，但「职业在故事里干什么活」完全不同。</p>
+<p><b>第一种，高位伪装：职业是尊严落差装置。</b>主角本来是仙帝、仙尊、满级大佬，回到都市后偏偏去做保安、外卖员。比如播放 427.8 万的《修仙归来，我的未婚妻藏不住了》，昆仑苦修十九年的庞天冲下山找亲生父母，入职集团做保安；302.5 万的《轮回：别惹这个外卖员他活了一万年》，活了一万年的修仙者灵气枯竭，化身外卖员进入都市红尘；148.3 万的《下山即巅峰：神级未婚妻藏不住了》，满级少女本想低调当个小保安；44.0 万的《说好了当武圣，你却让我送外卖》，武道天才被封印后送外卖，还因救下总裁卷入赔偿、成了「专送员」。这类故事里，保安、外卖员不是职业技能，而是<b>让轻视变得可见</b>的岗位：业主的刁难、前台的冷脸、前女友的嫌贫爱富，越写实，后面揭身份时的反转越响。保安组中位能到 2,597，靠的多半是这套结构，而不是「保安」两个字本身有仙气。</p>
+<p><b>第二种，带艺穿越：职业是技能包。</b>程序员、医生、化学博士、军工研究员、销售、律师穿进修仙界，把现代知识当外挂。播放 372.5 万的《我在动物园当御兽师》，程序员杨奇获得御兽修仙系统，第一个任务是拜入御兽宗——现实里没有修仙宗门，他只能去动物园找工作，现代职场和修仙任务硬碰硬，戏就出来了；108.1 万的《我的宗门火力不足》，军工研究员用现代军工思路改造炼器，造灵枪、搞量产；27.7 万的《化学博士修仙记》，化学博士下品灵根，从废料里找材料；还有《修仙界状师》把修仙门规当合同法来打，《我在修仙界当孝子》让金牌客户经理靠看人吃饭，《天道审计员》让审计员去查非法系统。这一类成败很清楚：<b>现代职业提供的方法，必须真的解决一个修仙界的具体难题</b>，不能只让主角念两句「KPI」「底层逻辑」就全场震惊。程序员组中位只有 1,012、前 100 只占 1 席，说明大多数作品只是给主角贴了张「程序员」标签，没把程序员的思维写成剧情。</p>
+<p><b>第三种，草根觉醒：职业是起点，不是笑料。</b>播放 287.3 万的《杨二驴被迫修仙》，外卖员杨二驴栖身桥洞，被毒蛇咬、被天雷劈后觉醒异能；395.5 万的《我被关了一亿年》，十九岁的工厂保安唐天失足坠入荒岛，被数字云逼着待满一亿年，只能捶打筋骨、自创功法；72.4 万的《天界保洁》，打工受挫的刀乐返乡务农，意外成了天庭临时清洁工，靠清扫法宝收集天庭废料，再带回凡间种地创业。还有更小的样本：《你一养老院护工，教老大爷修仙》让护工在养老院招弟子，《御兽修仙，我能听见动物心声》让失业青年应聘动物园保洁、从保洁干到饲养员。这类写法最接近普通人，也最容易写出尊严，但数据同样提醒我们：保姆/保洁/护工组中位只有 1,024，草根身份本身不保证出圈，仍然要靠具体的能力、具体的兑现。</p>
+<p><b>第四种，苦难背景板：职业只用来证明「我家很惨」。</b>这是库里大量职业关键词真正的落点。播放 561.9 万的《修仙五十年归来，我成了一家之主》，主角是修行四万五千年的仙帝，简介里最扎人的是：发妻靠刺绣度日，长子工地卖苦力，次子医术高明却遭排挤，长孙送外卖攒彩礼还惨遭退婚；226.7 万的《修仙两万年，归来先护家》，姐姐靠开网约车养家；102.2 万的《女帝的家人，谁敢碰》，父亲在工地做苦力；播放 369.7 万的《两万年修仙满级回现代我让全家横着走》，姐姐被前夫算计、背着债、带孩子摆摊到凌晨。这些剧的爽点是真的，但写作者要看见它的偷懒：<b>外卖员、工地工人、摆摊的姐姐只负责惨，不负责选择；解决问题的永远是归来的仙帝，不是那个在生活里硬扛的人。</b>观众如果正好坐在这些岗位上，看多了会明白：自己只是被借来当苦难的证据。</p>
+</div>
+<div class="art" data-sec-id="7887c9b0-f05f-4a18-8a77-31af2ceb303b" data-sec-title="把「底层」加引号：职业背后，是观众坐的位置">
+<div class="no">78.3 · 把「底层」加引号：职业背后，是观众坐的位置</div>
+<p>现代职业修仙真正敏感的地方，不在设定，而在<b>谁在看</b>。本地库没有观众职业字段，平台也不公开这种画像；下面这些不是平台统计，而是从供给结构、题材情绪和日常观察里提炼出的写作判断：<b>现在刷短剧的观众里，有大量从事所谓「底层」职业的人——外卖员、保安、保姆/保洁、司机、厂工、服务员，也会有越来越多的下岗程序员。</b></p>
+<p>这里的<b>「底层」必须加引号</b>。加引号不是承认谁天生低人一等，而恰恰相反：<b>它指的是社会分配把一些劳动者放在了低薪、长工时、低保障、缺话语权的位置上，这是一种不公，不是一个人的属性。</b>写作者若把引号摘掉，把「底层」当成一种可怜、好笑、可以随便糊弄的标签，就会在写第一集的时候就失去这批观众。短剧不是拍给写字楼里的策划看的，是拍给刚送完最后一单、在电梯里刷手机的人看的。</p>
+<p>这也解释了为什么「职业修仙」不能只写成「给主角换个工作」。观众要看的不是职业介绍，而是<b>自己被重新定价</b>：</p>
+<ul>
+<li><b>外卖员</b>最懂的是赶时间、认路、受气、处理突发。到了修仙界，这些不是「苦」，是可以变成速度、情报、跑腿网络、临场反应的本事。观众想看的不是「外卖员好可怜」，而是「你们嫌我送得慢，可这条街只有我找得到门」。</li>
+<li><b>保安</b>最懂的是看人、守夜、巡逻、被呼来喝去。岗位低，但他是最早看见谁进门、谁心虚、谁在半夜搬东西的人。写好了，保安不是「穿制服的仙帝」，是「整座楼最清楚发生了什么事的人」。</li>
+<li><b>保姆/保洁/护工</b>最懂的是收拾、察言观色、照顾人、替一大家子兜底。这些劳动在现实里最容易被当成「顺手的事」，在修仙界却可以对应丹房、洞府、灵田、内务、照看妖兽——不是低等工作，是宗门每天都在消耗、却没人愿意承认其价值的活。</li>
+<li><b>程序员</b>最懂的是逻辑、系统、排错、熬夜背锅。库里的程序员大多在穿越或猝死，真正的「下岗程序员」还很少：192 部程序员相关、84 部下岗/失业相关，还没有形成「被裁 → 送外卖/开网约车 → 修仙」的成规模集群。但这条线迟早会来，因为它同时踩中了「高技能」和「低保障」两个现实情绪：昨天还是高薪工程师，今天工牌失效、房贷照扣；到了修仙界，他用来救命的不是拳头，是那套被公司嫌弃「不够狼性」的排错能力。</li>
+</ul>
+<p>所以这类故事的爽点，最好不要只写成「我终于当上总裁、考上编制、成为人上人」。那只承认了现有的鄙视链。更有力的爽点是：<b>你们看不起的那个岗位，恰好握着修仙界最缺的东西；你们每天使唤的那个人，才是唯一能把事情办成的人。</b>观众未必相信自己能成仙，但一定希望自己被看见。</p>
+<p>当然，写「被看见」不等于替现实开脱。修仙可以给主角外挂，却不能用来否认现实里的委屈：不要写「主角受欺负是因为他不够努力」，也不要写「仙帝回来发钱，所以大家就闭嘴了」。真正的爽感来自主角用这份工作练出来的本事，把被扣掉的尊严一分一分拿回来，而不是等一个更大的老板替自己出气。</p>
+</div>
+<div class="art" data-sec-id="6c7b3b8b-71ee-4acc-8612-699ac306b361" data-sec-title="怎么写：四问、三禁，和一张职业卡">
+<div class="no">78.4 · 怎么写：四问、三禁，和一张职业卡</div>
+<p>如果要把一个现代职业写进修仙短剧，先用四个问题拦住自己：</p>
+<ol>
+<li><b>这个职业每天最具体的三个动作是什么？</b>不是「外卖员很辛苦」这种形容词，而是「超时五分钟扣一半、电梯坏了只能爬楼、客户临时改地址又说不清楚」。动作越具体，第一集越有画面。</li>
+<li><b>这个职业最容易被谁看不起？</b>具体到一句话、一个动作：被保安拦在门口、被业主指着鼻子骂、被亲戚问「怎么混成这样」、被领导说「你不干有的是人干」。这就是你要在前 30 秒让人认出的那口气。</li>
+<li><b>这份工作练出的什么本事，在修仙界能被重新定价？</b>认路、看人、记脸、抗压、手稳、算账、修东西、照顾人、排错——把它写成修仙界缺的能力，而不是只让主角掏出手机或念两个网络梗。</li>
+<li><b>结局给谁一个「被看见」的瞬间？</b>可以是被欺负的同事终于抬头，可以是客户第一次说谢谢，也可以是主角不再需要隐瞒自己是谁。不要让全部兑现都落在「我其实是仙帝」这一件事上。</li>
+</ol>
+<figure class="data-fig">
+<div class="df-title">表 78-2 · 现代职业进仙门：能拍的日常、能转译的本事、最容易踩的坑</div>
+<table class="tight">
+<thead><tr><th>职业</th><th>第一集就能拍的日常细节</th><th>可转译的修仙能力</th><th>最容易写错的坑</th></tr></thead>
+<tbody>
+<tr><td>外卖员 / 骑手</td><td>超时扣款、电梯坏了爬楼、客户改地址、雨夜送单</td><td>身法、认路、情报网、临场应变</td><td>只写「会飞的外卖」，不写路上的具体委屈与经验</td></tr>
+<tr><td>保安</td><td>夜里巡逻、查门禁、被业主训、替人收快递</td><td>守阵、望气、看穿来客、护山</td><td>把保安写成从头到尾都在等仙帝身份揭晓的制服架子</td></tr>
+<tr><td>保姆 / 保洁 / 护工</td><td>收拾残局、照顾老人孩子、记住一家人的习惯</td><td>丹房内务、灵田照料、护理灵兽、阵眼清理</td><td>当笑料或「下人」；不承认这是有技术、有判断的劳动</td></tr>
+<tr><td>程序员 / 下岗程序员</td><td>改需求、排 bug、35 岁被裁、投简历、送外卖过渡</td><td>阵图、系统、自动化、宗门管理、排错</td><td>只让角色念「KPI」「底层逻辑」；不写具体解决方案</td></tr>
+<tr><td>工厂 / 工地</td><td>考勤、粉尘、加班、师傅带徒弟、工伤</td><td>炼器、锻造、阵法量产、工程统筹</td><td>只把工地当「惨」的背景，主角永远是空降的仙帝</td></tr>
+<tr><td>网约车 / 司机</td><td>等单、绕路、被投诉、听乘客打电话</td><td>遁术、路线、耳目、信息差</td><td>司机只是「被救的家属」，没有自己的选择</td></tr>
+<tr><td>主播 / 网红</td><td>开播、被弹幕嘲、控评、掉粉、PK</td><td>幻术、舆论场、集愿力、传播</td><td>只写现代梗，不写被流量反噬的代价</td></tr>
+<tr><td>销售 / 中介</td><td>带看、赔笑、打电话、被跳单</td><td>谈判、识人、宗门经营、资源撮合</td><td>把销售写成油嘴滑舌的骗子，忽略其信息和判断价值</td></tr>
+</tbody>
+</table>
+<figcaption>口径：职业卡是写作工具，不是数据结论；「可转译能力」给的是思路，不是固定配方。作品数据见本章表 78-1。</figcaption>
+</figure>
+<p>最后是三条禁忌。第一，<b>不要把「底层」当笑料或可怜道具</b>：可以写委屈，但不能把劳动者写成没有判断、没有脾气、只会等仙帝来救的背景。第二，<b>不要只有职业标签，没有职业细节</b>：把保安写成「穿制服的仙帝」、把外卖写成「会飞的骑手」，等于没写这个职业；写他把哪条路记熟、把谁的脸认下、把哪句难听话咽下去，职业才长在人物身上。第三，<b>不要用「努力就会成功」糊弄结构问题</b>：修仙可以提供外挂，但现实里的不公平要承认是真的；主角赢，不是因为他比别的外卖员更努力，而是因为他终于拿到了一次把自己经验当回事的机会。</p>
+<p>回到数据：现代职业修仙的并集中位只有 1,029，前 100 占 11 席；它不是捷径。但蓝领/服务业组的 662 部里，前 100 席位有 5 个，比白领/专业/体制组的 761 部只拿 1 席更结实。观众要的从来不是「又一个穿西装的霸总」，而是<b>那个每天替所有人兜底、却没人正眼看的人，终于站到了光里</b>。这和第 70 章说的「升级流 + 一个具体产出」是同一件事：职业就是那个「具体产出」的来源。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>现代职业并集占供给 14.7%，中位播放却只有 1,029；保安和总裁/董事长两组中位却分别在 2,597 和 3,332。为什么「写了现代职业」不等于爆款？真正起作用的是职业名称，还是职业带来的什么？</li>
+<li>为什么本章写「底层」一定要加引号？请分别用外卖员、保安、保姆/保洁、下岗程序员各举一个具体的「职业尊严」细节，并说明它能怎样转成修仙界里被别人需要的本事。</li>
+<li>选一个你熟悉的现代职业，写一段第一集 60 秒内能拍出来的戏：里面要有 3 个日常细节、1 个「被看轻」的瞬间、1 个不靠仙帝空降的翻盘办法；不许用「底层很惨」四个字。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料：本地修仙短剧明细（2026-12-25 快照，23,803 部；有可读播放量 21,194 部；播放中位 1,043）与标题/简介关键词统计。职业词表按高精度口径人工清洗，命中包含标题与完整简介，同一部剧可命中多个职业；关键词只说明「提到」，不等于主角职业。观看群体中「底层」职业占多数的判断，来自日常观察与供给结构分析，不是平台用户画像数据。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三完 · 下一篇：出海前史——AI 之前，这门生意已经跑通了。</p>
+</div>
+</section>
+
+<section class="view works-view" data-extra="1" data-volume-id="bc73250d-a631-4f87-b903-33dc1748d202" id="p-volworks-bc73250d"><div class="works-page">
+<div class="works-head">
+<p class="eyebrow">卷十三 · 本卷提到的作品</p>
+<h2 class="title">本卷提到的作品</h2>
+<p class="works-lead">正文里用书名号提到的作品，统一收在这里。这一卷的重点放在第 78 章《现代职业修仙》：十张重点大卡全部从这一章挑出，按该章列出的播放量排序；其余作品按首次出现章节排成小卡，方便顺着章节回查。</p>
+<div class="works-stats"><span>共 <b>47</b> 部</span><span>可对应红果条目 <b>47</b> 部</span><span>有二维码 <b>26</b> 部</span><span>第 78 章重点卡 <b>10</b> 部</span></div>
+</div>
+<h3 class="sub-h">第 78 章重点 · 现代职业修仙 <span>按本章列出的播放量挑出 10 部</span></h3>
+<div class="drama-cards works-focus">
+<div class="pick" id="work-7706467248675753022">
+<div class="pick-body">
+<div class="pick-tag">玄幻 · 穿越 · 都市</div>
+<h4>修仙五十年归来，我成了一家之主</h4>
+<p class="pick-meta"><b>80</b> 集 · 播放 561.9 万</p>
+<p class="pick-intro">仙帝李玄道修行四万五千年归来，距离去已四十五载。发妻林素晴苦守孤坟，靠刺绣度日；长子李诚工地卖苦力，次子李知行医术高明却遭排挤，长孙李谨送外卖攒彩礼惨遭退婚，全家屡受林家欺压。李玄道仙帝临世…</p>
+<p class="pick-why">本卷提到：第78章 · 提及 1 次</p>
+</div>
+<div class="pick-qr"><img alt="《修仙五十年归来，我成了一家之主》红果免费短剧扫码观看二维码" src="assets/qr/7706467248675753022.svg"/><p>红果免费短剧 App<br/>扫码观看</p></div>
+</div>
+<div class="pick" id="work-7699404840157334552">
+<div class="pick-body">
+<div class="pick-tag">玄幻 · 都市</div>
+<h4>修仙归来，我的未婚妻藏不住了</h4>
+<p class="pick-meta"><b>332</b> 集 · 播放 427.8 万</p>
+<p class="pick-intro">昆仑苦修十九年的庞天冲，奉师命下山红尘练心，同时寻找失散的亲生父母。机缘巧合下，他入职戴康集团做保安，凭借一身超凡本领化解各类危机，帮公司追回巨额欠款。他结识各方人物，对抗地方恶势力，悬壶助人…</p>
+<p class="pick-why">本卷提到：第78章 · 提及 1 次</p>
+</div>
+<div class="pick-qr"><img alt="《修仙归来，我的未婚妻藏不住了》作品页二维码" src="assets/qr/7699404840157334552.svg"/><p>扫码打开<br/>作品页</p></div>
+</div>
+<div class="pick" id="work-7714155398734810137">
+<div class="pick-body">
+<div class="pick-tag">玄幻 · 时空穿梭 · 升级流</div>
+<h4>我被关了一亿年</h4>
+<p class="pick-meta"><b>52</b> 集 · 播放 395.5 万</p>
+<p class="pick-intro">十九岁的工厂保安唐天爬山失足，坠进一座只有黄沙、怪石和一块板砖的荒岛，天上的数字云每天少一个数，他要在这待满一亿年。为了活下去，他捶打筋骨、自创《天荒诀》，把十万零八千处经脉窍穴全部打通。出岛…</p>
+<p class="pick-why">本卷提到：第77章、第78章 · 提及 3 次</p>
+</div>
+<div class="pick-qr"><img alt="《我被关了一亿年》红果免费短剧扫码观看二维码" src="assets/qr/7714155398734810137.svg"/><p>红果免费短剧 App<br/>扫码观看</p></div>
+</div>
+<div class="pick" id="work-7695826946726317080">
+<div class="pick-body">
+<div class="pick-tag">脑洞 · 系统 · 都市</div>
+<h4>我在动物园当御兽师</h4>
+<p class="pick-meta"><b>120</b> 集 · 播放 372.5 万</p>
+<p class="pick-intro">程序员杨奇意外获得“御兽修仙系统”，却被要求完成第一个任务——拜入御兽宗。现实世界没有修仙宗门，他只能将目标锁定在动物园。阴差阳错进入东华动物园后，他凭借兽语精通与万兽亲和能力，解决猴王“大圣…</p>
+<p class="pick-why">本卷提到：第78章 · 提及 1 次</p>
+</div>
+<div class="pick-qr"><img alt="《我在动物园当御兽师》作品页二维码" src="assets/qr/7695826946726317080.svg"/><p>扫码打开<br/>作品页</p></div>
+</div>
+<div class="pick" id="work-7708751741017148478">
+<div class="pick-body">
+<div class="pick-tag">玄幻 · 都市玄幻 · 穿越</div>
+<h4>两万年修仙满级回现代我让全家横着走</h4>
+<p class="pick-meta"><b>1000</b> 集 · 播放 369.7 万</p>
+<p class="pick-intro">我死的时候，十七岁。再睁眼，我在修仙界杀了两万年，成了诸天颤栗的凌霄大帝。我放弃飞升，撕开时空回家——人间只过了二十年。我看见姐姐被前夫算计，背着债，带孩子摆摊到凌晨；看见我妈被亲戚推搡，连治…</p>
+<p class="pick-why">本卷提到：第78章 · 提及 1 次</p>
+</div>
+<div class="pick-qr"><img alt="《两万年修仙满级回现代我让全家横着走》红果免费短剧扫码观看二维码" src="assets/qr/7708751741017148478.svg"/><p>红果免费短剧 App<br/>扫码观看</p></div>
+</div>
+<div class="pick" id="work-7671636855485369368">
+<div class="pick-body">
+<div class="pick-tag">玄幻 · 都市 · AI</div>
+<h4>轮回：别惹这个外卖员他活了一万年</h4>
+<p class="pick-meta"><b>122</b> 集 · 播放 302.5 万</p>
+<p class="pick-intro">活了一万年的修仙者云阳，曾站在渡劫境巅峰，却因天地浩劫、灵气枯竭跌至炼气境。为寻找修为与飞升契机，他化身外卖员进入都市红尘。一次霍家寻人，让他与江城第一美女霍思云因百年遗愿结缘。面对豪门轻视、…</p>
+<p class="pick-why">本卷提到：第78章 · 提及 1 次</p>
+</div>
+<div class="pick-qr"><img alt="《轮回：别惹这个外卖员他活了一万年》红果免费短剧扫码观看二维码" src="assets/qr/7671636855485369368.svg"/><p>红果免费短剧 App<br/>扫码观看</p></div>
+</div>
+<div class="pick" id="work-7707456727234382910">
+<div class="pick-body">
+<div class="pick-tag">奇幻 · 异能 · 逆袭</div>
+<h4>杨二驴被迫修仙</h4>
+<p class="pick-meta"><b>125</b> 集 · 播放 287.3 万</p>
+<p class="pick-intro">外卖员杨二驴栖身桥洞，遭毒蛇咬伤、天雷劈身却大难不死，意外觉醒异能，能听见人心、掌心放电、看见鬼魂。一锅炖肉引来三位长白山地仙，黑猫、黄鼬、刺猬，馋嘴的它们直接赖上了他。此后他一边跑外卖，一边…</p>
+<p class="pick-why">本卷提到：第78章 · 提及 1 次</p>
+</div>
+<div class="pick-qr"><img alt="《杨二驴被迫修仙》作品页二维码" src="assets/qr/7707456727234382910.svg"/><p>扫码打开<br/>作品页</p></div>
+</div>
+<div class="pick" id="work-7719411098989890584">
+<div class="pick-body">
+<div class="pick-tag">玄幻 · 都市玄幻 · 隐藏实力</div>
+<h4>修仙两万年，归来先护家</h4>
+<p class="pick-meta"><b>840</b> 集 · 播放 226.7 万</p>
+<p class="pick-intro">萧玄在异世修仙两万年，重返现代才发现，故乡只过去了二十年。在如今已执掌白家的白灵帮助下，他找到了失散多年的母亲和姐姐。姐姐萧云岚靠开网约车养家，萧玄隐去自己的身份，留在家人身边。他帮外婆渡过病…</p>
+<p class="pick-why">本卷提到：第78章 · 提及 1 次</p>
+</div>
+<div class="pick-qr"><img alt="《修仙两万年，归来先护家》红果免费短剧扫码观看二维码" src="assets/qr/7719411098989890584.svg"/><p>红果免费短剧 App<br/>扫码观看</p></div>
+</div>
+<div class="pick" id="work-7634494818386709529">
+<div class="pick-body">
+<div class="pick-tag">都市 · 都市玄幻 · 修仙 · 真人</div>
+<h4>下山即巅峰：神级未婚妻藏不住了</h4>
+<p class="pick-meta"><b>78</b> 集 · 播放 148.3 万</p>
+<p class="pick-intro">修仙十九载，满级少女鹿清昭下山“炼心”，开局就将婚书扔进垃圾桶！拒绝包办婚姻，她只要帅哥！本想低调当个小保安，奈何实力不允许，随手一卦断恩怨，反手一掌教对手做人，当她“老祖宗”的马甲层层剥落…</p>
+<p class="pick-why">本卷提到：第75章、第78章 · 提及 2 次</p>
+</div>
+<div class="pick-qr"><img alt="《下山即巅峰：神级未婚妻藏不住了》作品页二维码" src="assets/qr/7634494818386709529.svg"/><p>扫码打开<br/>作品页</p></div>
+</div>
+<div class="pick" id="work-7706430947247262745">
+<div class="pick-body">
+<div class="pick-tag">脑洞 · 穿越 · 系统</div>
+<h4>我的宗门火力不足</h4>
+<p class="pick-meta"><b>80</b> 集 · 播放 108.1 万</p>
+<p class="pick-intro">蓝星军工研究员林玄，意外穿越修仙界，觉醒万界火力系统，面对实力弱小的天工宗，他决定用现代军工技术颠覆传统炼器，造灵枪、搞量产、火力覆盖。从宗门逆袭到横扫强敌，别人苦修求长生，他靠火力打出一条无…</p>
+<p class="pick-why">本卷提到：第78章 · 提及 1 次</p>
+</div>
+<div class="pick-qr"><img alt="《我的宗门火力不足》作品页二维码" src="assets/qr/7706430947247262745.svg"/><p>扫码打开<br/>作品页</p></div>
+</div>
+</div>
+<h3 class="sub-h">按章速查 <span>其余 37 部；同一条目只在首次出现章节列一次</span></h3>
+<div class="works-group"><div class="works-group-head"><b>第 73 章</b><span>短剧研究：长度甜区——头部不是 30 分钟，是 2 到 4 小时</span><em>7 部</em></div><div class="works-grid">
+<div class="work-mini" id="work-7677801492920667198">
+<div class="wm-top"><h4>糯糯下山，师兄们都慌了</h4><span class="wm-kind">红果 · AI <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">63 集 · 播放 1651.5 万</p>
+<p class="wm-tags">萌宝 / 异界</p><p class="wm-ch">另见 第75章、第77章</p>
+</div>
+<div class="work-mini" id="work-7668904735717477400">
+<div class="wm-top"><h4>谁让这个文盲修仙的</h4><span class="wm-kind">红果 · AI <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">144 集 · 播放 1180.1 万</p>
+<p class="wm-tags">玄幻 / 穿越</p><p class="wm-ch">另见 第75章、第77章</p>
+</div>
+<div class="work-mini" id="work-7687907380113181721">
+<div class="wm-top"><h4>皓首问道之百岁登仙路</h4><span class="wm-kind">红果 · AI <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">513 集 · 播放 826.4 万</p>
+<p class="wm-tags">玄幻 / 穿越</p><p class="wm-ch">另见 第75章</p>
+</div>
+<div class="work-mini" id="work-7688329494444133438">
+<div class="wm-top"><h4>仙缘劫起：十年归尘</h4><span class="wm-kind">红果 · AI <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">300 集 · 播放 2046.1 万</p>
+<p class="wm-tags">玄幻 / 豪门</p><p class="wm-ch">另见 第75章</p>
+</div>
+<div class="work-mini" id="work-7653769099570334744">
+<div class="wm-top"><h4>修仙小妖怪第一季</h4><span class="wm-kind">红果 · AI</span></div>
+<p class="wm-meta">94 集 · 播放 872.0 万</p>
+<p class="wm-tags">玄幻 / 异界</p><p class="wm-ch">另见 第75章</p>
+</div>
+<div class="work-mini" id="work-7687963033422810174">
+<div class="wm-top"><h4>创立反卷仙门，弟子越猛我越强：第1季</h4><span class="wm-kind">红果 · AI <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">1000 集 · 播放 498.1 万</p>
+<p class="wm-tags">脑洞 / 穿越</p>
+</div>
+<div class="work-mini" id="work-7690155535936539710">
+<div class="wm-top"><h4>问鼎仙途：踏碎仙凡</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">1000 集 · 播放 1752.4 万</p>
+<p class="wm-tags">玄幻 / 逆袭</p>
+</div>
+</div></div>
+<div class="works-group"><div class="works-group-head"><b>第 74 章</b><span>短剧研究：男频修仙——大男主是标签，升级流才是发动机</span><em>10 部</em></div><div class="works-grid">
+<div class="work-mini" id="work-7703596559572667454">
+<div class="wm-top"><h4>灵葫仙缘：凡夫问道</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">1000 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p><p class="wm-ch">另见 第77章</p>
+</div>
+<div class="work-mini" id="work-7714311156675923006">
+<div class="wm-top"><h4>八十才修仙：圣女上门赐仙缘</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">152 集</p>
+<p class="wm-tags">反转 / 玄幻仙侠</p><p class="wm-ch">另见 第77章</p>
+</div>
+<div class="work-mini" id="work-7715253507850259518">
+<div class="wm-top"><h4>杂役修仙，从捡到黑珠开始</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">113 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p><p class="wm-ch">另见 第77章</p>
+</div>
+<div class="work-mini" id="work-7712493750504655896">
+<div class="wm-top"><h4>遮天：第一季</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">1000 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p><p class="wm-ch">另见 第77章</p>
+</div>
+<div class="work-mini" id="work-7715878506453797913">
+<div class="wm-top"><h4>风刀书生之九州共主</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">582 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p><p class="wm-ch">另见 第77章</p>
+</div>
+<div class="work-mini" id="work-7710255673652562969">
+<div class="wm-top"><h4>乱改功法：无灵根也能修仙第一季</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">533 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p>
+</div>
+<div class="work-mini" id="work-7707669283345550361">
+<div class="wm-top"><h4>无头仙</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">99 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p>
+</div>
+<div class="work-mini" id="work-7714392156298824729">
+<div class="wm-top"><h4>莫欺老年穷，我一个铜板一年功力第一季</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">169 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p>
+</div>
+<div class="work-mini" id="work-7717982127119141950">
+<div class="wm-top"><h4>谁让这个文盲修仙的第八季</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">176 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p>
+</div>
+<div class="work-mini" id="work-7716763909104864281">
+<div class="wm-top"><h4>魔道圣心</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">172 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p>
+</div>
+</div></div>
+<div class="works-group"><div class="works-group-head"><b>第 75 章</b><span>短剧研究：AI 漫剧 vs 真人修仙——能认出来的 AI 更能打，但 90.8% 没标工艺</span><em>7 部</em></div><div class="works-grid">
+<div class="work-mini" id="work-7473792313399970840">
+<div class="wm-top"><h4>云渺1：我修仙多年强亿点怎么了</h4><span class="wm-kind">红果 · 真人</span></div>
+<p class="wm-meta">77 集 · 播放 136.8 万</p>
+<p class="wm-tags">玄幻 / 都市玄幻</p>
+</div>
+<div class="work-mini" id="work-7654826683739933758">
+<div class="wm-top"><h4>太玄胎珠传</h4><span class="wm-kind">红果 · AI <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">113 集 · 播放 392.3 万</p>
+<p class="wm-tags">玄幻 / 逆袭</p>
+</div>
+<div class="work-mini" id="work-7573566759882476606">
+<div class="wm-top"><h4>不好意思，我修仙的</h4><span class="wm-kind">红果 · 真人</span></div>
+<p class="wm-meta">98 集 · 播放 219.7 万</p>
+<p class="wm-tags">都市 / 都市玄幻</p>
+</div>
+<div class="work-mini" id="work-7588066398077717566">
+<div class="wm-top"><h4>修仙回来后我儿孙满堂了</h4><span class="wm-kind">红果 · 真人</span></div>
+<p class="wm-meta">80 集 · 播放 139.3 万</p>
+<p class="wm-tags">都市 / 都市玄幻</p>
+</div>
+<div class="work-mini" id="work-7658689059367177278">
+<div class="wm-top"><h4>凡人修仙之一罐灵草到道祖</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">64 集</p>
+<p class="wm-tags">玄幻 / 逆袭</p>
+</div>
+<div class="work-mini" id="work-7381301141545438232">
+<div class="wm-top"><h4>武极天尊</h4><span class="wm-kind">红果 · 真人</span></div>
+<p class="wm-meta">80 集 · 播放 40.2 万</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p>
+</div>
+<div class="work-mini" id="work-7637569673411709976">
+<div class="wm-top"><h4>谁说没灵根不能修仙的？之无灵证道</h4><span class="wm-kind">红果 · AI <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">78 集 · 播放 494.6 万</p>
+<p class="wm-tags">玄幻 / 逆袭</p>
+</div>
+</div></div>
+<div class="works-group"><div class="works-group-head"><b>第 76 章</b><span>短剧研究：黄金前五秒——把最香的一口先塞给观众</span><em>1 部</em></div><div class="works-grid">
+<div class="work-mini" id="work-7666404568275635224">
+<div class="wm-top"><h4>持械入宋</h4><span class="wm-kind">红果 · AI</span></div>
+<p class="wm-meta">138 集 · 播放 58.8 万</p>
+<p class="wm-tags">脑洞 / 穿越</p>
+</div>
+</div></div>
+<div class="works-group"><div class="works-group-head"><b>第 77 章</b><span>短剧研究：黄金简介——短剧里被折叠，小说里才是门面</span><em>3 部</em></div><div class="works-grid">
+<div class="work-mini" id="work-7689841670413618238">
+<div class="wm-top"><h4>仙界归来家人竟护了我十年肉身</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">120 集 · 播放 1872.8 万</p>
+<p class="wm-tags">玄幻脑洞 / 男频衍生</p>
+</div>
+<div class="work-mini" id="work-7711321205935967256">
+<div class="wm-top"><h4>仙缘劫起之红尘归来</h4><span class="wm-kind">红果 <span class="wm-qr">可扫码</span></span></div>
+<p class="wm-meta">160 集</p>
+<p class="wm-tags">都市 / 都市玄幻</p>
+</div>
+<div class="work-mini" id="work-7710189048060464152">
+<div class="wm-top"><h4>莫欺老年穷，我一个铜板一年功力</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">180 集</p>
+<p class="wm-tags">奇幻 / 奇幻脑洞</p>
+</div>
+</div></div>
+<div class="works-group"><div class="works-group-head"><b>第 78 章</b><span>短剧研究：现代职业修仙——外卖员、保安、程序员，谁在仙门里上桌？</span><em>9 部</em></div><div class="works-grid">
+<div class="work-mini" id="work-7670517411237334040">
+<div class="wm-top"><h4>你一养老院护工，教老大爷修仙</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">60 集 · 播放 7373</p>
+<p class="wm-tags">脑洞 / 系统</p>
+</div>
+<div class="work-mini" id="work-7694220479699110974">
+<div class="wm-top"><h4>修仙界状师</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">53 集 · 播放 1016</p>
+<p class="wm-tags">脑洞 / 穿越</p>
+</div>
+<div class="work-mini" id="work-7709922106854607896">
+<div class="wm-top"><h4>化学博士修仙记</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">234 集</p>
+<p class="wm-tags">玄幻 / 玄幻仙侠</p>
+</div>
+<div class="work-mini" id="work-7702443511756377150">
+<div class="wm-top"><h4>天界保洁</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">128 集</p>
+<p class="wm-tags">脑洞 / 穿越</p>
+</div>
+<div class="work-mini" id="work-7704256228800597017">
+<div class="wm-top"><h4>天道审计员</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">102 集</p>
+<p class="wm-tags">脑洞 / 穿越</p>
+</div>
+<div class="work-mini" id="work-7717234949056629784">
+<div class="wm-top"><h4>女帝的家人，谁敢碰</h4><span class="wm-kind">红果 · 真人</span></div>
+<p class="wm-meta">89 集</p>
+<p class="wm-tags">都市 / 都市玄幻</p>
+</div>
+<div class="work-mini" id="work-7681569548889246744">
+<div class="wm-top"><h4>御兽修仙，我能听见动物心声</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">80 集 · 播放 14.5 万</p>
+<p class="wm-tags">脑洞 / 系统</p>
+</div>
+<div class="work-mini" id="work-7712155873782549528">
+<div class="wm-top"><h4>我在修仙界当孝子</h4><span class="wm-kind">红果</span></div>
+<p class="wm-meta">313 集</p>
+<p class="wm-tags">玄幻 / 人生转折</p>
+</div>
+<div class="work-mini" id="work-7564374649362975769">
+<div class="wm-top"><h4>说好了当武圣，你却让我送外卖</h4><span class="wm-kind">红果 · 真人</span></div>
+<p class="wm-meta">115 集 · 播放 10.8 万</p>
+<p class="wm-tags">都市 / 都市玄幻</p>
+</div>
+</div></div>
+<p class="works-foot">说明：这里只整理卷十三正文里用书名号提到的作品，不是完整片单。十部重点全部来自第 78 章，按该章列出的播放量排序；其余作品按首次出现章节列成小卡。未匹配到红果条目的作品保留标题与“书内对照”标记，不猜集数、不补播放量；二维码仅对应红果免费短剧。</p>
+</div></section>
+
+<section class="view chapter-view" data-chapter-id="41b99773-e99c-4012-b94c-81183d54f3a7" data-legacy-id="" id="p-41b99773-e99c-4012-b94c-81183d54f3a7"><div class="vol-band">
+<span class="vol-tag">卷十四 · 短剧出海</span>
+<p class="vol-lead">这一卷讲短剧出海：不是「把国内短剧翻译出去」，而是一门在 AI 大规模做短剧之前就已经跑通的生意。七章从 2022 年 ReelShort 上线讲起，拆平台战争（ReelShort、DramaBox、ShortMax、GoodShort、DramaWave、NetShort）、付费与投流（前六集免费、按集买币、周卡订阅、地区价差）、制作方式（译制剧、本土重拍、本土原创，以及「换皮」之辩）、题材与人群（美国赚钱、新兴市场拉新，北美狼人、东南亚真假千金、日本家庭逆袭、中东大男主）、AI 之后的成本与供给变化，最后落到跨文化研究：海外修仙热为什么先热在小说、动画和一部真人剧里，还没轮到短剧。口径先说清楚：这一卷用的是公开报告、公司公告与媒体报道，内购流水、公司收入、用户支出是三把不同的尺子；同一项「本土剧占比」在不同报告里能差一倍，文中逐条注明来源与统计口径，不把估算当审计，也不把不同口径的数字相加。</p>
+</div>
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">79</div><div><h3>短剧研究：出海前史——AI 之前，这门生意已经跑通了</h3><p class="ch-pos">短剧出海不是 AI 的产物：2022 年 ReelShort 上线，2023 年头部平台已经跑出下载和流水，2025 年海外应用内购约 20 亿美元；AI 到 2025—2026 年才改写供给。先把这条时间线和盘子大小说清楚。</p></div></div>
+<ol class="secs" data-secs=""><li><b>79.1</b>先看时间线：AI 到来之前，出海已经跑完一轮</li><li><b>79.2</b>盘子有多大：内购、全产业链、产值，三把尺子</li><li><b>79.3</b>钱在哪：美国负责付费，新兴市场负责下载</li><li><b>79.4</b>为什么 2023 年才破圈：竖屏、卡点、投流，三件事同时成立</li></ol>
+<ul class="points">
+<li><b>出海早于 AI 两三年。</b>2019 年快手小剧场，2021 年 Kwai 在拉美试水 Telekwai；2022 年 8 月 ReelShort 上线、10 月 FlexTV 上线；2023 年 4 月 DramaBox、6 月 GoodShort、9 月 ShortTV/99TV 陆续上线；2023 年 11 月 ReelShort 超过 TikTok 登上美国 iOS 免费榜第 1。2023 年头部平台下载 2,823 万次、净流水 5,671 万美元。</li>
+<li><b>2025 年盘子：内购 20.3 亿美元，全产业链 36 亿美元。</b>Sensor Tower 统计海外短剧 App 双端内购约 20.3 亿美元（同比 +115.3%）；谷歌预测含广告、品牌定制的全产业链约 36 亿美元（同比 +126%）；DataEye 的口径是内购约 21.63 亿美元。三个数字不是互相打脸，是尺子不同。</li>
+<li><b>钱和量不在一处。</b>2025 年美国约占海外短剧收入 54.6%，是最大单一市场；印度、印尼、巴西贡献下载增量。美国单次下载收入约 11.26 美元，东南亚约 0.85 美元、巴西约 0.58 美元——美国负责赚钱，新兴市场负责拉新。</li>
+<li><b>2026 年仍在涨，但格局在洗牌。</b>行业报告预计 2026 年中国以外的海外微短剧市场规模超过 60 亿美元（同比约 +67%）；同期头部平台开始合并、AI 剧占比飙升。出海已经不是「有没有」的问题，是「谁能留下」的问题。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 79.1–79.4 节</span></h3>
+<div class="art" data-sec-id="5f117912-b456-4b02-bf70-9ebc49ba2197" data-sec-title="先看时间线：AI 到来之前，出海已经跑完一轮">
+<div class="no">79.1 · 先看时间线：AI 到来之前，出海已经跑完一轮</div>
+<p>讨论短剧出海，最常见的误会是把它当成 2025 年 AI 短剧带起来的新风口。翻时间线会发现顺序正好相反：<b>这门生意在 AI 大规模生产短剧之前，就已经完成了产品验证、付费验证和第一轮资本化。</b>AI 来的时候，它不是一个空市场，而是一个已经能收钱、正在放大、同时开始内卷的市场。</p>
+<p>2019 年，国内短剧还在小程序和快手小剧场里试水；2021 年，快手把微短剧品牌 Telekwai 带到海外，在阿根廷、哥伦比亚、墨西哥等拉美市场做西语内容。这一阶段更像「长短视频平台出海顺便带一点短剧」，还没有独立的出海短剧 App。真正的转折点在 2022 年：8 月 7 日，中文在线孵化的枫叶互动上线 ReelShort，一集一分钟左右的竖屏剧，先做英文内容；10 月，FlexTV 上线，主攻泰国市场。2023 年，点众科技的 DramaBox、新阅时代的 GoodShort、九州文化的 ShortTV/99TV 密集上线，赛道突然热闹起来。</p>
+<figure class="data-fig">
+<div class="df-title">表 79-1 · 短剧出海时间线：先有产品和付费，后有 AI</div>
+<table class="tight">
+<thead><tr><th>时间</th><th>事件</th><th>意义 / 数据</th></tr></thead>
+<tbody>
+<tr><td>2019</td><td>快手小剧场入口上线</td><td>国内短剧开始平台化，为后续出海积累产能与人才</td></tr>
+<tr><td>2021</td><td>快手海外 Kwai 推 Telekwai</td><td>在拉美西语市场试水微短剧</td></tr>
+<tr><td>2022-08</td><td>ReelShort 上线</td><td>北美市场、英文内容、竖屏一集约 1 分钟；出海独立 App 的起点</td></tr>
+<tr><td>2022-10</td><td>FlexTV 上线</td><td>主攻泰国，用当地演员拍本土化内容</td></tr>
+<tr><td>2023-04 / 06 / 09</td><td>DramaBox、GoodShort、ShortTV / 99TV 上线</td><td>点众、新阅时代、九州文化入场，形成第一波阵营</td></tr>
+<tr><td>2023-11</td><td>ReelShort 超过 TikTok 登顶美国 iOS 免费榜与娱乐榜第 1</td><td>出海短剧第一次进入美国主流视野</td></tr>
+<tr><td>2024</td><td>头部放量</td><td>ReelShort 年收入约 4.0 亿美元（MPA 估算）；多款新 App 进入收入前十</td></tr>
+<tr><td>2025</td><td>海外短剧内购破 20 亿美元；AI 剧开始规模化</td><td>Sensor Tower：全年内购约 20.3 亿美元；AI 剧/漫剧海外市场约 1 亿美元</td></tr>
+<tr><td>2026</td><td>AI 短剧占投流剧目七成；头部平台合并、资本入局</td><td>AI 从「新品类」变成供给侧基础设施</td></tr>
+</tbody>
+</table>
+<figcaption>口径：公开报道与券商研报整理（国海证券、36Kr、投资界、界面、Sensor Tower、MPA、DataEye 等，检索于 2026-12-30）。表中「收入」均为机构估算或公司口径，不等于审计财报。</figcaption>
+</figure>
+<p>把这条线看一遍，就能明白一个关键事实：<b>2022—2023 年跑通的是「竖屏 + 前几集免费 + 卡点付费 + 投流买量」这套产品模型；2024 年跑通的是规模；2025 年之后 AI 才进来改变成本结构。</b>所以这个新卷不按「AI 短剧」开头，而按出海自己的历史开头——AI 是第五章，不是第一章。</p>
+</div>
+<div class="art" data-sec-id="82a36663-b39e-48d6-ae18-295242956f0e" data-sec-title="盘子有多大：内购、全产业链、产值，三把尺子">
+<div class="no">79.2 · 盘子有多大：内购、全产业链、产值，三把尺子</div>
+<p>「短剧出海有多大」这个问题，网上能查到至少四个数：20.3 亿美元、21.63 亿美元、36 亿美元、40 亿美元。它们经常被混着用，导致同一个市场既能说「才 20 亿，还早」，也能说「已经 40 亿，是大生意」。先把尺子分开。</p>
+<figure class="data-fig">
+<div class="df-title">表 79-2 · 2025 年海外短剧市场：四个数字，四种口径</div>
+<table class="tight">
+<thead><tr><th>数字</th><th>口径</th><th>来源 / 时间</th><th>它说明了什么</th></tr></thead>
+<tbody>
+<tr><td><b>20.3 亿美元</b></td><td>海外微短剧 App 在 App Store + Google Play 的内购收入（IAP）</td><td>Sensor Tower，2025 全年，同比 +115.3%</td><td>最保守、最可比的「应用内付费」盘子</td></tr>
+<tr><td><b>21.63 亿美元</b></td><td>中国出海微短剧 App 双端内购预估收入</td><td>DataEye 研究院，2025 全年；中国 App 占全球约 94.93%</td><td>与上一条接近，但只算中国出海 App，且为预估值</td></tr>
+<tr><td><b>36 亿美元</b></td><td>全产业链：内购 + 广告 + 品牌定制等全部收入来源</td><td>谷歌预测，2025 年，同比 +126%</td><td>把广告变现、品牌合作算进来后的「大盘子」</td></tr>
+<tr><td><b>40 亿美元</b></td><td>行业观察估算的「海外短剧产值」</td><td>界面/36Kr 引 DataEye《2025 海外短剧观察》，2026-01</td><td>更大的估算口径，适合看趋势，不适合与 IAP 直接相加</td></tr>
+</tbody>
+</table>
+<figcaption>口径提醒：内购（IAP）只统计 App Store 与 Google Play 的应用内付费，不含广告收入、第三方安卓渠道和官网直付；全产业链口径包含广告、品牌定制等。2025 年国内短剧综合产值约 1,000 亿元人民币，海外市场与国内仍有 6—7 倍差距。</figcaption>
+</figure>
+<p>如果只拿 20.3 亿美元这个最保守的数，也能看出增长有多快：2025 年同比 +115.3%，等于一年翻了一倍多；而 2023 年头部平台的净流水才 5,671 万美元。换句话说，这个市场从「几千万美元」走到「二十亿美元」，只用了两年多，而且是在 AI 大规模进入之前完成的。</p>
+<p>再往后看，行业预测 2026 年中国以外的海外微短剧市场规模将超过 60 亿美元，同比增长约 67%（《中国—东盟微短剧国际传播发展报告》，2026-10）。这个数用的是更宽的口径，不能和 20.3 亿直接比较；但方向清楚：<b>它不是一个小众爱好，而是一个正在从二十亿美元级往六十亿美元级走的产业；同时，它和国内约千亿元人民币的盘子比，仍然只有几分之一。</b>「刚上小孩桌」这个比喻并不夸张。</p>
+</div>
+<div class="art" data-sec-id="b11c56ed-f9f2-4a01-9aaa-484b45c4bb2c" data-sec-title="钱在哪：美国负责付费，新兴市场负责下载">
+<div class="no">79.3 · 钱在哪：美国负责付费，新兴市场负责下载</div>
+<p>短剧出海的地图不是平的。2025 年，美国约占海外短剧收入的 54.6%，是唯一一个能单独撑起半壁江山的市场；日韩紧随其后，是第二大、第三大付费市场。下载量则往另一头走：印度、印尼、巴西等新兴市场增长最快，但它们贡献的主要是用户规模，不是收入。</p>
+<p>这种不对称可以用一个很直白的指标看出来：单次下载收入。有报道给 2025 年出海短剧算过账：美国单次下载约贡献 11.26 美元，东南亚约 0.85 美元，巴西约 0.58 美元——美国是东南亚的十几倍、巴西的近二十倍。原因不神秘：美国用户付费习惯成熟、客单价高，IAP 产品能在前面几集之后把用户转成付费；东南亚、拉美用户对价格敏感，平台只能用免费加广告（IAA）去换规模。</p>
+<p>所以看「出海成绩」时，必须把<strong>赚钱市场</strong>和<strong>拉新市场</strong>分开：一部在印尼有上亿次下载的剧，不一定在收入榜上有名字；一部在美国收入榜前十的剧，下载量可能进不了前三。行业报告也把 2025 年的格局概括为「变现靠成熟市场、流量靠新兴市场」。理解这条，才能理解为什么同一家公司会同时做 IAP 和 IAA、做付费精品和免费剧场——它们赚的不是同一种钱。</p>
+<p>还有一个常被忽略的背景：海外短剧 App 收入前十里，绝大多数背后是中国公司；2026 年 1—9 月海外市场下载量前十的微短剧 App 全部为中国背景，内购收入前十里有九个是中国背景。这是「中国团队把在国内卷出来的竖屏生产能力，搬到海外再卷一遍」的故事，但它赚钱的地方，主要在美国和日韩，而不是在全球均匀开花。</p>
+</div>
+<div class="art" data-sec-id="825d1710-abb4-4e35-ac41-d5c8acd09303" data-sec-title="为什么 2023 年才破圈：竖屏、卡点、投流，三件事同时成立">
+<div class="no">79.4 · 为什么 2023 年才破圈：竖屏、卡点、投流，三件事同时成立</div>
+<p>技术上看，竖屏短剧在 2022 年并不新鲜；国内小程序短剧已经跑了一年多。但把它搬到海外并跑通，需要三件事同时成立：<b>产品形态、付费心理、买量效率。</b></p>
+<p>第一，产品形态。海外主流流媒体是横屏、40 分钟到 1 小时一集，Disney+、Netflix、HBO 都把「一集」做得很重；短剧反其道而行，竖屏、1—2 分钟一集、80—100 集一部，把一整部肥皂剧切成「每次只看一小口、但每口都有钩子」的连续体。对习惯了信息流和短视频的海外用户，这反而门槛更低：不用腾出整晚，只要在等车、排队、午休时刷几分钟。第二，付费心理。前 6 集免费，正好让人物关系和第一个大冲突立住；第 7 集上锁时，用户付的不是「一集 0.5 美元」，而是「现在就想知道她有没有发现他是谁」的冲动。第三，买量效率。短剧每一集都能单独剪成 15—30 秒的投流素材，素材可以批量测试，爆了再加预算，不爆就换下一版；这种「内容即广告」的循环，投流效率远超传统长剧。</p>
+<p>ReelShort 的破圈路径就是这三件事的合流：2023 年 4 月前它在美国 iOS 免费榜还在 400 名开外，11 月已经跃到免费榜第 2、娱乐榜第 1，一度超过 TikTok；靠的不是一部剧，而是《Fated To My Forbidden Alpha》《Never Divorce a Secret Billionaire Heiress》等一批狼人、霸总、豪门题材连续命中。到 2023 年底，头部平台全年下载 2,823 万次、净流水 5,671 万美元；2024 年 ReelShort 年收入跳到约 4 亿美元。这个速度，发生在 AI 短剧大批量出现之前。</p>
+<p>下一章从公司层面拆这场战争：为什么 ReelShort 和 DramaBox 都做到了头部，却像在做两种不同的生意。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十四未完 · 下一篇：平台战争——ReelShort、DramaBox 和追兵们。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>为什么说「短剧出海早于 AI 大规模制作」？请用时间线里至少三个年份和对应事件回答，并说明 AI 进入的是哪个环节。</li>
+<li>2025 年海外短剧的 20.3 亿美元、36 亿美元、40 亿美元分别是什么口径？如果写文章要引用「市场规模」，应该怎么注明口径？</li>
+<li>「美国负责赚钱，新兴市场负责拉新」这句话，用哪两个指标可以证明？如果你是平台运营者，会分别对这两个市场采用 IAP 还是 IAA，为什么？</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料（检索于 2026-12-30）：国海证券《中国短剧出海深度报告：掘金蓝海新赛道》（2024-03）；36Kr《完蛋，老外被国产“霸总”包围了》（2023-11-22）；投资界《头部App海外月入600万刀，厂商争抢入局》（2023-08-25）；Sensor Tower《State of Short Drama Apps 2025》与白鲸出海（2025-05-16）；界面新闻《2026短剧出海：淘汰赛加速，谁主沉浮？》（2026-01-27）与《2025海外短剧观察》（2026-01-21）；36Kr《2025年海外短剧收入榜》（2026-01-23）；36Kr《AI短剧冲向全球市场，有戏吗？》（2026-05-25）；广东省广播电视局《中国—东盟微短剧国际传播发展报告》（2026-10-21）。口径：不同机构的「市场收入」包含 IAP、广告、品牌定制等不同项目，不能相加；「头部平台下载量/净流水」来自 Sensor Tower 与券商研报对 2023 年头部平台的统计。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="5767f36b-3d1d-40c4-9b5d-0c8f64432e50" data-legacy-id="" id="p-5767f36b-3d1d-40c4-9b5d-0c8f64432e50">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">80</div><div><h3>短剧研究：平台战争——ReelShort、DramaBox 和追兵们</h3><p class="ch-pos">海外短剧不是一家通吃：ReelShort 靠本土原创和 IAP/订阅，DramaBox 靠翻译剧打底、本土剧增厚、混合变现，ShortMax、GoodShort、DramaWave、NetShort 各守一块。2025 年双雄合计内购约 8 亿美元，但市场远没到终局。</p></div></div>
+<ol class="secs" data-secs=""><li><b>80.1</b>两张牌桌：本土原创 vs 翻译剧打底</li><li><b>80.2</b>ReelShort 的账本：高收入、重营销、薄利润</li><li><b>80.3</b>DramaBox 和追兵：规模、资本与合并</li><li><b>80.4</b>终局未到：为什么 2025 年之后反而开始合并</li></ol>
+<ul class="points">
+<li><b>ReelShort 是「高收入、重营销、薄利润」。</b>MPA 估算其收入从 2023 年 0.97 亿美元、2024 年 4.0 亿美元涨到 2025 年 7.85 亿美元；2025 年仍估算净亏约 1,200 万美元，2026 年才预计首次盈利约 4,000 万美元。营销费约占 2025 年收入 55%。</li>
+<li><b>DramaBox 是「规模 + 混合变现」。</b>2025Q1 内购 1.2 亿美元，截至 2025-03 累计 4.5 亿美元；2025 年下载约 1.5 亿次、付费与订阅净收入约 4.7 亿美元；2025 年入选迪士尼加速器，2026Q1 位列全球短剧应用收入榜第 1。</li>
+<li><b>追兵不是陪跑。</b>ShortMax（九州文化）覆盖 200+ 国家、官方口径下载 2 亿+；GoodShort（新阅时代）2026Q1 全球收入第 5、与 DramaBox 传出合并；DramaWave/FreeReels（昆仑万维）2025 年底单月流水近 3,600 万美元、ARR 超 4 亿美元；NetShort（麦芽文化）2025Q1 内购环比 +171%。</li>
+<li><b>三种护城河在成形：</b>本土制作产能、IP/剧本库、投流与本地化运营。钱多不一定赢，能持续产出本土爆款、并且把用户留在自己 App 里的公司，才可能把买量成本压下来。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 80.1–80.4 节</span></h3>
+<div class="art" data-sec-id="5bc28c14-e66c-4ee1-a9f0-62b4b018b51e" data-sec-title="两张牌桌：本土原创 vs 翻译剧打底">
+<div class="no">80.1 · 两张牌桌：本土原创 vs 翻译剧打底</div>
+<p>把海外短剧公司放在一张表里，会以为它们都在做同一件事：拍竖屏爽剧、投 Facebook/TikTok 广告、前几集免费后面收费。但拆开看，头部两家其实坐在两张牌桌上。</p>
+<p><b>ReelShort 的牌桌是「本土原创 + IAP + 订阅」。</b>它从 2022 年上线就主攻北美，绝大多数内容用欧美演员、在洛杉矶或加拿大拍摄，题材是狼人、霸总、豪门、吸血鬼；剧本常由中国编剧参与前期开发，再由本地团队拍摄。它的收入主要来自用户直接付费：买币解锁、周卡、订阅。为了把用户留在自己手里，它还做演员经纪、拍访谈综艺《ReelTalk》、签独家演员，把「剧」做成「平台 + 造星」。</p>
+<p><b>DramaBox 的牌桌是「翻译剧打底 + 本土剧增厚 + IAA/IAP 混合」。</b>它由点众科技孵化，最初用国内已经验证过的短剧译制成多语言，快速铺满新兴市场；同时逐步加大本土剧投入，用免费剧、广告解锁和低价会员拉大规模，再把一部分用户转成付费。2025 年它的下载量约 1.5 亿次，但单用户付费远低于 ReelShort——它赚的是「更多人、更低的 ARPU」。2025 年入选迪士尼加速器，2026Q1 登上全球短剧应用收入榜第 1，说明这条「规模优先」的路也跑通了。</p>
+<p>这两张牌桌没有绝对高下：ReelShort 单用户价值高，但获客贵、利润率薄；DramaBox 用户基数大，但要从广告和低价订阅里抠出利润。行业里后来者的选择，基本在这两条路之间：要么做精品本土剧，要么做低成本的翻译剧/免费剧场，要么两者都做。</p>
+</div>
+<div class="art" data-sec-id="d17b10c7-36a9-4057-9c14-48102d469694" data-sec-title="ReelShort 的账本：高收入、重营销、薄利润">
+<div class="no">80.2 · ReelShort 的账本：高收入、重营销、薄利润</div>
+<p>ReelShort 是海外短剧里最常被拿来当「标杆」的公司，也是最能把「规模不等于利润」讲清楚的一家。按 Media Partners Asia（MPA）2026 年的报告估算，它的收入走势很陡：2023 年 0.97 亿美元，2024 年 4.0 亿美元，2025 年 7.85 亿美元；2026 年预计 10.5 亿美元。但利润一栏并不好看：2025 年估算净亏损约 1,200 万美元，2026 年才预计首次转正、净利润约 4,000 万美元。</p>
+<figure class="data-fig">
+<div class="df-title">表 80-1 · ReelShort 的收入与利润估算：规模很大，利润很薄</div>
+<table class="tight">
+<thead><tr><th>年份</th><th>收入</th><th>利润 / 亏损</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td>2023</td><td>约 0.97 亿美元</td><td>—</td><td>11 月登顶美国 iOS 免费榜，开始放量</td></tr>
+<tr><td>2024</td><td>约 4.0 亿美元</td><td>亏损</td><td>多部本土爆款 + 投流放大</td></tr>
+<tr><td>2025</td><td>约 7.85 亿美元</td><td>约 -1,200 万美元</td><td>营销费约占收入 55%；订阅占用户付费 60%—70%</td></tr>
+<tr><td>2026（预测）</td><td>约 10.5 亿美元</td><td>约 +4,000 万美元</td><td>MPA 预计首次盈利</td></tr>
+<tr><td>2028（预测）</td><td>约 17 亿美元</td><td>约 +2.25 亿美元</td><td>EBITDA 约 3.06 亿美元，营销费占比降至约 44%</td></tr>
+</tbody>
+</table>
+<figcaption>口径：MPA（Media Partners Asia）2026-08 报告估算，经 Variety 等报道；不是审计财报。不同机构对 ReelShort 2025 年收入的估计差异很大：DataEye 的 IAP 约 4.32 亿美元，MPA 的公司收入约 7.85 亿美元，Appfigures 的用户总支出约 12 亿美元（未扣渠道分成）。三者不可混用。</figcaption>
+</figure>
+<p>为什么收入这么高还会亏？看成本结构就明白：<b>它把一半收入花在买量上。</b>2025 年营销费约占收入 55%，这是短剧出海公司的通病——每一部新剧都要靠信息流广告把用户拉进来，广告投得准就回本，投不准就变成沉没成本。ReelShort 的 2025 年收入增长很快，但买量成本同步上涨，利润被吃掉。MPA 预计它未来利润改善，主要不是靠涨价，而是靠三件事：头部 IP 的续季自带流量、电信运营商等低价渠道合作、更多用户转到官网直接付费（绕开应用商店 30% 分成）。</p>
+<p>另一个结构变化是订阅。MPA 估算，ReelShort 的用户付费里 <b>60%—70% 已经是订阅</b>，消费付费和订阅合计贡献 85%—90% 的收入。这说明它正在从「按集买币」往「周卡/月卡会员」迁移：对平台是收入可预测，对用户是「既然买了会员就多看几部」。但这也带来一个问题——会员制要求内容库足够厚，否则用户开完一周就不续了；所以订阅化会倒逼平台持续扩内容库，进一步推高制作和采购成本。</p>
+</div>
+<div class="art" data-sec-id="b3469f5f-89ea-4817-8f21-ea2e8b518b72" data-sec-title="DramaBox 和追兵：规模、资本与合并">
+<div class="no">80.3 · DramaBox 和追兵：规模、资本与合并</div>
+<p>如果把 ReelShort 当「精品原创」的代表，DramaBox 就是另一条路线的代表：先用大量翻译剧和免费内容把用户规模做起来，再用本土剧和订阅提升变现。它的关键数字是：2025Q1 内购 1.2 亿美元（Sensor Tower），截至 2025 年 3 月全球累计内购约 4.5 亿美元；2025 年下载约 1.5 亿次，付费点播与会员订阅净收入约 4.7 亿美元（短剧自习室《2025 海外短剧行业报告》）。点众自己的口径是 2025 年 3 月约 9,000 万用户、450 万月活、覆盖 200 多个国家。2025 年 7 月，DramaBox 入选迪士尼加速器 2025 届名单，是四家入选企业里唯一一家中国短剧公司；2026 年 10 月又传出与 GoodShort 战略合并的消息，随后 Webtoon 的 SEC 文件确认其成为 DramaBox 上层控股实体的股东之一。</p>
+<p>追兵们各有各的活法：</p>
+<ul>
+<li><b>ShortMax（九州文化）</b>：2023 年上线，官方口径覆盖 200 多个国家和地区、累计下载 2 亿次以上、月活峰值 3,000 万以上；模式是「译制 + 自制」，2025 年海外收入约占九州总营收七成；到 2026 年，九州把大量产能转向 AI 剧与漫剧，官方口径 AI 剧/漫剧占公司总产能 95%。</li>
+<li><b>GoodShort（新阅时代）</b>：2023 年 6 月上线，主攻北美；2026Q1 全球短剧应用收入榜第 5、下载榜第 10（Sensor Tower）；2026 年与 DramaBox 合并。</li>
+<li><b>DramaWave / FreeReels（昆仑万维）</b>：付费平台 + 免费平台双线；公司 2025 年年报称短剧和 AI 短剧平台 2025 年底单月流水近 3,600 万美元、ARR 超 4 亿美元；第三方口径称其合计 MAU 居海外短剧全球第一；DramaWave 2026 年新增内容中 AI 生成占比超过八成。</li>
+<li><b>NetShort（麦芽文化）</b>：2024 年 7 月上线，2025Q1 内购环比增长 171%，2025Q1 跻身海外短剧收入第 5；到 2025 年 4 月累计内购超过 5,700 万美元。</li>
+<li><b>字节跳动</b>：2025—2026 年密集加码，推出全球多地区覆盖的 PineDrama 和日本本土化的 PikoShow，带着短视频流量和算法能力入场。</li>
+</ul>
+<p>把这些名字摆在一起会发现：<b>海外短剧不是「中国公司出海抢市场」那么简单，而是「中国网文、短剧、电商买量、AI 公司各带一身本事在海外重新组局」。</b>点众、新阅时代做网文起家，知道什么题材能让用户付费；中文在线做 IP；九州做版权和发行；昆仑万维有视频大模型；字节有 TikTok 流量。各家起手不同，但最后都要回答同一个问题：内容从哪里来、成本能不能降、用户能不能留下。</p>
+</div>
+<div class="art" data-sec-id="70ad8aec-95a0-4540-aa9b-b5f7c2125415" data-sec-title="终局未到：为什么 2025 年之后反而开始合并">
+<div class="no">80.4 · 终局未到：为什么 2025 年之后反而开始合并</div>
+<p>2026 年短剧出海出现两个看似矛盾的现象：一边是收入继续涨（2025 年内购 +115%），一边是头部开始合并、部分平台收缩。原因藏在三笔账里。</p>
+<p>第一笔是<b>买量账</b>。2025 年海外短剧全年投放广告素材约 1,395.7 万组，12 月单月就超过 200 万组；素材越投越多，获客成本越抬越高。平台之间互相竞价同一批用户，利润被广告平台赚走。第二笔是<b>内容账</b>。用户被前几部爆款教育后，口味越来越挑：早期「换皮霸总」还能吸量，后来必须本土演员、本土场景、本土冲突；原创剧成本从 10 万美元级往 20—30 万美元级走，拍 10 部不一定出 1 部爆款。第三笔是<b>合规账</b>。不同国家的隐私、广告、内容分级、青少年保护、支付规则都不同；规模越大，合规成本越高。</p>
+<p>三笔账叠在一起，结果就是：<b>单打独斗的中小平台越来越难，头部开始用合并换规模、用共享内容库降成本、用多市场分摊风险。</b>DramaBox 与 GoodShort 的合并、迪士尼对 DramaBox 的加速器投资、字节的入场，都是这个阶段的产物。但这不代表格局已经定死——短剧出海的历史太短，2022 年才起步，2025 年就换了玩法，2026 年 AI 又把成本结构掀了一次。真正的护城河，可能要到下一轮才看得清。</p>
+<p>下一章拆这台机器的发动机：钱是怎么从用户口袋里流到平台账上的——前六集免费之后，究竟靠什么收费。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十四未完 · 下一篇：付费与投流——前六集免费，后面靠什么收钱。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>ReelShort 和 DramaBox 分别代表哪两种模式？请从「内容来源、主要变现方式、主市场、单用户价值」四个维度比较，并说出各自的风险。</li>
+<li>ReelShort 2025 年收入约 7.85 亿美元，为什么还可能亏损？营销费占收入 55% 意味着什么？如果让你给它提一条降本建议，会选什么？</li>
+<li>为什么 2026 年头部平台开始合并？请用买量成本、内容成本、合规成本三条线解释，并判断「合并后一定会盈利吗」。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料（检索于 2026-12-30）：MPA《ReelShort/Crazy Maple Studio: Inside the $1BN Micro Drama Machine》（2026-08，经 Variety、Deadline 报道）；Sensor Tower《State of Short Drama Apps 2025》与白鲸出海（2025-05-16）；36Kr《2025年海外短剧收入榜》（2026-01-23）；界面新闻《2026短剧出海：淘汰赛加速，谁主沉浮？》（2026-01-27）；界面新闻《海外双雄合并，国内无一盈利，短剧出海开启大兼并时代》（2026-10-13）；澎湃新闻《DramaBox迎来新股东》（2026-11-13）；腾讯新闻《迪士尼押注DramaBox》（2025-08-27）；迪士尼官网 2025 Accelerator 名单（2025-07-28）；九州文化官网/投资者关系披露（2026）；昆仑万维《2025年年度报告摘要》（2026-04-24）；36Kr《App暴涨四倍、付费意愿不足20%》（2025-04-30）。口径：收入、利润均为机构估算或公司口径，非审计数据；各机构对同一公司收入统计差异较大，已在表 80-1 脚注说明。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="759d08dc-face-4c34-9948-babe128564ac" data-legacy-id="" id="p-759d08dc-face-4c34-9948-babe128564ac">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">81</div><div><h3>短剧研究：付费与投流——前六集免费，后面靠什么收钱</h3><p class="ch-pos">海外短剧的第一桶金，不靠会员费，靠第 7 集那一下上锁：前六集免费，后面按集买币、买周卡，或看广告。2025 年行业从纯 IAP 走向 IAAP 混合；买量占掉一半收入，订阅化才刚开始把账算平。</p></div></div>
+<ol class="secs" data-secs=""><li><b>81.1</b>前六集免费，第 7 集上锁：卡点是怎么设计的</li><li><b>81.2</b>三种收费方式：IAP、IAA、IAAP</li><li><b>81.3</b>订阅、周卡与地区定价：同一个 App，两个世界</li><li><b>81.4</b>投流：一半收入拿去买量，这笔账怎么算</li></ol>
+<ul class="points">
+<li><b>卡点设计：</b>前 6 集左右免费，在冲突最强处上锁；ReelShort 解锁一集约 61 币，折合 0.3—0.6 美元；$4.99 买 500 币；一部 80 集剧按单集解锁约需 148 元人民币，比国内一线视频平台年费还贵。</li>
+<li><b>三种收费方式：</b>纯 IAP（按集/订阅）、纯 IAA（看广告免费）、IAAP 混合。2025 年初统计的 106 款出海短剧 App 中，IAP 约 21%、IAA 约 27%、混合约 52%；到 2025 年 12 月，「仅免费」App 占比超过 60%，因为中东、印度、拉美等新兴市场靠免费拉新。</li>
+<li><b>订阅正在变成主收入：</b>ReelShort 用户付费中订阅占 60%—70%；周卡 iOS 约 $19.99（网页版首周 $11.99、之后 $14.99），DramaBox 顶配年卡 $149.99。但定价按地区差极大：美国周卡 $19.99，泰国与运营商打包的月费促销价 39 泰铢（约 1.2 美元），折成月费差约 70 倍。</li>
+<li><b>投流是生死线：</b>2025 年海外短剧投放素材约 1,395.7 万组，12 月单月超 200 万组；ReelShort 2025 年营销费约占收入 55%。用户付的「下一集冲动钱」，有一半要先交给广告平台。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 81.1–81.4 节</span></h3>
+<div class="art" data-sec-id="c15ba8e2-cbbc-403d-86c9-c4d8c5e0e339" data-sec-title="前六集免费，第 7 集上锁：卡点是怎么设计的">
+<div class="no">81.1 · 前六集免费，第 7 集上锁：卡点是怎么设计的</div>
+<p>短剧的付费设计，和传统流媒体正好相反。Netflix、Disney+ 卖的是「一个月随便看」，用户先付钱再决定看什么；短剧卖的是「看到这里，必须知道下一页」，用户先免费看几集，被钩住之后再付钱。它更像网络小说的付费阅读：前几章免费，后面按章买，只不过把「章」换成了 1—2 分钟的「集」。</p>
+<p>为什么是前 6 集？这是一段很讲究的「试吃」：第 1 集要立住人物和处境，第 2—3 集要给出第一个小冲突和第一次反转，第 4—6 集要让观众开始站队、开始讨厌反派、开始期待女主翻身。到第 7 集，情绪刚好被拉到最高点——女主被赶出家门、被退婚、被当众羞辱，或者发现丈夫的秘密——画面一黑，弹出「解锁下一集」。这时候用户掏的不是 0.5 美元，是「我现在就要看她怎么反击」的冲动。短剧行业把这种付费叫「卡点付费」或「情绪付费」，本质上卖的是<b>即时的情绪兑现</b>，不是内容本身。</p>
+<p>卡点也不是一集一卡。常见的做法是：前 6 集全免费 → 第 7—10 集用低价/广告解锁 → 中段每隔 2—3 集设一个小高潮 → 最后 10 集加大付费密度。平台后台看的是每一集的「付费转化率、解锁率、流失率」，哪一集掉得最厉害，就把那一集往前剪、加钩子，或者把免费集数调一调。这是一种近乎实时 A/B 测试的流水线，和传统电视剧「拍完再卖」完全不同。</p>
+</div>
+<div class="art" data-sec-id="a47ef3de-0a1a-4373-ba1b-7f460897dd21" data-sec-title="三种收费方式：IAP、IAA、IAAP">
+<div class="no">81.2 · 三种收费方式：IAP、IAA、IAAP</div>
+<p>海外短剧的收费方式看着复杂，其实就三类：IAP（应用内购买）、IAA（应用内广告）、IAAP（两者混合）。不同市场、不同平台、不同阶段，选的路不一样。</p>
+<figure class="data-fig">
+<div class="df-title">表 81-1 · 海外短剧的三种收费方式</div>
+<table class="tight">
+<thead><tr><th>模式</th><th>怎么收钱</th><th>适合市场 / 内容</th><th>好处</th><th>问题</th></tr></thead>
+<tbody>
+<tr><td><b>IAP</b></td><td>前几集免费，后面按集买币、买周卡/年卡/订阅</td><td>美国、日韩、欧洲等高付费市场；本土精品剧</td><td>单用户价值高，收入与内容质量挂钩</td><td>用户付费门槛高；增长靠买量；爆款不可预测</td></tr>
+<tr><td><b>IAA</b></td><td>免费看，靠插屏、激励视频等广告变现</td><td>东南亚、拉美、印度、中东等价格敏感市场；翻译剧/中低端剧</td><td>零门槛，拉新快，下载量起得快</td><td>ARPU 低，广告主预算有限，内容成本难覆盖</td></tr>
+<tr><td><b>IAAP</b></td><td>广告解锁 + 付费解锁 + 会员并行，用户自选</td><td>全球；多数头部平台</td><td>兼顾规模与付费；用户可以「用时间换钱」</td><td>产品设计复杂；广告与付费相互稀释；留存管理难</td></tr>
+</tbody>
+</table>
+<figcaption>口径：2025 年 1 月对 106 款出海短剧 App 的统计：IAP 22 款（21%）、IAA 29 款（27%）、IAAP 55 款（52%）。到 2025 年 12 月，「仅免费」App 占比超过 60%，主要受新兴市场扩张影响。数据来自钛媒体、DataEye/点点数据等公开报道。</figcaption>
+</figure>
+<p>模式演变的逻辑很简单：<b>哪里有付费用户，就在哪里做 IAP；哪里只有流量，就在哪里做 IAA。</b>2023 年出海早期，大家集中在北美，IAP 是主流；2024—2025 年，平台往东南亚、拉美、中东扩张，这些市场用户愿意看广告、不愿按集付费，IAA 和 IAAP 占比迅速上升。行业报告把 2025 年的变化概括为「免费类 App 主导下载、免费+内购成为未来主流」：先用免费内容把用户圈进来，再在少数高价值用户身上做付费。</p>
+<p>但 IAA 不是「躺赚」。广告单价由市场决定：美国激励视频 eCPM 高，东南亚、拉美低得多；一部剧如果只靠广告，需要极高的完播率和观看时长才能回本。所以真正跑通规模的公司，最后都回到 IAAP：用免费剧拉新，用本土精品剧和订阅赚钱，把不同市场的用户放进不同的付费漏斗里。</p>
+</div>
+<div class="art" data-sec-id="afdc64e8-c726-4450-897b-6659acae8613" data-sec-title="订阅、周卡与地区定价：同一个 App，两个世界">
+<div class="no">81.3 · 订阅、周卡与地区定价：同一个 App，两个世界</div>
+<p>短剧的付费单位很小：一集 0.3—0.6 美元，看完一部 80 集的剧按单集解锁要 148 元人民币左右。这个价格策略很聪明——单次决策金额低，用户可以冲动消费；但累计起来并不便宜，甚至比国内一线视频平台的年卡还贵。平台再用「周卡、月卡、年卡」把用户从按集付费拉进订阅：ReelShort 周卡在 iOS 约 $19.99，网页版首周 $11.99、之后 $14.99；DramaBox 顶配年卡 $149.99。对于一周能看 3—4 部剧的重度用户，订阅比按集买划算；对于只看一部的用户，按集更便宜。</p>
+<p>地区定价则是另一套逻辑。同一个 ReelShort，美国周卡 $19.99；在泰国，它和运营商 AIS 合作，把 VIP 和 5G 流量打包，促销价 39 泰铢/月，约 1.2 美元——折成月费，两边差了大约 70 倍。这不是「泰国人穷所以便宜」，而是市场结构不同：美国用户有订阅习惯、支付渠道成熟、ARPU 高；泰国用户对价格敏感，运营商渠道能低成本触达大量预付费用户，平台用低价换规模，再靠广告和续费赚钱。类似地，在东南亚和拉美，免费 + 广告的模式比纯付费更有竞争力。</p>
+<p>所以「短剧出海怎么收费」没有统一答案，只有一张分层价目表：<b>美国/日韩</b>做订阅和按集解锁，<b>东南亚/拉美/中东</b>做免费 + 广告 + 低价会员，<b>国内制作方</b>把版权卖给平台或做分账，<b>平台</b>再通过买量把用户从一个市场带到另一个市场。理解这一点，就不会被「某平台周卡 19.99 美元」或「某国月费 1.2 美元」这种单点数字带偏。</p>
+</div>
+<div class="art" data-sec-id="766469e2-5a41-46c5-ae78-d79c64c39a3b" data-sec-title="投流：一半收入拿去买量，这笔账怎么算">
+<div class="no">81.4 · 投流：一半收入拿去买量，这笔账怎么算</div>
+<p>短剧出海最反直觉的一点：它看起来是内容公司，实际上更像「买量公司 + 内容工厂」的混合体。2025 年海外短剧全年投放广告素材约 1,395.7 万组，12 月单月超过 200 万组；ReelShort 2025 年营销费约占收入 55%，也就是说用户付 100 美元，约 55 美元先拿去买广告，剩下才是制作、运营、分成和利润。</p>
+<p>为什么必须这么投？因为短剧的用户不是「打开 Netflix 找剧」的自然流量，而是信息流里刷到 15—30 秒切条后被吸引进来的。每一条素材都要能独立成立：前 3 秒给冲突、第 5 秒给反转、最后 3 秒给「点进去看完整版」的钩子。平台会同时上线几百上千条素材测试，哪条点击率高、转化率高，就追加预算；不行的直接下线。这种「素材赛马」的效率很高，但成本也极高：素材制作、投放测试、无效点击，都是钱。</p>
+<p>这也解释了两件事。第一，为什么翻译剧/本土剧的 ROI 差别那么大：同样的买量成本，本土剧付费转化 8%—12%，译制剧只有 3%—5%，投同样的钱，前者能把获客成本摊薄一半以上。第二，为什么平台拼命做订阅：订阅用户的续费不需要每次都买一次量，LTV（用户终身价值）更高；MPA 预计 ReelShort 的营销费占收入比例会从 2025 年的 55% 降到 2028 年的 44%，靠的就是订阅、头部续季和官网直付把买量依赖压下来。</p>
+<p>下一章进入片场：这些被投流卖出去的剧，到底是怎么拍出来的？「本土剧、译制剧、换皮」三个词，说的是同一件事吗？</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十四未完 · 下一篇：制作方式——本土剧、译制剧，还是「换皮」。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>为什么短剧把免费集数设在第 6—7 集，而不是第 1 集或第 20 集？请用「人物—冲突—情绪—付费」四步解释卡点设计。</li>
+<li>IAP、IAA、IAAP 分别适合什么市场？为什么 2025 年「仅免费」App 占比会超过 60%，但头部平台又说「免费+内购才是未来」？</li>
+<li>有人看到「美国周卡 19.99 美元、泰国月费 39 泰铢」就判断「短剧在美国很赚钱、在泰国没人付费」。请指出这个判断忽略了什么，并给出更合理的解读。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料（检索于 2026-12-30）：36Kr《App暴涨四倍、付费意愿不足20%，出海短剧玩家“大调查”》（2025-04-30）；钛媒体《字节“海外版红果”：用户边庆幸免费，边吐槽体验》（2025-01-09）；界面新闻《2025海外短剧观察》（2026-01-21）；界面新闻《2026短剧出海：淘汰赛加速，谁主沉浮？》（2026-01-27）；MPA 报告（2026-08，经 Variety 报道）；Famekite《ReelShort Teardown》（2026-10）；钛媒体《短剧出海泰国，重走了一遍当年移动梦网的老路》（2026-11）；36Kr《2025年海外短剧收入榜》（2026-01-23）。口径：卡点集数、币价、周卡/年卡价格随平台、地区、促销和 iOS/网页渠道变化，文中为 2025—2026 年公开报道的典型值；订阅占比为 MPA 估算。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="6168032b-29d6-493a-98c3-137711f66707" data-legacy-id="" id="p-6168032b-29d6-493a-98c3-137711f66707">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">82</div><div><h3>短剧研究：制作方式——本土剧、译制剧，还是「换皮」</h3><p class="ch-pos">短剧出海不是只有一种拍法：译制剧换语言，本土重拍换演员和场景，本土原创换的是冲突发生的制度与日常。说它是简单换皮，只说中了最便宜的底层；真正赚钱的那层，换的是壳，不换的是内核。</p></div></div>
+<ol class="secs" data-secs=""><li><b>82.1</b>三条路线：译制、本土重拍、本土原创</li><li><b>82.2</b>账本：为什么本土剧只占一小部分，却拿走大部分收入</li><li><b>82.3</b>「换皮」清单：霸总变狼人，篮球变橄榄球，然后呢</li><li><b>82.4</b>不是换皮，是转码：换壳不换核</li></ol>
+<ul class="points">
+<li><b>三条制作路线并存：</b>译制剧（成片翻译/配音，批量成本可低至 100—500 美元/部）、本土重拍（中国团队拿验证过的剧本，海外演员、海外场景重拍，拍摄 8—10 天、全周期约 110 天、单部约 10 万—30 万美元）、本土原创/共创（本地编剧、演员、合规、投放一起本地化）。</li>
+<li><b>越本土，越赚钱：</b>有报道称约 10% 的本土剧贡献了约 80% 的内购收入；本土剧付费转化 8%—12% vs 译制剧 3%—5%，7 日留存 35%—45% vs 15%—25%，ARPU 25—40 美元 vs 10—20 美元，ROI 约为译制剧 2.5 倍（点点数据/DataEye，2026 报告）。</li>
+<li><b>「换皮」的具体动作：</b>中式霸总换成科技新贵、狼人首领或黑手党；校园篮球换成橄榄球/冰球；长寿面换成纸杯蛋糕；「强制爱、家暴」等灰色情节按当地法规和审美改写；「穿越/重生」在部分市场不如狼人、吸血鬼吃香。</li>
+<li><b>但换皮有天花板：</b>ReelShort 创始人贾毅说「文化出海不能靠换皮」，内部用留存性、变现性、吸量性三个维度评内容，并提到修仙作品「留存极好，但人很少」（吸量性差）。真正的本土化是「转码」——保留强者叙事的功能，换掉社会等级、家庭关系、法律和超自然设定的外壳。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 82.1–82.4 节</span></h3>
+<div class="art" data-sec-id="db36bc54-e9e6-4ce9-98e3-aebe0d135ab4" data-sec-title="三条路线：译制、本土重拍、本土原创">
+<div class="no">82.1 · 三条路线：译制、本土重拍、本土原创</div>
+<p>「短剧出海怎么拍」这个问题，行业里其实有三条同时存在的路线。把它们混成一件事，就会得出「出海就是换皮」或者「出海都是精品」这两种都不对的结论。</p>
+<p><b>第一条是译制剧。</b>把国内拍好的短剧翻译字幕、配外语，直接上架。它是出海最便宜、最快的供给方式：同一部剧可以配成英语、西班牙语、泰语、阿拉伯语，边际成本极低。行业报道里，译制剧占海外在投剧目的八成以上；2025 年还有平台用 AI 翻译和 AI 配音进一步压低成本，批量译制一部 40—50 集的短剧，追加成本可低至 100—500 美元。译制剧负责「填库」：新平台上线总要有几千部剧可看，靠本土拍摄根本来不及。</p>
+<p><b>第二条是本土重拍。</b>中国团队拿着在国内验证过的剧本，换成海外演员、海外场景重新拍。这是 2023 年以来头部平台最主力的做法：ReelShort 在洛杉矶、温哥华等地拍，DramaBox 在北美、韩国、日本组本地团队，FlexTV 最早在泰国用当地演员拍。重拍不是把中文台词换成英文那么简单——场景、职业、家庭关系、法律环境都要改。但它也不是完全原创：很多剧本的内核、结构、甚至台词节奏，仍来自国内爆款。</p>
+<p><b>第三条是本土原创/共创。</b>本地编剧、导演、演员、合规、投放团队一起参与，从选题阶段就按当地观众的口味设计。ReelShort 的《The Queen Bee Strikes Back》（真假千金 + 橄榄球）和《Breaking the Ice》（校园言情改成冰球运动员）是常被引用的例子：故事核还是「被低估的女主复仇/恋爱」，但社会场景换成了美国高中、大学体育和校园等级。这条路线成本最高、周期最长，但爆款的寿命和平台壁垒也来自这里。</p>
+<p>还有一个反直觉的现象：<b>「本土剧」不一定在海外拍。</b>2025 年以后，不少北美本土短剧把拍摄地移回杭州、上海、广州、宁波、青岛，把外国演员请到中国拍。原因不是省钱——成本并没有低多少——而是沟通效率：在国外拍摄要等对方每天发监视器视频，有时差，原本 55 天的周期常拖到 60—70 天；回国拍能实时监制，成片缩短半个月到 20 天。所谓「本土」，核心是演员、故事、语言和审美本地，不是摄影棚必须在洛杉矶。</p>
+</div>
+<div class="art" data-sec-id="f3a10930-2233-4551-89ad-d8806fc1f541" data-sec-title="账本：为什么本土剧只占一小部分，却拿走大部分收入">
+<div class="no">82.2 · 账本：为什么本土剧只占一小部分，却拿走大部分收入</div>
+<p>如果只看供给量，译制剧是绝对主力：成本低、上新快、库存多。但看收入，故事就反过来了：本土剧数量少，却贡献了大部分内购。这不是印象，是多家数据机构反复算出来的结果。</p>
+<figure class="data-fig">
+<div class="df-title">表 82-1 · 译制剧 vs 本土剧：成本、效率与收入</div>
+<table class="tight">
+<thead><tr><th>对比项</th><th>译制剧</th><th>本土剧（重拍/原创）</th><th>数据来源 / 口径</th></tr></thead>
+<tbody>
+<tr><td>单部制作成本</td><td>批量译制约 100—500 美元（追加成本）</td><td>真人实拍约 10 万—15 万美元；北美也有 25 万—30 万美元口径</td><td>《2026 短剧出海白皮书》；腾讯新闻 2026-04</td></tr>
+<tr><td>制作周期</td><td>数天到数周（取决于翻译/配音批量）</td><td>全周期约 110 天：剧本 4—5 周、拍摄 8—10 天、后期 4—6 周</td><td>《现代视听》对谈，2026-02；钛媒体 2026-08</td></tr>
+<tr><td>供给占比</td><td>约 80%—90%（在投剧目口径）</td><td>2025H1 约 21.37% → 2025H2 约 35.11%（DataEye）；2026H1 部分口径超 40%</td><td>广大大 2026-04；DataEye 2026-01；快出海 2026-10</td></tr>
+<tr><td>收入贡献</td><td>少数</td><td>约 10% 的本土剧贡献约 80% 内购收入</td><td>新华网 2025-05（行业受访口径）</td></tr>
+<tr><td>付费转化率</td><td>3%—5%</td><td><b>8%—12%</b></td><td>点点数据/DataEye 2026 报告</td></tr>
+<tr><td>7 日留存</td><td>15%—25%</td><td><b>35%—45%</b></td><td>点点数据/DataEye 2026 报告</td></tr>
+<tr><td>ARPU</td><td>10—20 美元</td><td><b>25—40 美元</b></td><td>点点数据/DataEye 2026 报告</td></tr>
+<tr><td>投入产出</td><td>基准</td><td>ROI 约 2.5 倍；平均播放量约 3—5 倍</td><td>点点数据/DataEye 2026 报告</td></tr>
+</tbody>
+</table>
+<figcaption>口径提醒：不同报告对「本土剧」定义不同——有的按是否本地拍摄/本地演员，有的按是否本地原创，有的把 AI 本地制作单列；所以「本土剧占比」会出现 21%→35%、40%+、5%→11% 等不同数字，不能直接互比。成本也随时间上涨：2026 年北美本土剧成本较 2025 年上涨 10%—20%，周期延长至 10 天以上。</figcaption>
+</figure>
+<p>为什么差这么多？核心不是「外国人爱看外国人」，而是<b>文化细节的可信度</b>。一个中国观众能秒懂的「霸总为了女主包下整座商场」，放在美国观众眼里首先会问：商场的安保呢？信用卡额度呢？女主的律师呢？而一个本土重拍的版本，把冲突放在美国高中社交等级、橄榄球校队、家族信托、婚前协议、教会或社区关系里，观众不需要先翻译一套中国社会规则，就能直接进入情绪。译制剧不是不能看，但它要求观众「接受这是一部中国剧」；本土剧则让观众觉得「这是我们这儿会发生的事」。付费转化和留存的差距，就来自这里。</p>
+<p>数据上还有一个直接证据：营销分析机构 Apptopia 的数据显示，直接翻译的中文短剧在欧美市场留存率不到 15%，深度本土化改编作品的首周留存率能达到 42%。换句话说，<b>翻译解决「听得懂」，本土化解决「看得下去」。</b></p>
+</div>
+<div class="art" data-sec-id="f1a80513-2349-45db-852e-799924b775f0" data-sec-title="「换皮」清单：霸总变狼人，篮球变橄榄球，然后呢">
+<div class="no">82.3 · 「换皮」清单：霸总变狼人，篮球变橄榄球，然后呢</div>
+<p>「换皮」这个词，在行业里通常指一套很具体的操作：拿一个国内验证过的爆款模板，保留人物关系和爽点，把角色身份、语言、场景、文化符号换成海外版本。最常见的几组替换，几乎已经成了出海短剧的通用语法：</p>
+<ul>
+<li><b>权力符号：</b>中式「霸道总裁/集团继承人」→ 欧美「科技新贵/华尔街继承人/黑手党家族首领/狼人首领」；财富和权力不再只靠「公司」，还可以来自血缘、超自然等级或地下秩序。</li>
+<li><b>超自然设定：</b>国内修仙里的「宗门—境界—法宝」，换成西方的「狼人—Alpha/Luna/Mate」「吸血鬼—血族」「女巫—魔法学院」。西方观众对狼人、吸血鬼有几十年的类型传统，不需要解释「为什么有狼人」，就能接受「狼人首领爱上被驱逐的女主」。</li>
+<li><b>校园/体育：</b>国内校园里的篮球、高考、学霸，换成橄榄球、冰球、啦啦队、常春藤录取；《The Queen Bee Strikes Back》把「真假千金」放进美国高中社交等级，《Breaking the Ice》把校园言情改成冰球运动员的故事。</li>
+<li><b>生活细节：</b>长寿面换成纸杯蛋糕；中式婚礼、婆媳、宗族换成西式婚礼、婚前协议、继母/养女/家族遗产；「强制爱、家暴」等在中国短剧里常见的灰色情节，在欧美要按当地法规和平台规范改写或删掉。</li>
+<li><b>题材取舍：</b>国内很吃香的「穿越、重生」在部分海外市场反而不如「狼人、吸血鬼、黑手党」好用；东南亚更喜欢真假千金、重启人生、穿越，中东更偏好大男主、超能、战神。</li>
+</ul>
+<p>这些替换确实让短剧「看起来像本地的」。但问题也在这里：如果只换符号，不换冲突逻辑，就会露出破绽。一个狼人首领用中国霸总的方式逼婚、转账、包下酒店，北美观众会觉得别扭；一个美国女高中生的家族斗争，如果照搬中式宗族祠堂的逻辑，也会失真。观众不一定说得出哪里不对，但他们会用「看不下去」投票。行业数据已经证明了这一点：只做翻译/换皮的剧，转化率和留存明显低于本土制作。</p>
+</div>
+<div class="art" data-sec-id="01f90349-da3b-426a-b1f5-6516ca6d3a13" data-sec-title="不是换皮，是转码：换壳不换核">
+<div class="no">82.4 · 不是换皮，是转码：换壳不换核</div>
+<p>那到底该怎么称呼这件事？学术研究给了一个比「换皮」准确的词：<b>转文化（transculturalization）</b>——不是把中国故事原样搬到海外，也不是彻底抛弃中国故事，而是在两种文化之间做「符号替换 + 意义重组」。</p>
+<p>2026 年发表于《Online Media and Global Communication》的论文《欧美市场中国短剧的叙事改编：共通资源与转码策略的探索》发现：中国短剧出海欧美时，通常保留「强者被低估—受辱—蓄力—翻身—打脸」的叙事功能和角色关系，但把角色身份、社会等级、家庭结构、超自然设定换成西方观众熟悉的文化符号。狼人短剧里的 Alpha、Luna、Mate，给人物之间的等级、伴侣关系和命运羁绊提供了一套现成的语言；霸总短剧里的权力来自财富，狼人短剧里的权力来自超自然等级、族群地位和生物性吸引力——<b>功能一样，符号换了。</b></p>
+<p>ReelShort 自己的说法更直接。2026 年 1 月，ReelShort 在接受采访时说：「短剧出海并非简单的内容移植，而是要实现符号的本土化重构」，比如把「霸总」转化为更符合欧美审美的科技新贵或狼人领袖。2025 年 11 月，ReelShort 创始人贾毅在接受《娱乐资本论》采访时更明确地说：<b>「文化出海不能靠换皮」</b>。他举了《The Queen Bee Strikes Back》的例子：表面上是「真假千金 + 橄榄球」，真正的看点是美国高中里普遍存在的 social hierarchy（社交等级）；「狼人不是简简单单的棒子（套路）」，狼人有自己的核心要素和用户诉求。他还透露，ReelShort 内部把内容拆成三个维度评估：<b>留存性、变现性、吸量性</b>——有些内容「吸量性很好，留存性极差」，而「修仙作品留存极好，但人很少」。这句话也解释了修仙短剧为什么难出海：不是没人爱看，是第一步就拉不到足够多的人。</p>
+<p>所以，「简单换皮」这个判断对了一半：<b>低端供给确实在换皮</b>——换演员、换语言、换几个符号，成本低、上新快，但只能赚快钱；<b>头部平台做的是转码</b>——保留中式爽点的情绪内核，把人物放进当地的社会规则里，让冲突在当地成立。用一句话概括：<b>换壳不换核，壳要换得真，核要留得准。</b>只换壳不换核，是换皮；只留核不换壳，是译制；两样都做，才是本土化。</p>
+<p>下一章离开片场，去看观众：这些换过壳的故事，到底被谁在看？美国、东南亚、日韩、中东的观众，口味差在哪里？</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十四未完 · 下一篇：题材、地域与人群——一套爽点，几种本地壳。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>译制剧、本土重拍、本土原创三者的成本和效率差别有多大？为什么「本土剧只占少部分供给，却拿走大部分收入」？</li>
+<li>「霸总变狼人首领」「校园篮球变橄榄球」「长寿面变纸杯蛋糕」分别替换的是什么？如果只做这些替换而不改冲突逻辑，会出现什么问题？</li>
+<li>结合 ReelShort 的「留存性、变现性、吸量性」三维度，解释为什么修仙短剧「留存极好但人很少」，以及这对「换皮」论意味着什么。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料（检索于 2026-12-30）：《现代视听》余欢欢、石小溪对谈《算法逻辑、文化输出与未来挑战》（中华网，2026-02-02）；界面新闻/钛媒体《短剧出海三年巨变》（2026-08-26）；新华网《中国短剧走进全球影视“碎片时间”》（2025-05-26）；腾讯新闻《北美短剧：假新闻、热钱和一比一复刻》（2025-08-07）；腾讯新闻《对话年度最佳｜ReelShort：深耕本土叙事，让好故事走遍全球》（2026-01-21）；腾讯新闻《ReelShort 贾毅：文化出海不能靠“换皮”，梦想做出短剧“肖申克”》（2025-11-16）；广州日报新花城《果然，背后全是中国人》（2026-11-23）；爱思想《转文化视域下中国微短剧海外本土化的叙事策略研究》（2026-10-14）；《Online Media and Global Communication》相关论文；36Kr《AI短剧冲向全球市场，有戏吗？》（2026-05-25，引 Apptopia 留存数据）；东方财富《2026 中国短剧出海市场研究报告》与《2026 短剧出海白皮书》。口径：成本、周期、本土剧占比的数据随年份、拍摄地、平台与统计口径变化，表中已注明，不能把不同来源的数字直接拼成一个精确平均值。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="cad78682-be89-4281-884e-cadec4b33087" data-legacy-id="" id="p-cad78682-be89-4281-884e-cadec4b33087">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">83</div><div><h3>短剧研究：题材、地域与人群——一套爽点，几种本地壳</h3><p class="ch-pos">短剧出海不是把同一部剧卖给全世界：美国贡献一半以上收入，印度、印尼、巴西贡献下载；美国观众以女性为主，中老年占比不低；北美爱狼人 CEO，东南亚爱真假千金，日本爱逆袭加家庭，中东爱大男主加超能。</p></div></div>
+<ol class="secs" data-secs=""><li><b>83.1</b>谁在看：女性为主，中老年比想象中多</li><li><b>83.2</b>题材大盘：情感、都市、逆袭拿走七成热度</li><li><b>83.3</b>五大地域：同一母题，不同社会等级符号</li><li><b>83.4</b>美国赚钱，新兴市场拉新：不对称的生意</li></ol>
+<ul class="points">
+<li><b>观众画像不是「年轻人」一条线：</b>2026H1 美国短剧用户女性占 68.99%，25—34 岁占 22.5%、35—44 岁占 22.9%、55 岁以上占 21.6%；学术研究引 ReelShort 美国安卓用户，女性约 70%、45 岁及以上约 48%。社媒粉丝样本又是另一套数（女性 52%—71%），口径不同。</li>
+<li><b>题材大盘：</b>2025 年 Q1 海外短剧投放热值里，情感 34%、都市 26%、逆袭 14%，三者合计约 74%；2025 上半年情感、都市、逆袭合计约 70%。女频是绝对主力（2025 年海外 Top50 微短剧中 86% 为女频）。</li>
+<li><b>地域口味明显分化：</b>北美偏好 CEO、狼人、甜宠；东南亚偏好真假千金、重启人生、穿越；日本偏好逆袭+赘婿/家庭/复仇；韩国偏好逆袭+都市/甜宠/职场；欧美偏好逆袭+CEO/狼人/虐恋；中东偏好逆袭+大男主/超能/战神。</li>
+<li><b>收入与下载错位：</b>美国单次下载收入约 11.26 美元，东南亚约 0.85 美元，巴西约 0.58 美元；2026H1 美国下载 6,304 万次、IAP 3.78 亿美元，印尼下载 3.58 亿次、IAP 仅 2,176 万美元。美国负责赚钱，新兴市场负责拉新。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 83.1–83.4 节</span></h3>
+<div class="art" data-sec-id="677a0c93-4aae-4e5c-8031-3fc418999554" data-sec-title="谁在看：女性为主，中老年比想象中多">
+<div class="no">83.1 · 谁在看：女性为主，中老年比想象中多</div>
+<p>如果照国内短剧的经验去猜海外用户，很容易画出一张年轻、男性、爱看逆袭打脸的画像。真实数据要复杂得多。</p>
+<p>先看美国。2026 年上半年，美国短剧用户中女性占 68.99%；年龄分布里，25—34 岁占 22.5%，35—44 岁占 22.9%，55 岁以上占 21.6%——也就是说，25—44 岁的中青年女性是主力，但 55 岁以上的用户比「只看年轻人」的假设多得多。另有学术论文引 2025 年数据：ReelShort 美国安卓用户中女性约 70%，45 岁及以上约 48%。这和国内短剧「下沉、年轻、男性向爽剧」的刻板印象不完全一样：海外短剧最先打穿的是英语世界的女性观众，而且包括大量中年和老年女性。</p>
+<p>为什么会这样？一方面是渠道：海外短剧主要在 Facebook、Instagram、TikTok 的信息流里投放，这些平台上 35—60 岁的女性用户本来就活跃，且对情感、家庭、婚恋题材有长期消费习惯；另一方面是内容：早期出海短剧主打「霸总、狼人、豪门、真假千金」，本质是浪漫小说（romance）的竖屏版，而欧美浪漫小说的核心读者就是女性，年龄跨度很大。行业报告也验证了这一点：2025 年海外短剧 Top50 里，86% 是女频题材，男频只占 14%。</p>
+<p>但不要把这个结论推得太远。不同来源的数据会打架：YouGov 对社媒粉丝的统计显示，ReelShort 的女性粉丝只占 52%、DramaBox 56%、ShortMax 71%——因为「社媒粉丝」和「App 付费用户」是两批人；2026 年上半年美国整体数据、安卓用户数据、付费用户数据，也会因为样本和平台不同而不同。准确的说法是：<b>海外短剧的付费主力是女性，尤其是 25—55 岁的女性；但男性观众和年轻观众也在增长，不是可以忽略的零。</b>行业里已经出现「男频 AI 短剧」和「中老年银发题材」的抬头，正是用户结构在变化。</p>
+</div>
+<div class="art" data-sec-id="2fbd1b64-13e0-407e-b2cb-f054aea019e1" data-sec-title="题材大盘：情感、都市、逆袭拿走七成热度">
+<div class="no">83.2 · 题材大盘：情感、都市、逆袭拿走七成热度</div>
+<p>2025 年，海外短剧的题材热度高度集中。按 DataEye-ADX 的投放热值口径，2025 年 Q1 情感占 34%、都市占 26%、逆袭占 14%，三者合计约 74%；2025 年上半年，情感、都市、逆袭三类题材合计约 70%。到了 2025 年下半年到 2026 年，萌宝、玄幻、银发、神医、悬疑、科幻开始进入热门题材前二十，但前三名仍然是情感、都市、逆袭。</p>
+<p>这三个词其实不是并列的「题材」，而是三层：<b>情感</b>是底色（爱情、亲情、婚姻），<b>都市</b>是场景（公司、豪门、家庭、写字楼），<b>逆袭</b>是发动机（被看不起的人翻身、被打脸的人复仇）。它们组合起来，就是海外短剧最通行的公式：<b>一个被低估的女人，在都市/豪门/家庭里被欺负，然后靠身份、能力或新关系翻盘。</b>北美版本把「豪门」换成 CEO、狼人首领、黑手党；东南亚版本换成真假千金、重启人生；中东版本换成大男主、超能、战神。场景和符号换，底色不换。</p>
+<p>玄幻和修仙为什么排在后面？2026 年 4 月，玄幻才作为「新题材」进入海外微短剧热门题材 Top20：热力值 1.75 亿、相关短剧 1,800 多部。对比情感、都市各自超过 90 亿的热值，玄幻还只是零头。原因在本书第 76 章和第 85 章会详细说：修仙需要世界观铺垫、特效和长线成长，和短剧「1—2 分钟一集、即时给情绪」的形态天生不合；它在海外先火在网文和动画，不在短剧。</p>
+</div>
+<div class="art" data-sec-id="1a2d6c79-1e2f-4477-a2db-0c3620c9c8f9" data-sec-title="五大地域：同一母题，不同社会等级符号">
+<div class="no">83.3 · 五大地域：同一母题，不同社会等级符号</div>
+<p>「一套爽点，几种本地壳」在题材偏好上体现得最清楚。DataEye 对 2025 年 8 月海外在投的 6,524 部逆袭题材短剧做过拆解，发现同一个「逆袭」母题，在不同市场的组合完全不同；从年龄层看，北美年轻观众爱校园纯爱/成长逆袭，中青年爱职场逆袭+甜宠，老年观众爱家庭伦理逆袭（婆婆反击恶毒儿媳、60 岁总裁隐藏身份翻身）。</p>
+<figure class="data-fig">
+<div class="df-title">表 83-1 · 五大地域的题材偏好：同一「被低估—翻身」，不同的壳</div>
+<table class="tight">
+<thead><tr><th>市场</th><th>偏好题材 / 元素</th><th>本地壳的特点</th><th>对应现实情绪</th></tr></thead>
+<tbody>
+<tr><td><b>北美 / 欧美</b></td><td>CEO、狼人、甜宠；逆袭+CEO/狼人/虐恋</td><td>豪门 → 科技新贵、狼人首领、黑手党；校园 → 橄榄球/冰球/常春藤</td><td>阶层焦虑、职场与校园社交等级、浪漫关系</td></tr>
+<tr><td><b>东南亚</b></td><td>真假千金、重启人生、穿越、家庭伦理</td><td>身份错认、家族遗产、重生改命；家庭关系更重</td><td>家族压力、贫富落差、命运重来</td></tr>
+<tr><td><b>日本</b></td><td>逆袭+赘婿/家庭/复仇</td><td>入赘、家族企业、隐忍后的反击</td><td>职场等级、家庭责任、面子与尊严</td></tr>
+<tr><td><b>韩国</b></td><td>逆袭+都市/甜宠/职场</td><td>财阀、职场、浪漫喜剧</td><td>财阀社会、职场竞争、恋爱幻想</td></tr>
+<tr><td><b>中东</b></td><td>逆袭+大男主/超能/战神</td><td>强者归来、超能力、战争/家族荣耀</td><td>荣誉、力量、男性英雄叙事</td></tr>
+</tbody>
+</table>
+<figcaption>口径：DataEye-ADX 海外数据与公开报道整理（2025-09 至 2026-10）；地域偏好是「投放热值/热门元素」的相对倾向，不是说该市场只爱这一种。各地人群、年龄、平台差异很大，不能把「北美观众」当成一个人。</figcaption>
+</figure>
+<p>这张表背后有一个很简单的道理：<b>爽点不是文化，爽点的触发条件是文化。</b>「被看不起的人翻身」在哪都爽，但「谁看不起谁」「用什么证明自己」「翻身之后怎么打脸」，每个社会不一样。美国观众对「高中社交等级」敏感，因为那是他们真实经历过的；东南亚观众对「真假千金」敏感，因为家族、继承、身份认同是日常议题；日本观众对「赘婿/家族企业」敏感，因为入赘和职场等级是现实；中东观众对「大男主/战神」敏感，因为英雄、荣誉、家族是主流叙事。出海短剧要做的，不是把中国的「霸总」翻译成英文，而是找到当地版本的那个「谁被看不起、谁要翻身」。</p>
+</div>
+<div class="art" data-sec-id="c926aa54-00f5-446a-9003-272ec00b9dd9" data-sec-title="美国赚钱，新兴市场拉新：不对称的生意">
+<div class="no">83.4 · 美国赚钱，新兴市场拉新：不对称的生意</div>
+<p>把 2026 年上半年的几个主要市场放在一起看，短剧出海的经济结构一目了然。</p>
+<figure class="data-fig">
+<div class="df-title">表 83-2 · 2026H1 主要市场：下载量、内购收入与单次下载收入</div>
+<table class="tight">
+<thead><tr><th>市场</th><th>下载量</th><th>IAP 收入</th><th>单次下载收入（RPD）</th></tr></thead>
+<tbody>
+<tr><td><b>美国</b></td><td>6,304 万次</td><td><b>3.78 亿美元</b></td><td><b>6.00 美元</b>（另有口径 11.26 美元）</td></tr>
+<tr><td><b>印度尼西亚</b></td><td>3.58 亿次</td><td>2,176 万美元</td><td>0.06 美元</td></tr>
+<tr><td><b>巴西</b></td><td>1.80 亿次</td><td>3,526 万美元</td><td>0.20 美元</td></tr>
+<tr><td><b>泰国</b></td><td>6,600 万次</td><td>2,444 万美元</td><td>0.37 美元</td></tr>
+<tr><td><b>菲律宾</b></td><td>1.30 亿次</td><td>1,716 万美元</td><td>0.13 美元</td></tr>
+</tbody>
+</table>
+<figcaption>口径：远瞻慧库《2026 海外短剧行业报告半年度》（2026-11）整理；下载与 IAP 为第三方估算，非平台官方数据。RPD = 内购收入 ÷ 下载量，不等同于单个付费用户的 ARPU；美国「11.26 美元」来自另一家媒体按 2025 年口径的估算，说明不同口径差异很大。</figcaption>
+</figure>
+<p>美国用 6,300 万次下载换回 3.78 亿美元内购，印尼用 3.58 亿次下载只换回 2,176 万美元——下载量是美国的五倍多，收入不到美国的十分之一。这不是说印尼市场没价值：它贡献了巨大的用户规模、观看时长和广告库存，也是平台测试新题材、养 IP 的试验场。但从「赚钱」角度，短剧出海目前仍然是一门<b>美国市场生意</b>：美国贡献约 54.6% 的收入，日韩是第二、第三大付费市场；东南亚、拉美、中东、印度是下载和 DAU 的增长引擎，变现要靠广告、低价订阅和长期渗透。</p>
+<p>这也带来一个残酷的判断：<b>「出海下载量破亿」不等于「出海赚钱」。</b>如果一部剧在印尼、巴西有上亿次播放，却没能把用户导到美国/日韩的付费池里，它对平台的利润贡献可能很低。反过来，一部在美国收入榜前十的短剧，哪怕全球下载量不算顶尖，也足以养活一个制作团队。读行业新闻时，看到「下载量」「覆盖国家数」「海外用户数」这些词，要习惯性地再问一句：<b>收入在哪个市场？ARPU 是多少？</b></p>
+<p>下一章看 2025—2026 年最大的变量：AI。当真人拍摄 15 万美元、110 天，而 AI 只要 1,000—10,000 美元、2 周，出海这门生意的门槛、供给和竞争，会变成什么样？</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十四未完 · 下一篇：AI 之后的出海——成本降九成，然后呢。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>为什么说海外短剧的观众画像不能简单概括为「年轻人」？请用美国市场的性别、年龄数据说明，并指出「社媒粉丝」和「App 付费用户」两种样本的差别。</li>
+<li>「情感、都市、逆袭」三者是什么关系？为什么它们能合计拿走七成热度，而「玄幻/修仙」直到 2026 年才进入 Top20？</li>
+<li>美国用 6,304 万次下载换来 3.78 亿美元内购，印尼用 3.58 亿次下载只换来 2,176 万美元。请解释这一差异，并说明「出海下载量破亿」为什么不等于「出海赚钱」。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料（检索于 2026-12-30）：远瞻慧库《2026 海外短剧行业报告半年度》（2026-11-20）；DataEye-ADX 海外数据与 36Kr《蓝海暗流涌动：446款APP，用户渗透率不足10%》（2025-09-25）；钛媒体《2025Q1海外微短剧报告》（2025-04-14）；界面新闻《2025海外短剧观察》（2026-01-21）；36Kr《AI短剧冲向全球市场，有戏吗？》（2026-05-25）；新浪财经《微短剧国际传播的现状考察……基于ReelShort平台的实证分析》（2026-02-14）；YouGov《The Rise of Vertical Shorts》（2025-09）；广东省广播电视局《AI驱动全球微短剧创新发展报告》（2026-04-21）。口径：各机构样本、统计期与「热值」「RPD」「下载量」定义不同，文中数字只用于看结构，不能互相换算。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="a3ced59e-91a4-49c2-b6fc-5d955afdadc1" data-legacy-id="" id="p-a3ced59e-91a4-49c2-b6fc-5d955afdadc1">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">84</div><div><h3>短剧研究：AI 之后的出海——成本降九成，然后呢</h3><p class="ch-pos">AI 不是短剧出海的起点，却是 2026 年最大的变量：真人实拍一部 10 万—15 万美元、约 110 天；AI 仿真人 1,000—10,000 美元、约 2 周；译制最低 100—500 美元。成本降下来之后，供给爆炸、题材扩容，但流量更贵、同质化更快。</p></div></div>
+<ol class="secs" data-secs=""><li><b>84.1</b>三组数字：AI 出海剧有多小、长多快</li><li><b>84.2</b>成本表：真人、AI 仿真人、译制剧</li><li><b>84.3</b>供给爆炸：谁在造 AI 短剧</li><li><b>84.4</b>AI 之后什么没变：付费、留存和本地化</li></ol>
+<ul class="points">
+<li><b>AI 盘子还小，但增速吓人：</b>2025 年海外 AI 剧/漫剧市场约 1 亿美元，2026 年预计约 6.5 亿美元（约 6.5 倍）；2026 年 1—5 月 AI 短剧在投流剧目中占 33.1%—41.5%，6 月跳到 62.4%，9 月 71.4%。同期传统真人实拍仍是收入主力。</li>
+<li><b>成本差一个数量级：</b>北美 40—50 集、60 分钟项目，真人实拍约 10 万—15 万美元，AI 仿真人 1,000—10,000 美元，译制 100—500 美元；拍摄周期从约 110 天压到约 2 周，AI 把「拍一部的钱」变成「试一百部的钱」。</li>
+<li><b>供给端已经换血：</b>2026 年上半年海外短剧投流素材 4,977 万条，较上年同期 2,139 万条翻倍多；超过 4,000 家 AI 影视公司加入出海；九州文化 AI 剧/漫剧占产能 95%、2026-03 单月制播 1,399 部；DramaWave 超 80% 新增内容由 AI 生成；中文在线 FlareFlow 上线 500+ 部 AI 短剧。</li>
+<li><b>但「AI 生成」不等于「AI 赚钱」：</b>AI 先打穿的是低成本译制、玄幻/战神/系统/异能末世等过去不敢碰的重特效男频题材；真正稀缺的仍是让人留下来的故事、能持续投流的 IP、对本地口味的理解。成本降九成，只解决了「能不能拍」，没解决「拍了有没有人看」。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 84.1–84.4 节</span></h3>
+<div class="art" data-sec-id="4c9a74ef-11c8-4198-a353-ca1305a60aaf" data-sec-title="三组数字：AI 出海剧有多小、长多快">
+<div class="no">84.1 · 三组数字：AI 出海剧有多小、长多快</div>
+<p>先别把「AI 短剧」想得太大。按公开报告，2025 年海外 AI 剧/漫剧市场规模约 1 亿美元，而同年海外短剧 App 内购约 20.3 亿美元——AI 只占个零头。但它长得很快：2026 年预计到 6.5 亿美元，一年 6 倍多；到 2026 年 9 月，AI 短剧在投流剧目中的占比已经从年初的三成多涨到七成以上。</p>
+<p>这组数字有两个读法。第一种读法是「AI 还小」：2025 年 AI 海外市场只有 1 亿美元，真人实拍仍是收入主力，尤其在北美、日韩这些高付费市场，用户愿意为真人的脸、真实的情绪和制作感付钱。第二种读法是「供给已经变天」：投流剧目里七成是 AI，说明平台每天上新的内容已经大面积 AI 化；2026 年上半年海外短剧投流素材总量从上年同期的 2,139 万条涨到 4,977 万条，翻了一倍多，背后就是 AI 把「做一部剧」的门槛打穿了。</p>
+<p>为什么 AI 先在海外爆发，而不是先在别的地方？因为海外短剧的观众分散、语言多、题材变化快，真人实拍每进入一个新市场都要重新选角、搭景、找本地团队，成本极高；AI 可以先用低成本做出多语言版本，测试哪个题材、哪张脸、哪种设定能跑通，再决定要不要真人重拍。AI 在这里首先不是「替代真人」，而是<b>替代试错</b>。</p>
+</div>
+<div class="art" data-sec-id="9448919b-5370-42f8-a3a6-5afdf71d9679" data-sec-title="成本表：真人、AI 仿真人、译制剧">
+<div class="no">84.2 · 成本表：真人、AI 仿真人、译制剧</div>
+<p>看一张成本表，比任何趋势判断都直观。以一部 40—50 集、全剧约 60 分钟的北美短剧为例，2026 年上半年的三条路径大概是这样：</p>
+<figure class="data-fig">
+<div class="df-title">表 84-1 · 同一部北美短剧，三条制作路径的成本与周期</div>
+<table class="tight">
+<thead><tr><th>路径</th><th>典型成本</th><th>制作周期</th><th>产能 / 适用题材</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td><b>真人实拍（洛杉矶）</b></td><td>普通项目 10 万—15 万美元</td><td>约 110 天：剧本 4—5 周、拍摄 8—10 天、后期 4—6 周</td><td>月更数十部是极限；适合霸总、狼人、豪门、家庭伦理</td><td>成本随年份上涨，2026 年北美比 2025 年涨 10%—20%，周期延至 10 天以上；也有 25 万—30 万美元的北美口径</td></tr>
+<tr><td><b>AI 仿真人短剧</b></td><td>批量 1,000—10,000 美元；精品 1 万—2 万美元</td><td>约 2 周</td><td>可批量、可测试；适合玄幻、战神、系统、异能末世等重特效题材</td><td>省近九成成本；但角色一致性、表演质感、复杂动作仍有返工</td></tr>
+<tr><td><b>译制剧（已有母版）</b></td><td>全 AI 批量 100—500 美元；人机协作精品 1,000—2,500 美元</td><td>数天到数周</td><td>最快填库；适合把国内现成剧集本地化发行</td><td>成本仅追加翻译、配音、校对；不含版权和发行开支</td></tr>
+</tbody>
+</table>
+<figcaption>口径：《2026 短剧出海白皮书》（经 AI 未来电影研究院报告及东方财富研报整理）、钛媒体/界面 2026-08 报道、《现代视听》对谈。表中「译制剧」成本是已有母版的追加成本，不能与整部实拍的 10 万—15 万美元直接做除法；AI 仿真人成本区间很大，取决于批量/精品与返工。</figcaption>
+</figure>
+<p>这张表最震撼的不是「AI 比真人便宜」，而是<b>成本差改变了试错的方式</b>。真人实拍一部 10 万—15 万美元，拍 10 部只能出 1 部爆款，剩下 9 部的钱就沉了；AI 批量 1,000 美元一部，同样的预算能做 100 部，爆款率只要 10% 就不亏。行业里的说法很直白：「一部真人实拍剧扑街，砸掉的是 100 万；一部 AI 剧扑了，只要 10 万。大家都是在做数学题。」这就是为什么 2026 年 AI 短剧在投流中的占比能半年从三成涨到七成——不是观众突然爱看 AI，是平台先用 AI 把「试错成本」降到了可以忽略。</p>
+<p>还有一个连带变化：AI 让过去不敢碰的题材变得可拍。真人实拍时代，玄幻、战神归来、系统流、异能末世这些需要大量特效和宏大场面的男频题材，拍一集的特效钱就可能超过整部剧的预算；AI 把特效和场景的成本压到很低，这些题材开始涌现。对本书的读者来说，这意味着「修仙/玄幻」在海外短剧里第一次有了低成本试水的可能——但它是否有人看，还要回到第 85 章的问题：吸量性够不够。</p>
+</div>
+<div class="art" data-sec-id="80857d4e-e0f9-4df3-a510-ea7ecd7a974b" data-sec-title="供给爆炸：谁在造 AI 短剧">
+<div class="no">84.3 · 供给爆炸：谁在造 AI 短剧</div>
+<p>AI 不是实验室里的技术，而是已经进入产能表的生产工具。看几家公司 2025—2026 年的动作，就能感到供给端的「换血」速度：</p>
+<ul>
+<li><b>九州文化（ShortMax 母公司）</b>：据 DataEye 2026 年数据，AI 剧与漫剧已占公司总产能（含真人实拍）的 95%，2026 年 3 月单月制播 1,399 部新剧；公司 2025 年海外收入约占总营收七成。</li>
+<li><b>昆仑万维（DramaWave / FreeReels）</b>：公司 2025 年年报称短剧与 AI 短剧平台 2025 年底单月流水近 3,600 万美元、ARR 超 4 亿美元；媒体报道其平台 2026 年超过八成新增内容由 AI 生成；2026 年推出天工短剧工作台，把剧本到成片的流程自动化。</li>
+<li><b>中文在线（FlareFlow）</b>：旗舰平台已上线 500 多部精品 AI 短剧，预计到 2026 年底公司 AI 短剧年化产能达 3,000 部。</li>
+<li><b>行业整体</b>：超过 4,000 家 AI 影视创作公司加入出海阵营，每天向海外平台上线逾百部 AI 漫剧和 AI 短剧；2026 年上半年海外短剧投流素材达到 4,977 万条，是上年同期的两倍多。</li>
+</ul>
+<p>这些数字说明：AI 短剧的竞争已经不是「有没有 AI 工具」，而是「谁有产能、谁有分发渠道、谁能把成本压到最低」。但产能爆炸也带来一个新问题：内容供给从「稀缺」变成「过剩」，用户的注意力反而更贵。2025 年海外短剧买量成本已经很高，ReelShort 营销费占收入 55%；当 AI 把剧集数量放大十倍，投流素材也放大十倍，平台之间的竞价只会更激烈。AI 省下来的制作费，很可能有一部分又被广告平台收回去。</p>
+</div>
+<div class="art" data-sec-id="a9cbdbae-e6dd-4654-919f-0b0b34481c55" data-sec-title="AI 之后什么没变：付费、留存和本地化">
+<div class="no">84.4 · AI 之后什么没变：付费、留存和本地化</div>
+<p>AI 改变了成本、周期和供给，但没有改变短剧出海的三条底层规律。</p>
+<p><b>第一，收入仍然主要在「愿意付费的人」那里。</b>AI 让产能暴涨，但海外短剧的钱仍集中在美国、日韩等成熟市场；新兴市场贡献下载，ARPU 很低。如果 AI 短剧只会做「低成本、免费、广告变现」，它会在东南亚、拉美拿到很多播放，却很难变成利润。真正能赚钱的 AI 短剧，仍要进入北美的付费漏斗：前几集免费、卡点付费、订阅留存。</p>
+<p><b>第二，留存仍然由故事和本地化决定，不由画面决定。</b>AI 可以把画面做得更漂亮、把特效做得更便宜，但「下一集还想不想看」仍然取决于人物可不可信、冲突成不成立、情绪有没有被兑现。ReelShort 的评估体系「留存性、变现性、吸量性」在 AI 时代同样适用：AI 可以批量做「吸量」的素材，却不一定能做「留存」的剧；如果只会用 AI 换脸、换皮、加特效，最后还是会掉进「换皮」的老问题。</p>
+<p><b>第三，本地化仍然是护城河。</b>AI 可以翻译台词、生成多语言配音、换一张脸，但「这个冲突在当地的制度、家庭、职场里成不成立」需要本地编剧、本地合规、本地运营去判断。2025—2026 年，头部平台一边用 AI 降本，一边加大本土制作和本地团队投入，原因就在这里：AI 是放大器，不是本地化的替代品。</p>
+<p>所以，AI 之后的出海更像一场「两段赛跑」：第一段比谁能用 AI 把成本打下来、把供给铺出去；第二段比谁能在同质化的供给里，用故事、IP 和本地化留下用户。第一段已经跑了一半，第二段才刚开始。下一章是这卷的最后一章，也是「跨文化研究」的落点：当修仙遇上这样一个已经被 AI、投流和本土化改造过的海外短剧市场，它到底还有没有机会？</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十四未完 · 下一篇：海外修仙热（跨文化研究）——热是真的，但先热在小说、动画和一部真人剧里。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>为什么说 AI 是短剧出海的「加速器」而不是「起点」？请用时间线和 2025 年海外 AI 剧市场规模回答。</li>
+<li>真人实拍、AI 仿真人、译制剧的成本和周期各是多少？「拍一部的钱能做 100 部 AI 剧」这句话，改变了平台的哪种决策方式？</li>
+<li>AI 把制作成本降了九成，为什么「AI 生成」不等于「AI 赚钱」？请从收入市场、留存、本地化三个角度分析。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料（检索于 2026-12-30）：《2026 短剧出海白皮书》与 AI 未来电影研究院《2026 年 AI 短剧商业回报研究报告》；界面/钛媒体《深度复盘：短剧出海三年巨变》（2026-08-26）；广东省广播电视局《AI驱动全球微短剧创新发展报告》（2026-04-21）；财富号《2026年海外短剧半年度行业报告》（2026-11-19）；界面新闻《2026短剧出海：淘汰赛加速，谁主沉浮？》（2026-01-27）；昆仑万维《2025 年年度报告摘要》（2026-04-24）；MPA 报告（2026-08）；《现代视听》对谈（2026-02-02）；36Kr《2025年海外短剧收入榜》（2026-01-23）。口径：「AI 短剧占比」有投流剧目占比、产能占比、新增内容占比等不同统计，文中已分别注明；AI 剧市场规模为行业估算，不等于应用内购收入。</p>
+</div>
+</section>
+
+<section class="view chapter-view" data-chapter-id="615d3f27-9b39-42de-a5e4-f295037baea1" data-legacy-id="" id="p-615d3f27-9b39-42de-a5e4-f295037baea1">
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">85</div><div><h3>短剧研究：海外修仙热（跨文化研究）——热是真的，但先热在小说、动画和一部真人剧里</h3><p class="ch-pos">《凡人修仙传》2025 年登上 Netflix 后，海外确实破了一圈；但把「海外」拆开看，修仙热在网文读者、动画观众和剧集观众里是三套数字，而海外短剧的大盘里，修仙还排不上号。</p></div></div>
+<ol class="secs" data-secs=""><li><b>85.1</b>海外不是一个市场：四层观众，四把尺子</li><li><b>85.2</b>网文先行：修仙是差异化标签，不是通用入口</li><li><b>85.3</b>凡人三连跳：动画养圈，真人剧破圈，Netflix 收口</li><li><b>85.4</b>为什么还没轮到修仙短剧：海外大盘是情感和都市</li></ol>
+<ul class="points">
+<li>先把「海外」拆开：截至 2025 年 10 月，中国网络文学海外活跃用户约 2 亿、覆盖 200 多个国家；但 20 国 5,200 人的调查里，中国网文市场覆盖率北美 9%、欧洲 9%、澳大利亚 40%、越南 71%。在海外网文读者中，修仙偏好 30.7%（15 类里第 13），玄幻 38.0%，奇幻 44.8%——修仙是差异化入口，不是通用入口。</li>
+<li>动画靠长线养：斗破苍穹系列在 YouTube 累计 11.8 亿播放、1.59 亿小时；凡人动画截至 2026 年海外累计播放破 8,000 万，15+ 语种字幕、200+ 国家和地区，获第 30 届亚洲电视大奖最佳 3D 动画。但对比 B 站 65.8 亿播放，8,000 万只是约 1.2%（口径不同，只看量级）；MAL 第一季 7.75 分、约 3,200 人评分。核心动画迷和 YouTube 大众观众，不是同一批人。</li>
+<li>2025 年真人剧把凡人推过一圈：7 月 27 日优酷、Netflix 同步，Netflix 台湾 TV 类登顶、Top10 停留 5 周；媒体报道北美等地区周榜登顶、非英语区前三 8 周；MyDramaList 8.3、Viki 9.9。这是单 IP + 多年动画/小说积累 + 主流平台的结果，不能直接当成「整个修仙题材在海外主流化」。</li>
+<li>短剧还没轮到：2025 年海外微短剧约 40 亿美元，2025 上半年女频素材占 77.05%，情感/都市/逆袭占 70%；玄幻进了热门题材 Top20（热力值 1.75 亿、1,800 多部），但系统、科幻、赘婿等在国内常见的设定在海外短剧里还没进 Top10。修仙在海外短剧里是试验田，不是现成风口。</li>
+</ul>
+</article>
+<h3 class="sub-h">正文<span data-range="1">第 85.1–85.4 节</span></h3>
+<div class="art" data-sec-id="662b3331-1156-4b76-a99f-d88e725bf143" data-sec-title="海外不是一个市场：四层观众，四把尺子">
+<div class="no">85.1 · 海外不是一个市场：四层观众，四把尺子</div>
+<p>「海外修仙热」这句话，一半是真的，一半是混着说的。真的是：确实有大量海外读者在追修仙网文，有稳定的动画观众在 YouTube 等更新，2025 年还有一部《凡人修仙传》真人剧在 Netflix 上把圈子冲开了一道口子。混着说的是：这几件事发生在不同的平台、不同的国家、不同的人群里，数字不能相加，热度也不能互相证明。</p>
+<p>先把尺子摆好。下面这张表不是「海外修仙有多火」的排行榜，而是四层观众各自拿什么数字说话、这些数字又不能说明什么。很多人争论「海外到底热不热」，其实是拿网文的读者数去证明动画的播放，拿动画的播放去证明短剧的市场；换一把尺子，结论就打架。</p>
+<figure class="data-fig">
+<div class="df-title">表 85-1 · 海外修仙的四层观众：四套数字，不是一锅粥</div>
+<table class="tight">
+<thead><tr><th>圈层</th><th>主阵地</th><th>代表数字</th><th>它测的是什么</th><th>它不能代表什么</th></tr></thead>
+<tbody>
+<tr><td><b>网文读者</b></td><td>WebNovel、Wuxiaworld 等翻译/原创平台</td><td>海外活跃用户约 2 亿（2025-10）；20 国 5,200 人调查</td><td>文字阅读、追更、题材偏好</td><td>不看文字的人、短剧或影视的普通观众</td></tr>
+<tr><td><b>动画观众</b></td><td>YouTube 官方频道、B 站海外发行、MAL 等动画社区</td><td>《斗破苍穹》YouTube 11.8 亿播放；《凡人》海外 8,000 万</td><td>免费视频、长线追番、东南亚/拉美等区域</td><td>Netflix 主流剧集观众、欧美全年龄层</td></tr>
+<tr><td><b>剧集观众</b></td><td>Netflix、Youku 国际、Viki 等</td><td>Netflix 台湾 TV 类第 1、Top10 5 周；MDL 8.3；Viki 9.9</td><td>主流平台的破圈、华语圈 + 英语剧迷</td><td>整个修仙题材的普及、动画核心粉</td></tr>
+<tr><td><b>短剧用户</b></td><td>海外短剧 App（DramaBox、ReelShort 等）</td><td>2025 年约 40 亿美元；情感/都市/逆袭占 70% 投放素材</td><td>竖屏快节奏、免费/内购用户</td><td>长视频受众；玄幻只进了 Top20</td></tr>
+</tbody>
+</table>
+<figcaption>口径：网文数据来自《中国网络文学国际传播报告（2025）》与《2025 年度中国网络文学海外用户调研报告》；动画数据来自公开报道与平台公开页；剧集数据来自 Netflix 榜单/媒体报道及影迷社区评分；短剧数据来自 2025 海外短剧行业观察与海外微短剧报告。各指标定义不同，不能相加，也不能互相换算。</figcaption>
+</figure>
+<p>还有一个最容易被忽略的维度：<b>地理上的「海外」不是均匀的。</b>中国作协的报告把网文出海概括为「三翼齐飞」：亚洲是基本盘，北美是约三成的大市场，拉美是新增量；到具体国家，20 国调查里越南的中国网文覆盖率达到 71%、澳大利亚 40%、尼日利亚 56%，而北美和欧洲都只有 9%。换句话说，在越南、泰国、马来西亚、印尼这些地方，修仙式幻想可能已经接近「日常口味」；到了美国和西欧，它仍然是亚文化圈层里的一个选项。把「越南读者爱看」当成「欧美大众爱看」，是这一章最想拦住的一个误读。</p>
+</div>
+<div class="art" data-sec-id="553c95fd-d950-4bcd-8628-1ec106924975" data-sec-title="网文先行：修仙是差异化标签，不是通用入口">
+<div class="no">85.2 · 网文先行：修仙是差异化标签，不是通用入口</div>
+<p>修仙出海最早不是靠剧，是靠字。最早的翻译社区把中文网文搬到英语世界，后来 WebNovel 等平台把翻译、签约、评论、付费做成流水线；到 2025 年 10 月，中国网络文学海外活跃用户约 2 亿，覆盖 200 多个国家和地区。这个数字很大，但要先看清它的分母：它说的是「中国网文的海外用户」，不是「海外总人口」，更不是「海外短剧用户」。</p>
+<p>更有意思的是题材偏好。下面这张表来自西安交通大学新闻与新媒体学院和中国日报社海媒研究院的《2025 年度中国网络文学海外用户调研报告》，样本是六大洲 20 个国家的 5,200 位网络文学用户。它不是说「全世界的口味」，而是说「已经读中国网文的那批人，最爱什么」。</p>
+<figure class="data-fig">
+<div class="df-title">表 85-2 · 海外网文读者最偏好的题材：修仙 30.7%，排在第 13 位</div>
+<table class="tight">
+<thead><tr><th>题材</th><th>偏好比例</th><th>在 15 个题材中的位置</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td>奇幻</td><td><b>44.8%</b></td><td>第 1</td><td>最大的通用壳</td></tr>
+<tr><td>动漫</td><td>44.5%</td><td>第 2</td><td>二次元审美的入口</td></tr>
+<tr><td>悬疑推理</td><td>44.1%</td><td>第 3</td><td>强情节、强钩子</td></tr>
+<tr><td>科幻小说</td><td>43.6%</td><td>第 4</td><td>与「奇幻」并列的强类型</td></tr>
+<tr><td>穿越</td><td>40.8%</td><td>第 5</td><td>常与修仙叠加</td></tr>
+<tr><td>东方</td><td>38.9%</td><td>第 7</td><td>东方幻想的总称</td></tr>
+<tr><td>玄幻</td><td>38.0%</td><td>第 10</td><td>修仙的相邻大类</td></tr>
+<tr><td><b>修仙</b></td><td><b>30.7%</b></td><td><b>第 13</b></td><td>特色鲜明，但不是最大入口</td></tr>
+<tr><td>电竞文</td><td>30.3%</td><td>第 14</td><td>—</td></tr>
+</tbody>
+</table>
+<figcaption>口径：《2025 年度中国网络文学海外用户调研报告》，20 国、5,200 位网络文学用户；原图共 15 个题材，此表节选与修仙/幻想相关的 9 项。各项可多选，故比例合计超过 100%。样本是「中国网文海外用户」，不是海外普通网民。</figcaption>
+</figure>
+<p>这张表最扎眼的不是修仙有多高，而是它<b>没有排在最前面</b>：奇幻 44.8%、动漫 44.5%、悬疑推理 44.1%、科幻 43.6% 都在它前面，连「穿越」都比它高十个点。可是在同一份报告里，修仙、玄幻又被列为「中国特色题材」的差异化抓手，是海外读者眼中中国网文最鲜明的文化标识。两句话并不矛盾：<b>修仙是卖点，但不是入口。</b>海外读者往往先被「奇幻」「穿越」「系统」「升级」这些通用壳吸进来，再顺着东方幻想滑进修仙。真正让他们留下来的，是壳里面的东西：可计算的升级规则、资源匮乏下的生存策略、越级打怪的反馈，以及「一个普通人也能往上走」的承诺。</p>
+<p>报告里还有几组数字能解释这个「先壳后人」的路径：约 69% 的海外用户表示更喜欢中国网文，理由集中在情节/节奏爽感、世界观/题材新颖、篇幅和更新机制；他们最早接触中国网文的契机，社交推荐占 60.6%、App 个性化推荐占 52.6%、IP 改编作品带动占 52.0%。注意最后一项——<b>超过一半的人是被 IP 改编带进来的</b>。这就接上了后面两节：小说先把人留住，动画和真人剧再把圈层放大。</p>
+<p>另一个容易被忽略的侧证是「谁在写」。截至 2025 年 10 月，中国网文的海外本土作者约 130 万人，海外本土创作作品超过 200 万部；WebNovel 上已有 53 万名作家、82 万部原创作品，其中阅读量突破千万的爆款 538 部。也就是说，海外不只是在「翻译进口」，而是在用中国网文的叙事语法写本土故事。2025 年 WebNovel 月活增速前十的国家里有九个在拉美，巴西月活同比增长 779%——拉美读者最爱的五类是奇幻言情、都市言情、都市异能、东方玄幻、奇幻。看，还是「东方玄幻」和「奇幻」打头，纯修仙标签并不是第一触点。</p>
+</div>
+<div class="art" data-sec-id="9af1c57e-b5f7-4237-8166-9a81a7ca77a1" data-sec-title="凡人三连跳：动画养圈，真人剧破圈，Netflix 收口">
+<div class="no">85.3 · 凡人三连跳：动画养圈，真人剧破圈，Netflix 收口</div>
+<p>如果说网文是地下根系，那《凡人修仙传》就是 2025 年最清楚的一次「地面上开花」。它的路径不是一步登天，而是三连跳：先在动画圈养出核心观众，2025 年用真人剧在 Netflix 破圈，再用多年 IP 积累把海外口碑托住。把时间线摊开，会比单看一条「Netflix 登顶」的新闻清楚得多。</p>
+<figure class="data-fig">
+<div class="df-title">表 85-3 · 《凡人修仙传》出海时间线：先养圈，再破圈</div>
+<table class="tight">
+<thead><tr><th>时间</th><th>动作</th><th>可核对的数据</th></tr></thead>
+<tbody>
+<tr><td>2020-07</td><td>动画在 B 站开播，长线年番化</td><td>截至 2026-06，B 站追番 1,699 万、总播放 65.8 亿，豆瓣 9.6</td></tr>
+<tr><td>2025-07-27</td><td>真人剧优酷、Netflix 同步（30 集 × 约 47 分钟）</td><td>Netflix 台湾 TV 类登顶、Top10 停留 5 周；KOCCA 引 FlixPatrol：8 月 5 日台湾 Netflix 总榜第 2</td></tr>
+<tr><td>2025-08</td><td>海外媒体/平台侧口径</td><td>北美等地区周榜登顶、非英语区前三维持 8 周、覆盖 11 个流媒体平台；MyDramaList 8.3、Viki 9.9</td></tr>
+<tr><td>2025-12</td><td>动画获奖</td><td>第 30 届亚洲电视大奖「最佳 3D 动画节目」</td></tr>
+<tr><td>2026-06</td><td>动画回归，海外发行继续铺</td><td>海外累计播放突破 8,000 万，15+ 语种字幕，触达 200+ 国家和地区；2026 年进入新加坡航空、国泰航空客舱</td></tr>
+</tbody>
+</table>
+<figcaption>口径：公开报道整理（中国新闻网、腾讯网、36Kr、澎湃、中国网、KOCCA、Record China 等，检索于 2026-12-30）。Netflix 名次为媒体/榜单口径，随地区与周次变化；Viki、MyDramaList 为观众评分，不是随机抽样调查；动画海外播放量与 B 站播放量为不同平台口径，只能看量级，不能直接换算。</figcaption>
+</figure>
+<p>三连跳里，第一跳靠的是动画，但动画在海外并不是「第一大」。中国网文出海趋势报告里提到，《斗破苍穹》系列动画在 YouTube 的播放量达到 11.8 亿次、累计观看 1.59 亿小时、MyAnimeList 评分 8.44；凡人的 8,000 万放进去，大约是它的十五分之一——两者开播年份、集数、累计时间都不同，不能直接比高低，但量级差距摆在那儿。<b>凡人的海外势能，更多是在 2025 年真人剧之后才被主流媒体看见，而不是说它早就是海外动画的绝对王者。</b></p>
+<p>更有意思的是「核心动画圈」和「大众观众」的错位。MyAnimeList 上，2020 年第一季的《凡人修仙传》是 7.75 分、约 3,200 人评分、9,000 多名成员；而它的官方海外累计播放已经是 8,000 万量级。8000 万次播放和三千来人打分，说明大量观众来自东南亚、拉美等 YouTube 免费观看区，不会去 MAL 这种以日语动画为中心的欧美社区打分。同样，《斗罗大陆》在 MAL 上 7.94 分、约 1.4 万人评分、3.5 万名成员——这已经是国漫在 MAL 上不错的存在感，但跟它在 YouTube 上的大众流量仍不是一个量级。<b>用 MAL 评分来判断国漫在海外火不火，会系统性低估；用 YouTube 播放量来判断欧美核心动画迷的口碑，又会系统性高估。</b></p>
+<p>那为什么偏偏是《凡人》的真人剧破了圈？看海外评论，反复出现的是三组词：第一，<b>谨慎</b>。韩立不是天生开挂的热血少年，他资源少、天赋平，靠算计时度、藏拙、留后手活下去；海外观众给他起了个外号叫「Cautious Han」，评论里说「他靠脑子，不靠吼」。在遍地「后宫」「龙傲天」的幻想剧里，这种低调、克制、甚至有点「苟」的主角反而新鲜。第二，<b>具体</b>。真人剧跑到新疆喀纳斯、贵州荔波取景，山、雪、洞、雾都是实景，海外评论常用「像仙界」「每一帧像壁纸」来形容；对不熟悉道教概念的观众，画面是第一说服力。第三，<b>熟悉</b>。一个普通山村少年进入宗门，从杂役做起，攒资源、炼丹、换功法、躲强者——这套「低开—攒资源—升级」的循环，和游戏、日漫、西方 progression fantasy 的爽感是相通的；观众不需要先懂「灵根」和「元婴」，也能看懂「他现在很弱，他得活下去」。</p>
+<p>但也要把冷水泼足。第一，<b>口碑并不一致</b>：MAL 第一季 7.75 分里有观众批评开局慢、主角「平淡」；真人剧也是粉丝向评分高（Viki 9.9 更像核心观众打分，不是路人抽样）。第二，<b>这是单 IP 的胜利</b>：凡人动画从 2020 年更到 2026 年，B 站累计 65.8 亿播放，小说、动画、真人剧三层叠在一起，才在 Netflix 结出一次破圈；换一部没有前作积累的修仙剧，直接上 Netflix，未必有同样的开局。第三，<b>Netflix 的破圈不等于「修仙题材主流化」</b>：2025 年真正被更多非华语观众看见的是这部剧，而不是「修仙」这个类型标签。把「凡人热」等同于「修仙热」，是把一个点当成了一条线。</p>
+</div>
+<div class="art" data-sec-id="0e316126-c072-4fdb-b3a1-3cb8a278416a" data-sec-title="为什么还没轮到修仙短剧：海外大盘是情感和都市">
+<div class="no">85.4 · 为什么还没轮到修仙短剧：海外大盘是情感和都市</div>
+<p>最后回到这本书最关心的问题：既然海外修仙在小说、动画、真人剧三层都跑出过成绩，短剧出海能不能接上？答案先说在前面：<b>短期接不上，至少不是现在的主力赛道。</b></p>
+<p>2025 年海外微短剧市场大约 40 亿美元，中国团队占了绝大多数份额；但它的内容盘子不是修仙，是情感和都市。2025 年上半年海外短剧里，女频素材占比 77.05%、男频 22.95%，情感、都市、逆袭三大题材的投放素材合计约 70%，家庭题材排第四。行业报告还专门提到：在国内很热的「系统、科幻、赘婿」等设定，在海外短剧里受众接受度偏低，没有进入 Top10。到了 2026 年 4 月，玄幻才作为「新题材」出现在海外微短剧热门题材 Top20：热力值 1.75 亿、相关短剧 1,800 多部。注意，这个「玄幻」还不是狭义的「修仙」；它是把东方玄幻、异能、超自然统在一起的口径。修仙只是其中更窄的一支。</p>
+<p>为什么会这样？不是海外观众看不懂「修仙」，而是短剧的生意结构和修仙的成本结构不太合。海外微短剧的主流是 1–2 分钟一集、强情绪、强反转、低理解门槛；修仙恰好相反，它需要花时间建立世界规则（灵根、境界、丹药、宗门），需要大量特效和异世界美术，主角的成长又往往是长线积累。创作者很难在第一集 90 秒里既让观众看懂「灵根被废」，又看懂「丹药可以换命」，还期待他们为下一集付费。相比之下，狼人、总裁、复仇、萌宝、家庭伦理的冲突，一句话就能跨语言成立。微短剧不是不想要修仙，是修仙的「入场成本」太高。</p>
+<p>ReelShort 创始人贾毅 2025 年 11 月接受采访时给过一个平台侧的判断，正好印证这一点：他把内容拆成留存性、变现性、吸量性三个维度，说有些「硬核」内容——他点名修仙——<b>「留存极好，但人很少」</b>，也就是吸量性差。这句话把修仙出海的处境说得比任何播放量都准：它不是不能留住人，而是第一步就很难让足够多的人停下来；短剧偏偏是一门「第一步定生死」的生意。</p>
+<p>这是不是说明修仙短剧出海没戏？也不是。AI 漫剧和仿真人剧正在把特效成本往下压：2025 年海外 AI 剧/漫剧市场规模约 1 亿美元，2026 年预计到 6.5 亿美元——盘子还小，但增速快。更现实的路，可能不是扛着「修仙」大旗去海外短剧里硬砸，而是先借一个海外观众已经熟悉的壳：<b>「逆袭 + 超自然」「东方玄幻 + 复仇」「普通人获得规则类能力 + 打脸」</b>。等观众先被处境和反转抓住，再一点点把灵根、丹药、宗门露出来。这和网文出海的历史一个道理：先让人看进去，再让人看懂。</p>
+<figure class="data-fig">
+<div class="df-title">表 85-4 · 修仙出海的四道关：卡在哪，怎么写</div>
+<table class="tight">
+<thead><tr><th>关卡</th><th>海外观众卡在哪里</th><th>写作者/片方可以怎么做</th></tr></thead>
+<tbody>
+<tr><td><b>概念关</b></td><td>「灵根、元婴、夺舍、金丹」一连串术语，第一集还没进入事件</td><td>别在第一集讲设定；用一次具体使用带出规则（「这枚丹药能救命，但只剩三颗」），让规则先干活再解释</td></tr>
+<tr><td><b>人物关</b></td><td>「废柴开局→无敌」太眼熟，主角没有可辨认的生存策略</td><td>给主角一个可共情的具体处境和独特方法：谨慎、算账、苟住、留后手；《凡人》的「Cautious Han」就是例子</td></tr>
+<tr><td><b>形式关</b></td><td>长动画可以慢慢铺世界，短剧只有 1–2 分钟一集</td><td>短剧别从世界观开场：第一集前 5 秒给「谁被踩 + 具体损失 + 马上要做的选择」，小账当场结，大问题留到季末（见第 76 章）</td></tr>
+<tr><td><b>渠道关</b></td><td>Netflix 剧集观众、YouTube 动画观众、网文读者、短剧 App 用户不是同一批人</td><td>先决定主要卖给谁：要主流破圈就按剧集节奏做；要核心动画粉就养长线；做短剧出海，就先用海外短剧熟悉的情感/逆袭壳</td></tr>
+</tbody>
+</table>
+<figcaption>口径：写作检查工具，不是平台算法结论。表中「短剧」数据来自海外微短剧行业报告（2025–2026）；「长动画」数据来自《凡人》《斗破》等公开报道。不同平台的观众不能互相替代。</figcaption>
+</figure>
+<p>把这一章和前后文接上：第 70 章（职业流修仙）讲的是仙门里的具体产出，第 62 章讲标题怎么把具体人事物推出去，第 76 章讲前五秒怎么把最香的一口塞给观众。到了海外，这三件事没变，只是难度更高：<b>先给处境，再给规则；先给一个能看懂的人，再给他一个愿意追的世界。</b>修仙出海真正的门槛，不是外国人懂不懂「元婴」，而是他能不能在第一眼看见一个和自己一样、在资源匮乏里想办法活下去的人。</p>
+</div>
+<div class="appendix">
+<h3>自测三题</h3>
+<ol>
+<li>这一章把「海外」拆成网文读者、动画观众、剧集观众、短剧用户四层。为什么 2 亿海外网文用户、8,000 万海外动画播放、Netflix 台湾 TV 类第 1，不能相加成「海外修仙有多火」？请分别说出每一层数字的分母和局限。</li>
+<li>《凡人修仙传》的三连跳里，哪些是可复制的（普通人处境、升级规则、长线 IP、平台接力），哪些难以复制（单 IP 多年积累、Netflix 同步、明星与制作投入）？如果换一部新修仙剧，应该先借哪一层，不该先吹哪一层？</li>
+<li>给一部准备出海的修仙短剧写 90 秒第一集方案：前 5 秒必须出现具体的人和具体损失，不许先解释「灵根/元婴」；中间必须有一次当场结掉的小反杀，结尾留一个下一集要还的问题。写完后对照表 85-4，看四道关各卡在哪。</li>
+</ol>
+<p class="muted" style="font-size:13px;margin:14px 0 0">本章资料（检索于 2026-12-30）：《2025 年度中国网络文学海外用户调研报告》（西安交通大学新闻与新媒体学院、中国日报社海媒研究院；20 国、5,200 位网络文学用户）；《中国网络文学国际传播报告（2025）》（中国作家协会网络文学中心，2025-09-26；海外活跃用户约 2 亿，海外本土作者 130 万、本土作品 200 万部）；《2025 中国网络文学出海趋势报告》（第四届上海国际网络文学周，2025-12-18；WebNovel 累计访问近 4 亿、53 万作家、82 万原创、538 部阅读量破千万；拉美月活增速前十占九）；中国新闻网、中国网、澎湃、36Kr、腾讯网、Record China 等关于《凡人修仙传》动画/真人剧的公开报道（B 站 65.8 亿播放、海外 8,000 万、15+ 语种字幕、200+ 国家、亚洲电视大奖、Netflix 榜单、MyDramaList/Viki 评分）；KOCCA 引 FlixPatrol 台湾 Netflix 2025-08-05 榜单；MyAnimeList 条目标题统计（2026-12-30：凡人第一季 7.75 分、3,197 人评分、9,079 名成员；斗罗大陆 7.94 分、14,095 人评分、35,367 名成员）；界面新闻《2025 海外短剧观察》、钛媒体《2025 年 H1 海外微短剧报告》、《AI 驱动全球微短剧创新发展报告》（2026-04）。腾讯新闻《ReelShort 贾毅：文化出海不能靠“换皮”》（2025-11-16，引「修仙留存极好、人很少」）；口径提醒：网文调查样本是「中国网文海外用户」，不代表海外普通网民；Netflix 名次与媒体口径随地区/周次变化；MyDramaList、Viki、MAL 为观众评分，有自选择偏差；短剧「热力值/投放素材占比」不是播放量；「玄幻」不等于「修仙」。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十四完 · 下一篇：附录——丹药图鉴、黑话、源流、关键词与自查表。</p>
+</div>
+</section>
+
+<section class="view works-view" data-extra="1" data-volume-id="2d386275-af33-4772-9301-5a791237fe3b" id="p-volworks-2d386275"><div class="works-page">
+<div class="works-head">
+<p class="eyebrow">卷十四 · 本卷提到的作品</p>
+<h2 class="title">本卷提到的作品</h2>
+<p class="works-lead">这一卷只收头部作品，只提供 Title 与 Introduction。简介整理自 ReelShort 官方简介、作品公开资料与公开报道；不提供作品链接、二维码或观看入口，查不到可靠简介的作品不强行补写。</p>
+<div class="works-stats"><span>头部作品 <b>7</b> 部</span><span>只列 Title + Introduction</span><span>不提供作品链接</span></div>
+</div>
+<h3 class="sub-h">本卷头部作品 <span>收 7 部；只列 Title 与 Introduction</span></h3>
+<div class="drama-cards works-focus">
+<div class="pick" id="work-ov-1">
+<div class="pick-body">
+<h4>Fated To My Forbidden Alpha</h4>
+<p class="pick-intro">被当成透明人养大的赛琳娜，在血月狼族做了十八年没有自己狼形的孤女。她唯一的愿望，是满十八岁就逃离这个把她当财产使唤的族群。十八岁生日那天，她却发现命运给她绑定的伴侣（mate），正是最恨的血月首领杰克逊；而另一位首领亚历山大，也声称她是自己的命定之人。</p>
+</div>
+</div>
+<div class="pick" id="work-ov-2">
+<div class="pick-body">
+<h4>Never Divorce a Secret Billionaire Heiress</h4>
+<p class="pick-intro">和特里斯坦结婚三年，乔伊斯一直是他随叫随到的“移动血库”。她终于提出离婚。特里斯坦一直以为乔伊斯只是个图钱的女人，不知道她其实是隐姓埋名的亿万富翁继承人。他会追回乔伊斯，还是她会爱上更年轻的威廉·波普？</p>
+</div>
+</div>
+<div class="pick" id="work-ov-3">
+<div class="pick-body">
+<h4>The Queen Bee Strikes Back</h4>
+<p class="pick-intro">贝拉是富有的沃尔顿家族的继承人，早已厌倦只惦记她家世的富家子弟。高大胖胖的马克似乎不一样，她隐藏身份和他恋爱，还帮他进了哈佛橄榄球队。直到她发现马克一边和她交往、一边和长期嘲笑她身材的同学杰西偷情，甚至冒用她的身份，在学校里自称沃尔顿继承人。贝拉决定分手、蜕变，再夺回属于自己的一切。</p>
+</div>
+</div>
+<div class="pick" id="work-ov-4">
+<div class="pick-body">
+<h4>Breaking the Ice</h4>
+<p class="pick-intro">卡洛琳和初恋伊斯顿年少相爱，八年后，已是冰球明星的伊斯顿重新雇用了她。卡洛琳从未告诉他，两人的孩子是他的——重逢之后，她会在一切来不及之前说出真相吗？</p>
+</div>
+</div>
+<div class="pick" id="work-ov-5">
+<div class="pick-body">
+<h4>凡人修仙传</h4>
+<p class="pick-intro">出身普通山村的韩立，为给母亲治病踏入七玄门，偶然得到一只可以催熟灵药的神秘小瓶。他发现师父墨大夫收自己为徒另有图谋，凭谨慎和算计反杀对方，从此带着一只小瓶、一副凡人的资质，在尔虞我诈的修仙界步步为营，走上一条靠隐忍与算计活到最后的修仙路。</p>
+</div>
+</div>
+<div class="pick" id="work-ov-6">
+<div class="pick-body">
+<h4>斗破苍穹</h4>
+<p class="pick-intro">天才少年萧炎十一岁便成为斗者，此后三年功力却不断倒退，被家族冷落，被未婚妻登门退婚。戒指中沉睡的药老灵魂苏醒后，萧炎拜其为师，修习炼药术与焚诀，靠吞噬异火一路变强，最终从“废柴”成长为斗帝。</p>
+</div>
+</div>
+<div class="pick" id="work-ov-7">
+<div class="pick-body">
+<h4>斗罗大陆</h4>
+<p class="pick-intro">唐门外门弟子唐三跳崖后，转生到以武魂为尊的斗罗大陆，在圣魂村觉醒蓝银草与昊天锤双生武魂，拜玉小刚为师，结识小舞与史莱克七怪。从诺丁学院到魂师大赛、海神岛，他一步步从魂士修炼成神，也把唐门的暗器与荣耀带到了这片大陆。</p>
+</div>
+</div>
+</div>
+<p class="works-foot">说明：本页只列卷十四正文提到的头部作品，只提供 Title 与 Introduction，不提供作品链接、二维码或观看入口。简介为公开资料的整理转述，不是平台官方中文文案。</p>
+</div></section>
+
+<section class="view chapter-view" data-chapter-id="6c06db19-514e-573e-9b0d-005efe63a98e" data-legacy-id="" id="p-6c06db19-514e-573e-9b0d-005efe63a98e"><div class="vol-band">
+<span class="vol-tag">卷十五 · 附录</span>
+<p class="vol-lead">研究专题走完，这一卷是给你查的：丹药图鉴按功能排，黑话、源流、关键词和自查表按需翻。不按故事顺序读，遇到不认识的东西再回来查。</p>
+</div>
+<article class="ch">
+<div class="ch-head"><div class="ch-num" data-ch-num="">86</div><div><h3>丹药图鉴：按功能盘点</h3><p class="ch-pos">修仙界没有一种病不能用丹药解决，如果有，就两颗。</p></div></div>
+<ol class="secs" data-secs=""><li><b>86.1</b>疗伤与回气丹</li><li><b>86.2</b>破境丹</li><li><b>86.3</b>延寿与驻颜丹</li><li><b>86.4</b>洗髓与改命丹</li><li><b>86.5</b>毒丹与禁丹</li></ol>
 <ul class="points">
 <li>丹药 924 部（中位 1,050）、炼丹 1,071 部（中位 1,143）——丹药是修仙界第一硬通货。</li>
 <li>延寿 42 部（中位 7,670）、解毒 54 部（中位 2,586）、傀儡 125 部（中位 1,914）是真正带溢价的词；破境、洗髓、丹方都在 1,040 上下。</li>
 <li>买丹先问三句：真不真、过不过期、有没有因果；最贵的不是最好的，是能救急的。</li>
 </ul>
 </article>
-<h3 class="sub-h">正文<span data-range="1">第 73.1–73.5 节</span></h3>
+<h3 class="sub-h">正文<span data-range="1">第 86.1–86.5 节</span></h3>
 <div class="art" data-sec-id="5064afb8-85c0-527c-88cb-b6060ed5791a" data-sec-title="疗伤与回气丹">
-<div class="no">73.1 · 疗伤与回气丹</div>
+<div class="no">86.1 · 疗伤与回气丹</div>
 <p>疗伤丹是修仙界销量第一的东西，也是故事里最常被写坏的东西。「疗伤」113 部，中位 1,043、均值 41.8 万——均值被《灵葫仙缘：凡夫问道》35,636,778 播放及其第二季 3,559,478 播放拉得很高。按功能拆，外伤止血、内伤养气、接骨续脉是三件事：外敷药膏管皮肉，回气丹管灵力枯竭，续脉丹管经脉断裂。数据里「回气」9 部（中位 3,056）、「接骨」1 部、「续脉」2 部——词条很少，因为它们通常只作为主角重伤后的一个道具出现，不会单独撑起一部剧。</p>
 <table>
 <thead><tr><th>功能</th><th>常见叫法</th><th>短剧库命中</th><th>播放中位</th><th>备注</th></tr></thead>
@@ -9306,7 +10845,7 @@ td .arrow{color:var(--gold)}
 </div>
 </div>
 <div class="art" data-sec-id="0c676063-3f1d-5445-8fe6-17e0b5f3341b" data-sec-title="破境丹">
-<div class="no">73.2 · 破境丹</div>
+<div class="no">86.2 · 破境丹</div>
 <p>破境丹是修仙界最像「处方药」的东西：吃对了，一步登天；吃错了，根基报废。「破境」529 部，中位 1,046、均值 9.2 万；「筑基丹」98 部，中位 1,034；「结丹」146 部，中位 1,046；「破障」11 部，中位 1,018。《遮天：第一季》8,670,019 播放、《签到万物，一年金丹》2,824,482 播放、《聚宝仙炉》2,983,501 播放、《从林子里捡到师傅开始修仙》3,652,527 播放——没有一部是「吃颗丹就过关」那么简单。</p>
 <p>破境丹真正的作用是「推一把」，不是「替你走」：你的灵力、经脉、心境、功法都得先到门槛，丹药才有用；根基不稳的人吃了，轻则境界虚浮，重则爆体。它还有抗药性——同一颗丹吃第二次，效果打折；吃多了，体内积丹毒。穿越者若有人递你一颗「保证结丹」的丹，先问五句：什么品阶、谁炼的、吃过几次、有什么禁忌、配什么功法。问不清就别吃——修仙界最贵的一颗丹，往往不是买来的，是吃错的那一颗。</p>
 <div class="drama-cards">
@@ -9350,7 +10889,7 @@ td .arrow{color:var(--gold)}
 </div>
 </div>
 <div class="art" data-sec-id="499dda46-f1e4-53b1-b6f0-e001facf14f0" data-sec-title="延寿与驻颜丹">
-<div class="no">73.3 · 延寿与驻颜丹</div>
+<div class="no">86.3 · 延寿与驻颜丹</div>
 <p>延寿丹是修仙界的硬通货之王：「延寿」42 部，中位 7,670、均值 28.3 万——中位是全盘（1,043）的七倍多；《八十才修仙：圣女上门赐仙缘》10,249,021 播放，《凡人修仙：寿元燃烧逆仙途》219,844 播放，都是把寿元当倒计时。数据里没有写的是：延寿丹有价无市，不是因为它贵，是因为它少；能炼的人少，能等的人少，敢吃的人更少。</p>
 <p>驻颜丹是另一门生意：「驻颜」20 部，中位 1,185、均值 46.4 万——均值被《修仙五十年归来，我成了一家之主》5,619,404 播放和《修仙归来，我带飞儿孙》1,640,570 播放拉高，但中位并不夸张。原因很简单：驻颜只管皮相，不管寿元；看起来二十岁，该老还是要老。穿越者若买延寿丹，先问「延几年、上限几颗、能不能叠加、有没有反噬」；若买驻颜丹，别把它当长生药。修仙界最贵的假货，往往就是「长得像延寿丹」的驻颜丹。</p>
 <div class="drama-cards">
@@ -9394,7 +10933,7 @@ td .arrow{color:var(--gold)}
 </div>
 </div>
 <div class="art" data-sec-id="2387ad78-a096-5d84-a07a-b3bddbd2a2b5" data-sec-title="洗髓与改命丹">
-<div class="no">73.4 · 洗髓与改命丹</div>
+<div class="no">86.4 · 洗髓与改命丹</div>
 <p>洗髓是修仙界最痛的「装修」：排杂质、拓宽经脉、换一口气，把人从里到外翻新一遍。「洗髓」121 部，中位 1,041、均值 5.8 万；《万倍返还：徒弟越强我越强》1,127,681 播放、《凡人修仙：九十九岁觉醒风雷灵根》896,202 播放、《葬神塔！我给师娘解毒后开始无敌》587,384 播放、《测出伪灵根，我靠嘉豪修仙》456,588 播放——洗髓不一定让你变天才，但能让你从「不能练」变成「勉强能练」。</p>
 <p>至于「洗灵根」「改体质」，数据里少得可怜：洗灵根 2 部、改体质 1 部。这不是没人想，是大家都把它写成秘密或骗局——真能改灵根的丹，要么是上古遗物，要么要拿别的东西换：寿命、血脉、别人的灵根，甚至一整个家族的运气。穿越者若被推销「改命丹」，记住一句话：能改命的丹，一定先改你的账本。吃之前先想清楚，你拿什么付；卖你的人，为什么自己不先吃？</p>
 <div class="drama-cards">
@@ -9438,7 +10977,7 @@ td .arrow{color:var(--gold)}
 </div>
 </div>
 <div class="art" data-sec-id="af557d24-659b-5933-aca8-3b9574b46174" data-sec-title="毒丹与禁丹">
-<div class="no">73.5 · 毒丹与禁丹</div>
+<div class="no">86.5 · 毒丹与禁丹</div>
 <p>毒丹是修仙界最诚实的东西：它不承诺长生，只承诺让你死得不明不白。「毒丹」46 部，中位 1,015、均值 8.0 万；「傀儡」125 部，中位 1,914、均值 5.7 万；「禁丹」4 部，「控心」2 部。《天羽寿元，无限增长寿元的我无敌了》2,192,352 播放、《葬神塔！我给师娘解毒后开始无敌》587,384 播放、《风雷入道之九十九岁破凡关》346,854 播放——毒丹的出场，通常不是用来杀人，而是用来证明「有人想让你死」。</p>
 <p>毒丹分几种：急毒，入口即发；慢毒，三年后才见；伪装毒，混在补药里；还有专门坏人道心的毒，让你最信任的人下手。傀儡丹、控心丹更麻烦——它们不只毒身，还夺人的意志，所以多半被列为禁丹。禁丹还有一类：以活人炼丹、夺人寿元、偷人气运，听着就犯忌。穿越者记住三条：一，来历不明的丹不入口；二，要试就让丹药先「验尸」——看颜色、闻气味、用银针或灵器测；三，身上常备解毒丹，不为了吃，为了撑到找解药。若有人请你「试丹」，先问一句：为什么你不试？</p>
 <figure class="fig-in"><img alt="丹房石案上摆着白瓷丹瓶、青玉药盒、铜丹炉与金青朱红丹药，旁边散落灵芝灵草与玉简，窗外远山云气，工笔淡彩插画" src="assets/ch58-danyao.jpg"/><figcaption>丹药图鉴 · 示意插画</figcaption></figure>
@@ -9471,23 +11010,23 @@ td .arrow{color:var(--gold)}
 <li>一名老修士愿以全部家产换你一颗延寿丹，但他曾在宗门里出卖同门。你卖不卖？</li>
 <li>有人送你一枚「洗灵根丹」，条件是替他试一件事。你答应前先问什么？</li>
 </ol>
-<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三未完 · 下一章：修仙黑话与口头禅。丹药认全了，下一步得听懂修仙界怎么说话。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十五未完 · 下一章：修仙黑话与口头禅。丹药认全了，下一步得听懂修仙界怎么说话。</p>
 </div>
 </section>
 
 <section class="view chapter-view" data-chapter-id="c93a5304-76f8-5f8d-baf6-b074c81d4988" data-legacy-id="" id="p-c93a5304-76f8-5f8d-baf6-b074c81d4988">
 <article class="ch">
-<div class="ch-head"><div class="ch-num" data-ch-num="">74</div><div><h3>修仙黑话与口头禅</h3><p class="ch-pos">听懂黑话，才知道对方是在客气还是在威胁。</p></div></div>
-<ol class="secs" data-secs=""><li><b>74.1</b>称呼表</li><li><b>74.2</b>口头禅与名场面台词</li><li><b>74.3</b>发誓与立誓</li><li><b>74.4</b>骂人与威胁</li><li><b>74.5</b>必写场景台词</li></ol>
+<div class="ch-head"><div class="ch-num" data-ch-num="">87</div><div><h3>修仙黑话与口头禅</h3><p class="ch-pos">听懂黑话，才知道对方是在客气还是在威胁。</p></div></div>
+<ol class="secs" data-secs=""><li><b>87.1</b>称呼表</li><li><b>87.2</b>口头禅与名场面台词</li><li><b>87.3</b>发誓与立誓</li><li><b>87.4</b>骂人与威胁</li><li><b>87.5</b>必写场景台词</li></ol>
 <ul class="points">
 <li>修仙界最出名的三句：「道友请留步」「此物与我有缘」「前辈饶命」。</li>
 <li>称呼就是等级：道友、前辈、晚辈、小友、老祖；叫错一句，可能多一个仇人。</li>
 <li>发誓不能乱发：心魔誓、天道誓言、血脉誓言——在修仙界，话是会上账的。</li>
 </ul>
 </article>
-<h3 class="sub-h">正文<span data-range="1">第 74.1–74.5 节</span></h3>
+<h3 class="sub-h">正文<span data-range="1">第 87.1–87.5 节</span></h3>
 <div class="art" data-sec-id="6460dc64-2ac0-53c3-9d90-3784faf19514" data-sec-title="称呼表">
-<div class="no">74.1 · 称呼表</div>
+<div class="no">87.1 · 称呼表</div>
 <p>修仙界的称呼不是礼貌，是定位：我是谁、你是什么境界、咱俩什么关系，全在一句称呼里。短剧库里「老祖」918 部（中位 1,278）、「师尊」1,101 部（中位 1,310）——这两个词比多数招式更常出现，因为它们直接标出权力高低。穿越者落地第一课，不是背境界表，是学会看人下称呼。</p>
 <table>
 <thead><tr><th>称呼</th><th>谁对谁用</th><th>潜台词</th><th>风险与禁忌</th></tr></thead>
@@ -9504,7 +11043,7 @@ td .arrow{color:var(--gold)}
 <p>称呼的原则只有一条：宁可低半辈，不可高半句。你叫一个金丹修士「道友」，他若心情好，只当你没见识；心情不好，就是「竖子无礼」。你叫一个凡人「前辈」，反而显得你懂礼。穿越者若拿不准，就用「前辈」加拱手，至少不会错得离谱；等摸清对方修为、门派、脾气，再决定是叫「道友」还是「老祖」。</p>
 </div>
 <div class="art" data-sec-id="bd1b5239-f8d2-5435-be02-cbb169b29e0a" data-sec-title="口头禅与名场面台词">
-<div class="no">74.2 · 口头禅与名场面台词</div>
+<div class="no">87.2 · 口头禅与名场面台词</div>
 <p>修仙界有些话，听起来是客气，落地是刀。「道友请留步」在库里命中 6 部，「三十年河东」16 部，「前辈饶命」相关 4 部——数量不多，因为它们在短剧里通常出现在简介、对白或名场面里，没法只靠标题统计。但每个看修仙的人都知道下一句是什么：不是好事。</p>
 <table>
 <thead><tr><th>台词</th><th>表面意思</th><th>真实意思</th><th>怎么接</th></tr></thead>
@@ -9520,7 +11059,7 @@ td .arrow{color:var(--gold)}
 <p>这些台词是修仙界的「行业术语」，也是观众的接头暗号。写故事的人别把它们当万能金句：一句「道友请留步」能勾起期待，但接下来如果没有一场像样的拦截，就只剩尬。穿越者若听见「此物与我有缘」，先摸自己的剑，再摸自己的储物袋——判断对方是玩笑、试探还是通知；修仙界很少有人专程跑来跟你幽默。</p>
 </div>
 <div class="art" data-sec-id="8c0993a2-d838-5c18-9df3-6fe2e9720d33" data-sec-title="发誓与立誓">
-<div class="no">74.3 · 发誓与立誓</div>
+<div class="no">87.3 · 发誓与立誓</div>
 <p>修仙界的誓言有三档，分量依次加重：心魔誓——向自己的道心发誓，违背了容易生心魔、境界不稳；天道誓言——向天地立誓，违背了降雷罚、损气运；血脉誓言——以家族、血脉、子孙起誓，违背了祸及后人。数据里「心魔誓」2 部、「天道誓言」2 部、「发誓」27 部（中位 13,516）——词少，但一出现往往就是剧情的转折点。</p>
 <table>
 <thead><tr><th>誓言</th><th>约束什么</th><th>违背后果</th><th>适用场合</th></tr></thead>
@@ -9534,12 +11073,12 @@ td .arrow{color:var(--gold)}
 <p>发誓要写清四件事：谁发、对谁发、发什么、违背了怎么办。别发「我若负你，天打雷劈」这种没写主体的空誓；也别以为心魔誓能管住所有人——修无情道、魔道、邪道的人，未必在乎心魔。穿越者若被人逼着立誓，先拖一拖：把「永远」「绝不」「若违此誓」改成有期限、有范围、有例外的条件；若对方连这个都不许，那他要的不是保证，是把你锁死。</p>
 </div>
 <div class="art" data-sec-id="94d52dd5-30f6-52a8-9678-2e92162f1b18" data-sec-title="骂人与威胁">
-<div class="no">74.4 · 骂人与威胁</div>
+<div class="no">87.4 · 骂人与威胁</div>
 <p>修仙界的狠话，很少带脏字，讲究的是「把你的命、你的师门、你的来世」一起摆上桌。常见的有几路：拿靠山压人——「你可知我师尊是谁」；拿未来威胁——「今日之仇，来日百倍奉还」；拿规则定性——「你已有取死之道」；拿修为羞辱——「区区筑基，也敢在我面前拔剑」。</p>
 <p>这些话听听就好，真打起来，谁话多谁先输。但话里通常有信息：提师尊的，多半真有个师尊，且他打不过你；说「来日百倍奉还」的，多半现在就想跑；说「你已有取死之道」的，往往在给自己找一个动手的借口。穿越者若想放狠话，别学「天亡我也」这种自晦气的话；要打就直说，要谈就报价。修仙界最贵的不是面子，是命；能一句把对方说退，就别多挨一刀。</p>
 </div>
 <div class="art" data-sec-id="87e0d3af-3ca8-5ef1-b5c8-cd2b60039240" data-sec-title="必写场景台词">
-<div class="no">74.5 · 必写场景台词</div>
+<div class="no">87.5 · 必写场景台词</div>
 <p>短剧是「场景」的艺术：拜师、退婚、大比、拍卖、夺宝、渡劫，每个场景都有一套固定台词。写熟了是骨架，写死了是套路。下面这张表给的是「那个场景必须完成的事」，不是让你照抄句子。</p>
 <table>
 <thead><tr><th>场景</th><th>必须完成什么</th><th>潜台词</th><th>一句可用的写法</th></tr></thead>
@@ -9561,23 +11100,23 @@ td .arrow{color:var(--gold)}
 <li>一个魔修要与你结盟，主动说「我以心魔起誓」。这誓言有几分可信？</li>
 <li>你被退婚，对方当众说「三十年河东，三十年河西」。你当场怎么接？</li>
 </ol>
-<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三未完 · 下一章：修仙小说与短剧的源流。黑话会说了，再看看这些话是怎么一代代传下来的。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十五未完 · 下一章：修仙小说与短剧的源流。黑话会说了，再看看这些话是怎么一代代传下来的。</p>
 </div>
 </section>
 
 <section class="view chapter-view" data-chapter-id="6230ee28-5485-5c63-9647-4ecd9b8482df" data-legacy-id="" id="p-6230ee28-5485-5c63-9647-4ecd9b8482df">
 <article class="ch">
-<div class="ch-head"><div class="ch-num" data-ch-num="">75</div><div><h3>修仙小说与短剧的源流</h3><p class="ch-pos">今天的修仙短剧，都是二十年前的小说套路。</p></div></div>
-<ol class="secs" data-secs=""><li><b>75.1</b>修仙小说的源流</li><li><b>75.2</b>修仙小说的流派史</li><li><b>75.3</b>短剧时代的修仙</li><li><b>75.4</b>平台与标签</li><li><b>75.5</b>修仙为什么永远不过时</li></ol>
+<div class="ch-head"><div class="ch-num" data-ch-num="">88</div><div><h3>修仙小说与短剧的源流</h3><p class="ch-pos">今天的修仙短剧，都是二十年前的小说套路。</p></div></div>
+<ol class="secs" data-secs=""><li><b>88.1</b>修仙小说的源流</li><li><b>88.2</b>修仙小说的流派史</li><li><b>88.3</b>短剧时代的修仙</li><li><b>88.4</b>平台与标签</li><li><b>88.5</b>修仙为什么永远不过时</li></ol>
 <ul class="points">
 <li>修仙小说源流：还珠楼主 → 萧潜《飘邈之旅》 → 忘语《凡人修仙传》 → 凡人流时代 → 系统流。</li>
 <li>短剧时代的修仙：系统 5,557 部、传统修仙 5,519 部、都市 3,199 部、女频 2,300 部、穿书 1,533 部。</li>
 <li>平台标签：修仙问道 4,003、修真 4,084、玄幻仙侠 2,725、大男主 3,694、大女主 685。</li>
 </ul>
 </article>
-<h3 class="sub-h">正文<span data-range="1">第 75.1–75.5 节</span></h3>
+<h3 class="sub-h">正文<span data-range="1">第 88.1–88.5 节</span></h3>
 <div class="art" data-sec-id="de4090f5-4be3-578d-bf67-fc165d14e480" data-sec-title="修仙小说的源流">
-<div class="no">75.1 · 修仙小说的源流</div>
+<div class="no">88.1 · 修仙小说的源流</div>
 <p>修仙不是从网络文学开始的。民国还珠楼主的《蜀山剑侠传》把剑仙、飞剑、洞府、转世、劫数写成了一整个宇宙，后来的仙侠小说几乎都在他的地图上添砖。到了网络时代，萧潜的《飘邈之旅》把「修真」做成了一套可升级的体系：旋照、开光、融合、心动、灵寂、元婴、出窍、分神、合体、渡劫、大乘——今天短剧里那些「筑基、金丹、元婴」的黑话，源头在这一脉。</p>
 <p>真正让修仙从「天才的冒险」变成「普通人的挣扎」的，是忘语 2008 年开始连载的《凡人修仙传》。韩立资质平庸、没有靠山、遇事先算退路，靠谨慎、资源和一点点运气往上爬；他开创的「凡人流」把修仙写成一门精打细算的生存学。与此同时，萧鼎的《诛仙》把仙侠和情感写成一体，梦入神机的《佛本是道》把封神、西游、山海经串成「洪荒流」，我吃西红柿、天蚕土豆、辰东、耳根等人又把升级、废柴逆袭、大帝、顺逆之争推到极致。短剧里的每一个「老梗」，背后都有一部长篇在垫着。</p>
 <div class="drama-cards">
@@ -9618,7 +11157,7 @@ td .arrow{color:var(--gold)}
 </div>
 </div>
 <div class="art" data-sec-id="c43caef7-f868-56df-8280-388e130db57b" data-sec-title="修仙小说的流派史">
-<div class="no">75.2 · 修仙小说的流派史</div>
+<div class="no">88.2 · 修仙小说的流派史</div>
 <p>修仙小说有几条主河道：凡人流——资源有限、步步为营，代表作《凡人修仙传》；洪荒流——借盘古、三清、巫妖量劫的现成宇宙，代表作《佛本是道》；废柴逆袭流——退婚、受辱、打脸、翻身，代表作《斗破苍穹》；大帝/洪荒流——以《遮天》为代表，讲一个时代的天才与黑暗动乱；苟道/长生流——不争一时，活得比对手久，在近年的短剧里长成「长生 + 苟住」；系统流——把游戏面板、任务、签到、商城塞进修仙，是短剧时代最大的外挂。</p>
 <table>
 <thead><tr><th>流派</th><th>核心问题</th><th>代表作品</th><th>今天在短剧里变成什么</th></tr></thead>
@@ -9648,17 +11187,17 @@ td .arrow{color:var(--gold)}
 </div>
 </div>
 <div class="art" data-sec-id="53017a62-242f-5945-a376-938e71d84c71" data-sec-title="短剧时代的修仙">
-<div class="no">75.3 · 短剧时代的修仙</div>
+<div class="no">88.3 · 短剧时代的修仙</div>
 <p>这份短剧库收了 23,803 部修仙相关短剧（片名、简介、标签任一命中），按主类分：系统·签到·直播·模拟 5,557 部、传统修仙界·宗门升级 5,519 部、都市·灵气复苏·全球修仙 3,199 部、女频·团宠·师徒 2,300 部、职业流·剑丹器符阵兽 2,061 部、穿书·游戏·快穿 1,533 部、重生·复仇·归来 1,440 部、末世·星际·赛博 1,028 部、空间·种田·家族 827 部、神话·洪荒·封神西游 339 部。传统修仙和系统流几乎平分秋色，都市修仙是第三极。</p>
 <p>短剧时代的修仙，不是把长篇小说压缩，而是把长篇小说「拆成钩子」：三分钟一集，前三十秒必须出事。所以它偏爱系统（一睁眼就有面板）、穿书（一落地就知道剧情）、归来（一回来就有反差）、萌宝（一开口就能萌化全宗）。这些在长篇小说里只是调味料，在短剧里成了主菜。数据里年份分布也很直白：2023 年 9 部、2024 年 117 部、2025 年 1,469 部、2026 年 22,192 部（截至 2026-12-24 的库内记录）——修仙短剧不是慢慢火起来的，是这两年突然铺开的。</p>
 </div>
 <div class="art" data-sec-id="4f4130cb-b705-565a-bde8-8dc84cdfd5f3" data-sec-title="平台与标签">
-<div class="no">75.4 · 平台与标签</div>
+<div class="no">88.4 · 平台与标签</div>
 <p>小说的主战场在起点、番茄等阅读平台，短剧的主战场在红果、番茄等视频平台——平台不同，标签的逻辑也不同。小说标签更像「类型承诺」：凡人流、系统流、洪荒流；短剧标签更像「流量池」：修仙问道 4,003 部、修真 4,084 部、玄幻仙侠 2,725 部、大男主 3,694 部、大女主 685 部、穿越 8,675 部、系统 7,048 部、逆袭 9,074 部。注意这些标签可以叠加，一部剧可能同时挂七八个。</p>
 <p>标签的分布还暴露了受众结构：「大男主」3,694 部，是「大女主」685 部的五倍多；「穿越」8,675 部，比「修仙问道」还多一倍——说明很多观众不是先想看修仙，是先想看「现代人掉进另一个世界」，修仙只是那个世界的布景。穿越者若想判断一个题材热不热，别只看「修仙」两个字，要看它挂在哪个流量池里：挂在系统、穿书、都市、女频，是四种完全不同的生意。</p>
 </div>
 <div class="art" data-sec-id="734f94b1-3a28-5167-a873-d936637d6df0" data-sec-title="修仙为什么永远不过时">
-<div class="no">75.5 · 修仙为什么永远不过时</div>
+<div class="no">88.5 · 修仙为什么永远不过时</div>
 <p>修仙能活这么久，是因为它一次性满足了几个最古老的愿望：不死、变强、被尊重、离开原生阶层、看见更大的世界。它又足够软，能装进任何东西：装系统就是游戏，装穿书就是同人，装都市就是归来，装种田就是经营，装神话就是洪荒。观众换了一茬又一茬，焦虑却差不多：怕老、怕穷、怕被人看不起、怕来不及。</p>
 <p>但修仙也有危险：套路会疲劳，标签会通货膨胀，政策会收紧，AI 会批量生产。真正能留下来的，还是那些把「修仙」当壳、把「人」当核的故事：韩立的谨慎，张小凡的挣扎，叶凡的兄弟，一个凡人想给母亲挣一副药。穿越者若有一天也提笔写修仙，别先想「怎么爽」，先想「这个人为什么非要活那么久」。想明白了，飞剑才有地方可飞。</p>
 <figure class="fig-in"><img alt="幽静藏书阁木案上堆叠线装古书竹简与展开的卷轴，铜油灯暖光，窗外青峰云海与远处仙阁，工笔淡彩插画" src="assets/ch60-yuanliu.jpg"/><figcaption>修仙源流 · 示意插画</figcaption></figure>
@@ -9670,22 +11209,22 @@ td .arrow{color:var(--gold)}
 <li>为什么「系统流」适合短剧，而「凡人流」更适合长篇小说？</li>
 <li>如果让你给明年的修仙短剧找一个新壳，你会从哪一种现实焦虑借力？</li>
 </ol>
-<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三未完 · 下一章：修仙关键词速查。源流知道了，下面把全书名词压缩成一张表。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十五未完 · 下一章：修仙关键词速查。源流知道了，下面把全书名词压缩成一张表。</p>
 </div>
 </section>
 
 <section class="view chapter-view" data-chapter-id="f28d6402-2663-5269-bc32-97d510844ef2" data-legacy-id="" id="p-f28d6402-2663-5269-bc32-97d510844ef2">
 <article class="ch">
-<div class="ch-head"><div class="ch-num" data-ch-num="">76</div><div><h3>修仙关键词速查</h3><p class="ch-pos">最后一页，留给查字典的人。</p></div></div>
-<ol class="secs" data-secs=""><li><b>76.1</b>境界与寿元</li><li><b>76.2</b>灵根与体质</li><li><b>76.3</b>宗门与人物</li><li><b>76.4</b>丹药·法宝·灵兽</li><li><b>76.5</b>流派与外挂</li><li><b>76.6</b>场景与黑话</li></ol>
+<div class="ch-head"><div class="ch-num" data-ch-num="">89</div><div><h3>修仙关键词速查</h3><p class="ch-pos">最后一页，留给查字典的人。</p></div></div>
+<ol class="secs" data-secs=""><li><b>89.1</b>境界与寿元</li><li><b>89.2</b>灵根与体质</li><li><b>89.3</b>宗门与人物</li><li><b>89.4</b>丹药·法宝·灵兽</li><li><b>89.5</b>流派与外挂</li><li><b>89.6</b>场景与黑话</li></ol>
 <ul class="points">
 <li>六大类关键词：境界与寿元、灵根与体质、宗门与人物、丹药与法宝、流派与外挂、场景与黑话。</li>
 <li>每个词条一句话定义，附本书对应章节；不按故事顺序读，遇到再翻。</li>
 </ul>
 </article>
-<h3 class="sub-h">正文<span data-range="1">第 76.1–76.6 节</span></h3>
+<h3 class="sub-h">正文<span data-range="1">第 89.1–89.6 节</span></h3>
 <div class="art" data-sec-id="604248f9-eca1-55f3-b5e6-f3649ffb948e" data-sec-title="境界与寿元">
-<div class="no">76.1 · 境界与寿元</div>
+<div class="no">89.1 · 境界与寿元</div>
 <p>境界是修仙的等级，也是短剧给观众的第一把尺子：谁高谁低，一眼能看懂。不同作者会改名字，但骨架大致是「炼气 → 筑基 → 金丹 → 元婴 → 化神 → 渡劫 → 飞升」。</p>
 <table>
 <thead><tr><th>词条</th><th>一句话解释</th><th>详见</th></tr></thead>
@@ -9702,7 +11241,7 @@ td .arrow{color:var(--gold)}
 </table>
 </div>
 <div class="art" data-sec-id="e792cae1-5d12-57ab-ab37-939b5eb6e625" data-sec-title="灵根与体质">
-<div class="no">76.2 · 灵根与体质</div>
+<div class="no">89.2 · 灵根与体质</div>
 <p>灵根决定「能不能练」，体质决定「练起来是什么样」。短剧最爱用它们给主角发一张明牌：废灵根逆袭，或者万中无一的特殊体质。</p>
 <table>
 <thead><tr><th>词条</th><th>一句话解释</th><th>详见</th></tr></thead>
@@ -9711,7 +11250,7 @@ td .arrow{color:var(--gold)}
 <tr><td>杂灵根 / 五灵根</td><td>五行混杂、修行慢的普通资质，凡人流主角常见起点。</td><td>第 3、13 章</td></tr>
 <tr><td>伪灵根 / 隐藏灵根</td><td>被误测为废材，实际有特殊属性或封印，属于反转伏笔。</td><td>第 3、58 章</td></tr>
 <tr><td>属性灵根</td><td>雷、火、木、风雷等带属性的灵根，决定功法路数。</td><td>第 3、17 章</td></tr>
-<tr><td>洗髓 / 洗灵根</td><td>用丹药或秘法改体质、提资质；痛苦，且常有代价。</td><td>第 73 章</td></tr>
+<tr><td>洗髓 / 洗灵根</td><td>用丹药或秘法改体质、提资质；痛苦，且常有代价。</td><td>第 86 章</td></tr>
 <tr><td>特殊体质</td><td>剑体、道体、仙体、炉鼎体质等，自带加成也自带麻烦。</td><td>第 4、17 章</td></tr>
 <tr><td>炉鼎</td><td>被当作修炼工具的修士；在双修设定里常见，是剥削关系。</td><td>第 17、43 章</td></tr>
 <tr><td>血脉</td><td>家族传承的力量与身份；能带来天赋，也能带来仇家。</td><td>第 44 章</td></tr>
@@ -9719,7 +11258,7 @@ td .arrow{color:var(--gold)}
 </table>
 </div>
 <div class="art" data-sec-id="0a97814e-0ad7-5720-b959-90a76c578c94" data-sec-title="宗门与人物">
-<div class="no">76.3 · 宗门与人物</div>
+<div class="no">89.3 · 宗门与人物</div>
 <p>宗门是修仙界的公司，也是短剧最省事的舞台：有等级、有任务、有考核、有派系，人物一进门就有戏。</p>
 <table>
 <thead><tr><th>词条</th><th>一句话解释</th><th>详见</th></tr></thead>
@@ -9736,15 +11275,15 @@ td .arrow{color:var(--gold)}
 </table>
 </div>
 <div class="art" data-sec-id="e9d4c3dc-b530-536b-9446-bad50bdda3b9" data-sec-title="丹药·法宝·灵兽">
-<div class="no">76.4 · 丹药·法宝·灵兽</div>
+<div class="no">89.4 · 丹药·法宝·灵兽</div>
 <p>丹、器、符、阵、兽，是修仙界的五门手艺，也是穿越者最可能用来立足的硬技能。</p>
 <table>
 <thead><tr><th>词条</th><th>一句话解释</th><th>详见</th></tr></thead>
 <tbody>
 <tr><td>丹药 / 丹方 / 丹炉 / 丹毒</td><td>丹药是消耗品；丹方是配方；丹炉是设备；丹毒是乱吃的账。</td><td>第 32、58 章</td></tr>
-<tr><td>破境丹 / 筑基丹</td><td>帮助突破境界门槛，但基础不牢会反噬，吃多了有抗药性。</td><td>第 73 章</td></tr>
-<tr><td>延寿丹 / 驻颜丹</td><td>延寿丹加寿元，驻颜丹只改容貌；两个不要混着买。</td><td>第 73 章</td></tr>
-<tr><td>洗髓丹 / 毒丹 / 禁丹</td><td>洗髓改体质；毒丹伤人；禁丹以人、寿元、气运为材料。</td><td>第 73 章</td></tr>
+<tr><td>破境丹 / 筑基丹</td><td>帮助突破境界门槛，但基础不牢会反噬，吃多了有抗药性。</td><td>第 86 章</td></tr>
+<tr><td>延寿丹 / 驻颜丹</td><td>延寿丹加寿元，驻颜丹只改容貌；两个不要混着买。</td><td>第 86 章</td></tr>
+<tr><td>洗髓丹 / 毒丹 / 禁丹</td><td>洗髓改体质；毒丹伤人；禁丹以人、寿元、气运为材料。</td><td>第 86 章</td></tr>
 <tr><td>法宝</td><td>飞剑、宝塔、钟、镜、鼎等器物；可攻可守，也能认主。</td><td>第 33 章</td></tr>
 <tr><td>符箓 / 阵法</td><td>把法术预先存进符纸或阵盘；打不过就画符布阵。</td><td>第 34 章</td></tr>
 <tr><td>传送阵</td><td>阵法的一种，用来跳地图；不是免费的，需要灵石与坐标。</td><td>第 34、35 章</td></tr>
@@ -9754,7 +11293,7 @@ td .arrow{color:var(--gold)}
 </table>
 </div>
 <div class="art" data-sec-id="8b77eb94-ba05-559a-afff-987e8ba53968" data-sec-title="流派与外挂">
-<div class="no">76.5 · 流派与外挂</div>
+<div class="no">89.5 · 流派与外挂</div>
 <p>流派是故事的套路，外挂是主角的金手指。短剧把它们拆成标签，观众一眼就知道自己要看什么。</p>
 <table>
 <thead><tr><th>词条</th><th>一句话解释</th><th>详见</th></tr></thead>
@@ -9774,7 +11313,7 @@ td .arrow{color:var(--gold)}
 </table>
 </div>
 <div class="art" data-sec-id="d404f10e-c8f1-5ce2-8d02-3a92013c7cf5" data-sec-title="场景与黑话">
-<div class="no">76.6 · 场景与黑话</div>
+<div class="no">89.6 · 场景与黑话</div>
 <p>最后是短剧里的固定场景和口头禅：它们像积木，搭得好是节奏，搭不好就是套路。</p>
 <table>
 <thead><tr><th>词条</th><th>一句话解释</th><th>详见</th></tr></thead>
@@ -9787,8 +11326,8 @@ td .arrow{color:var(--gold)}
 <tr><td>因果 / 气运 / 功德</td><td>因果是欠账，气运是运气，功德是攒下的善缘；都能被钻空子。</td><td>第 55 章</td></tr>
 <tr><td>天道</td><td>世界的意志或规则；不一定公平，但一定记账。</td><td>第 55 章</td></tr>
 <tr><td>逆天改命 / 打脸</td><td>不服既定命运；打脸是情绪收据，不是人生目标。</td><td>第 56 章</td></tr>
-<tr><td>道友 / 前辈 / 老祖</td><td>称呼就是等级；宁可低半辈，不可高半句。</td><td>第 74 章</td></tr>
-<tr><td>「道友请留步」「此物与我有缘」</td><td>修仙界最出名的两句「客气话」；听见就要摸剑。</td><td>第 74 章</td></tr>
+<tr><td>道友 / 前辈 / 老祖</td><td>称呼就是等级；宁可低半辈，不可高半句。</td><td>第 87 章</td></tr>
+<tr><td>「道友请留步」「此物与我有缘」</td><td>修仙界最出名的两句「客气话」；听见就要摸剑。</td><td>第 87 章</td></tr>
 </tbody>
 </table>
 <figure class="fig-in"><img alt="藏书阁深处书架摆满卷轴玉简，白衣修士提灯查阅，案上摊开星图，光点如索引漂浮，工笔淡彩插画" src="assets/ch61-sucha.jpg"/><figcaption>关键词速查 · 示意插画</figcaption></figure>
@@ -9800,23 +11339,23 @@ td .arrow{color:var(--gold)}
 <li>「法宝」和「灵宝」只差一个字，价格差十倍。你买哪个？先问什么？</li>
 <li>有人告诉你「因果可以还，气运可以借」。你会不会心动？</li>
 </ol>
-<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三未完 · 下一章：修仙界生存自查表。词都认识了，最后检查一遍：你真的准备好了吗？</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十五未完 · 下一章：修仙界生存自查表。词都认识了，最后检查一遍：你真的准备好了吗？</p>
 </div>
 </section>
 
 <section class="view chapter-view" data-chapter-id="4498ac53-c6de-52ab-bd57-7911543d8d9b" data-legacy-id="" id="p-4498ac53-c6de-52ab-bd57-7911543d8d9b">
 <article class="ch">
-<div class="ch-head"><div class="ch-num" data-ch-num="">77</div><div><h3>修仙界生存自查表</h3><p class="ch-pos">书到这里就结束了，你的修仙考卷才刚开始。</p></div></div>
-<ol class="secs" data-secs=""><li><b>77.1</b>落地自查</li><li><b>77.2</b>身份自查</li><li><b>77.3</b>修行自查</li><li><b>77.4</b>生存自查</li><li><b>77.5</b>终局自查</li></ol>
+<div class="ch-head"><div class="ch-num" data-ch-num="">90</div><div><h3>修仙界生存自查表</h3><p class="ch-pos">书到这里就结束了，你的修仙考卷才刚开始。</p></div></div>
+<ol class="secs" data-secs=""><li><b>90.1</b>落地自查</li><li><b>90.2</b>身份自查</li><li><b>90.3</b>修行自查</li><li><b>90.4</b>生存自查</li><li><b>90.5</b>终局自查</li></ol>
 <ul class="points">
 <li>初到修仙界的五个问题：我在哪、我是谁、谁会杀我、我的靠山是谁、我的退路在哪。</li>
 <li>五张表逐项打勾：落地、身份、修行、生存、终局；答不出的，就是你下一步要补的课。</li>
 <li>最后一句：修仙不是逃离人间，是带着人间一起走。</li>
 </ul>
 </article>
-<h3 class="sub-h">正文<span data-range="1">第 77.1–77.5 节</span></h3>
+<h3 class="sub-h">正文<span data-range="1">第 90.1–90.5 节</span></h3>
 <div class="art" data-sec-id="b7227e62-e330-5ed3-a5a1-2977acca8064" data-sec-title="落地自查">
-<div class="no">77.1 · 落地自查</div>
+<div class="no">90.1 · 落地自查</div>
 <p>落地第一夜，不考你有多强，只考你会不会看环境。修仙界没有导航，也没有 110；先确认自己是不是在别人写的剧本里活不过第一章。</p>
 <table>
 <thead><tr><th>自查项</th><th>要确认什么</th><th>危险信号</th></tr></thead>
@@ -9832,7 +11371,7 @@ td .arrow{color:var(--gold)}
 </table>
 </div>
 <div class="art" data-sec-id="4d7fcf91-7201-53ae-8023-d129a510ad5b" data-sec-title="身份自查">
-<div class="no">77.2 · 身份自查</div>
+<div class="no">90.2 · 身份自查</div>
 <p>修仙界最值钱的不是修为，是身份。你是谁家的、师承何处、身上有没有婚约和债，决定别人怎么对你，也决定你死了有没有人找。</p>
 <table>
 <thead><tr><th>自查项</th><th>要确认什么</th><th>危险信号</th></tr></thead>
@@ -9848,7 +11387,7 @@ td .arrow{color:var(--gold)}
 </table>
 </div>
 <div class="art" data-sec-id="f60a6fd9-0d92-5c4a-850d-7c0c71821bc9" data-sec-title="修行自查">
-<div class="no">77.3 · 修行自查</div>
+<div class="no">90.3 · 修行自查</div>
 <p>修仙不是「练得越猛越好」，是「知道自己能练什么、缺什么、要多久」。修行上的坑，多半不是敌人挖的，是自己跳的。</p>
 <table>
 <thead><tr><th>自查项</th><th>要确认什么</th><th>危险信号</th></tr></thead>
@@ -9864,7 +11403,7 @@ td .arrow{color:var(--gold)}
 </table>
 </div>
 <div class="art" data-sec-id="413cd67b-4d9c-53f6-89c0-4bf4ef752f67" data-sec-title="生存自查">
-<div class="no">77.4 · 生存自查</div>
+<div class="no">90.4 · 生存自查</div>
 <p>修仙界的生存线，说到底是三句话：有饭吃、有人罩、有路跑。少一条都能活，三条全少，就离死不远了。</p>
 <table>
 <thead><tr><th>自查项</th><th>要确认什么</th><th>危险信号</th></tr></thead>
@@ -9880,7 +11419,7 @@ td .arrow{color:var(--gold)}
 </table>
 </div>
 <div class="art" data-sec-id="7e54864a-bdb6-5a83-b39f-41ba0d2a7b43" data-sec-title="终局自查">
-<div class="no">77.5 · 终局自查</div>
+<div class="no">90.5 · 终局自查</div>
 <p>最后一页不讲功法，讲你。修仙修到最后，不是问「你有多强」，是问「你还记得自己为什么上路吗」。五张表填完，这张最难。</p>
 <table>
 <thead><tr><th>自查项</th><th>要确认什么</th><th>危险信号</th></tr></thead>
@@ -9903,7 +11442,7 @@ td .arrow{color:var(--gold)}
 <li>你发现自己的身份是「被退婚的废柴」，原主还欠了宗门三百贡献点。你先还债还是先修炼？</li>
 <li>你已修到元婴，却发现自己活得很不快乐。你接下来会做什么？</li>
 </ol>
-<p class="muted" style="font-size:13px;margin:10px 0 0">卷十三完 · 全书完。修仙指南到这里收笔；愿你在自己的世界里，先活得像个人，再谈飞升。</p>
+<p class="muted" style="font-size:13px;margin:10px 0 0">卷十五完 · 全书完。修仙指南到这里收笔；愿你在自己的世界里，先活得像个人，再谈飞升。</p>
 </div>
 </section>
       <div class="pager" id="pager">

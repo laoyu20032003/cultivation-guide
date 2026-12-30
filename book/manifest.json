@@ -424,6 +424,88 @@
       ]
     },
     {
+      "id": "bc73250d-a631-4f87-b903-33dc1748d202",
+      "name": "研究专题",
+      "intro_file": "volumes/bc73250d-a631-4f87-b903-33dc1748d202.html",
+      "chapters": [
+        {
+          "id": "22dec8c1-27f7-4db6-98db-2c5a8cf8477a",
+          "file": "chapters/22dec8c1-27f7-4db6-98db-2c5a8cf8477a.html"
+        },
+        {
+          "id": "73db1cec-f84e-4567-a3e8-d2a2430bd3d6",
+          "file": "chapters/73db1cec-f84e-4567-a3e8-d2a2430bd3d6.html"
+        },
+        {
+          "id": "252f30c3-b51a-4f7c-a775-ab5925c470bb",
+          "file": "chapters/252f30c3-b51a-4f7c-a775-ab5925c470bb.html"
+        },
+        {
+          "id": "628a3190-670e-4b33-b19f-5ee5a0c53748",
+          "file": "chapters/628a3190-670e-4b33-b19f-5ee5a0c53748.html"
+        },
+        {
+          "id": "12d539a1-889d-49fb-be90-a634a9b803a8",
+          "file": "chapters/12d539a1-889d-49fb-be90-a634a9b803a8.html"
+        },
+        {
+          "id": "5274c556-f493-46ef-8ef5-c0a5cfe92a5a",
+          "file": "chapters/5274c556-f493-46ef-8ef5-c0a5cfe92a5a.html"
+        }
+      ],
+      "extras": [
+        {
+          "id": "volworks-bc73250d",
+          "file": "volumes/bc73250d-a631-4f87-b903-33dc1748d202-works.html",
+          "nav_title": "本卷提到的作品",
+          "badge": "47 部"
+        }
+      ]
+    },
+    {
+      "id": "2d386275-af33-4772-9301-5a791237fe3b",
+      "name": "短剧出海",
+      "intro_file": "volumes/2d386275-af33-4772-9301-5a791237fe3b.html",
+      "chapters": [
+        {
+          "id": "41b99773-e99c-4012-b94c-81183d54f3a7",
+          "file": "chapters/41b99773-e99c-4012-b94c-81183d54f3a7.html"
+        },
+        {
+          "id": "5767f36b-3d1d-40c4-9b5d-0c8f64432e50",
+          "file": "chapters/5767f36b-3d1d-40c4-9b5d-0c8f64432e50.html"
+        },
+        {
+          "id": "759d08dc-face-4c34-9948-babe128564ac",
+          "file": "chapters/759d08dc-face-4c34-9948-babe128564ac.html"
+        },
+        {
+          "id": "6168032b-29d6-493a-98c3-137711f66707",
+          "file": "chapters/6168032b-29d6-493a-98c3-137711f66707.html"
+        },
+        {
+          "id": "cad78682-be89-4281-884e-cadec4b33087",
+          "file": "chapters/cad78682-be89-4281-884e-cadec4b33087.html"
+        },
+        {
+          "id": "a3ced59e-91a4-49c2-b6fc-5d955afdadc1",
+          "file": "chapters/a3ced59e-91a4-49c2-b6fc-5d955afdadc1.html"
+        },
+        {
+          "id": "615d3f27-9b39-42de-a5e4-f295037baea1",
+          "file": "chapters/615d3f27-9b39-42de-a5e4-f295037baea1.html"
+        }
+      ],
+      "extras": [
+        {
+          "id": "volworks-2d386275",
+          "file": "volumes/2d386275-af33-4772-9301-5a791237fe3b-works.html",
+          "nav_title": "本卷提到的作品",
+          "badge": "7 部"
+        }
+      ]
+    },
+    {
       "id": "a4b5d6ea-7e8e-5cbe-87a8-06ffd4a13bea",
       "name": "附录",
       "intro_file": "volumes/a4b5d6ea-7e8e-5cbe-87a8-06ffd4a13bea.html",
