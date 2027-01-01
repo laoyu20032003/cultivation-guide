@@ -1,7 +1,7 @@
 {
-  "version": 1,
-  "title": "修仙指南 · 第 0.4 版 · 看剧版",
-  "edition": "第 0.4 版 · 看剧版",
+  "version": 3,
+  "title": "修仙指南 · 第 1.3 版 · 平台运营与政策版",
+  "edition": "第 1.4 版 · 网文收束版",
   "frontmatter": [
     {
       "id": "p-cover",
@@ -338,10 +338,73 @@
       ]
     },
     {
+      "id": "a2e5f402-31bd-5be1-b628-9b1bbd15944a",
+      "name": "修仙界运转",
+      "intro_file": "volumes/a2e5f402-31bd-5be1-b628-9b1bbd15944a.html",
+      "chapters": [
+        {
+          "id": "ab99d217-f636-5aca-b093-1edb7fa74c04",
+          "file": "chapters/ab99d217-f636-5aca-b093-1edb7fa74c04.html"
+        },
+        {
+          "id": "506d07e6-0105-564b-887b-7a02a49c9034",
+          "file": "chapters/506d07e6-0105-564b-887b-7a02a49c9034.html"
+        },
+        {
+          "id": "b0cb0746-94fc-5021-8008-d73de004132b",
+          "file": "chapters/b0cb0746-94fc-5021-8008-d73de004132b.html"
+        },
+        {
+          "id": "e2c0c3d6-2175-51b2-acc1-b4ba72b2d00d",
+          "file": "chapters/e2c0c3d6-2175-51b2-acc1-b4ba72b2d00d.html"
+        },
+        {
+          "id": "026d59a2-0310-5c81-8be1-38d8cdcf2dc5",
+          "file": "chapters/026d59a2-0310-5c81-8be1-38d8cdcf2dc5.html"
+        },
+        {
+          "id": "5b1b54bc-ab8d-58ec-83ee-385a5fa7520c",
+          "file": "chapters/5b1b54bc-ab8d-58ec-83ee-385a5fa7520c.html"
+        },
+        {
+          "id": "7c631a0d-bbb7-5cd1-97d7-8aa93c6aaa6a",
+          "file": "chapters/7c631a0d-bbb7-5cd1-97d7-8aa93c6aaa6a.html"
+        },
+        {
+          "id": "62b3dc33-d99c-4934-b5c3-82d40a18f24f",
+          "file": "chapters/62b3dc33-d99c-4934-b5c3-82d40a18f24f.html"
+        },
+        {
+          "id": "983f871a-b115-40b5-936f-380d075cc302",
+          "file": "chapters/983f871a-b115-40b5-936f-380d075cc302.html"
+        },
+        {
+          "id": "7d6a43c1-1add-455d-9caf-bffd4ceda474",
+          "file": "chapters/7d6a43c1-1add-455d-9caf-bffd4ceda474.html"
+        }
+      ]
+    },
+    {
       "id": "2b90de5b-4613-41c3-be80-5f350a1baae2",
-      "name": "短剧研究",
+      "name": "短剧平台与大盘",
       "intro_file": "volumes/0ddcdff0-8f28-48cf-9821-b0aef4a61fae.html",
       "chapters": [
+        {
+          "id": "0f47f69d-a9a6-4be9-935b-9a28d95a8da5",
+          "file": "chapters/0f47f69d-a9a6-4be9-935b-9a28d95a8da5.html"
+        },
+        {
+          "id": "0e04f729-e558-4b70-b946-4a198964107c",
+          "file": "chapters/0e04f729-e558-4b70-b946-4a198964107c.html"
+        },
+        {
+          "id": "b4583912-335f-428a-b5f2-5ae6dc0bfb94",
+          "file": "chapters/b4583912-335f-428a-b5f2-5ae6dc0bfb94.html"
+        },
+        {
+          "id": "9e26a6d6-021d-49b4-8a65-b289eb8ad98e",
+          "file": "chapters/9e26a6d6-021d-49b4-8a65-b289eb8ad98e.html"
+        },
         {
           "id": "7dff784d-4337-45eb-bf10-da022e8169ab",
           "file": "chapters/7dff784d-4337-45eb-bf10-da022e8169ab.html"
@@ -359,16 +422,8 @@
           "file": "chapters/312371e6-abfe-4524-8201-062ca2c427f4.html"
         },
         {
-          "id": "8712509f-bfd1-400a-a983-69c6ae6030fc",
-          "file": "chapters/8712509f-bfd1-400a-a983-69c6ae6030fc.html"
-        },
-        {
-          "id": "33c9ec89-4c9f-40ed-a722-8190f5840b6e",
-          "file": "chapters/33c9ec89-4c9f-40ed-a722-8190f5840b6e.html"
-        },
-        {
-          "id": "7beac7cb-af5e-43be-94a2-7533dd764b1b",
-          "file": "chapters/7beac7cb-af5e-43be-94a2-7533dd764b1b.html"
+          "id": "22dec8c1-27f7-4db6-98db-2c5a8cf8477a",
+          "file": "chapters/22dec8c1-27f7-4db6-98db-2c5a8cf8477a.html"
         }
       ],
       "extras": [
@@ -376,15 +431,19 @@
           "id": "volworks-2b90de5b",
           "file": "volumes/2b90de5b-4613-41c3-be80-5f350a1baae2-works.html",
           "nav_title": "本卷提到的作品",
-          "badge": "92 部"
+          "badge": "74 部"
         }
       ]
     },
     {
       "id": "aacd72e2-958b-4e88-88c3-c353ba6c639e",
-      "name": "题材研究",
+      "name": "短剧题材：主流类型",
       "intro_file": "volumes/aacd72e2-958b-4e88-88c3-c353ba6c639e.html",
       "chapters": [
+        {
+          "id": "7beac7cb-af5e-43be-94a2-7533dd764b1b",
+          "file": "chapters/7beac7cb-af5e-43be-94a2-7533dd764b1b.html"
+        },
         {
           "id": "9d43ecf9-0c5e-4704-a9a5-12bccbc1efa1",
           "file": "chapters/9d43ecf9-0c5e-4704-a9a5-12bccbc1efa1.html"
@@ -397,6 +456,25 @@
           "id": "858ffce3-241f-4172-8e2e-d7c4fcd9c94f",
           "file": "chapters/858ffce3-241f-4172-8e2e-d7c4fcd9c94f.html"
         },
+        {
+          "id": "73db1cec-f84e-4567-a3e8-d2a2430bd3d6",
+          "file": "chapters/73db1cec-f84e-4567-a3e8-d2a2430bd3d6.html"
+        }
+      ],
+      "extras": [
+        {
+          "id": "volworks-aacd72e2",
+          "file": "volumes/aacd72e2-958b-4e88-88c3-c353ba6c639e-works.html",
+          "nav_title": "本卷提到的作品",
+          "badge": "55 部"
+        }
+      ]
+    },
+    {
+      "id": "bc73250d-a631-4f87-b903-33dc1748d202",
+      "name": "短剧题材：人群与垂类",
+      "intro_file": "volumes/bc73250d-a631-4f87-b903-33dc1748d202.html",
+      "chapters": [
         {
           "id": "2e2f21b6-f7ea-4b78-8543-0a62a71eb883",
           "file": "chapters/2e2f21b6-f7ea-4b78-8543-0a62a71eb883.html"
@@ -412,41 +490,6 @@
         {
           "id": "2f2f1eb0-1e47-49d7-81fb-2beb9c7d34c6",
           "file": "chapters/2f2f1eb0-1e47-49d7-81fb-2beb9c7d34c6.html"
-        }
-      ],
-      "extras": [
-        {
-          "id": "volworks-aacd72e2",
-          "file": "volumes/aacd72e2-958b-4e88-88c3-c353ba6c639e-works.html",
-          "nav_title": "本卷提到的作品",
-          "badge": "116 部"
-        }
-      ]
-    },
-    {
-      "id": "bc73250d-a631-4f87-b903-33dc1748d202",
-      "name": "研究专题",
-      "intro_file": "volumes/bc73250d-a631-4f87-b903-33dc1748d202.html",
-      "chapters": [
-        {
-          "id": "22dec8c1-27f7-4db6-98db-2c5a8cf8477a",
-          "file": "chapters/22dec8c1-27f7-4db6-98db-2c5a8cf8477a.html"
-        },
-        {
-          "id": "73db1cec-f84e-4567-a3e8-d2a2430bd3d6",
-          "file": "chapters/73db1cec-f84e-4567-a3e8-d2a2430bd3d6.html"
-        },
-        {
-          "id": "252f30c3-b51a-4f7c-a775-ab5925c470bb",
-          "file": "chapters/252f30c3-b51a-4f7c-a775-ab5925c470bb.html"
-        },
-        {
-          "id": "628a3190-670e-4b33-b19f-5ee5a0c53748",
-          "file": "chapters/628a3190-670e-4b33-b19f-5ee5a0c53748.html"
-        },
-        {
-          "id": "12d539a1-889d-49fb-be90-a634a9b803a8",
-          "file": "chapters/12d539a1-889d-49fb-be90-a634a9b803a8.html"
         },
         {
           "id": "5274c556-f493-46ef-8ef5-c0a5cfe92a5a",
@@ -458,7 +501,42 @@
           "id": "volworks-bc73250d",
           "file": "volumes/bc73250d-a631-4f87-b903-33dc1748d202-works.html",
           "nav_title": "本卷提到的作品",
-          "badge": "47 部"
+          "badge": "96 部"
+        }
+      ]
+    },
+    {
+      "id": "b34809c5-7397-413f-8099-76b413e05547",
+      "name": "短剧写法与制作",
+      "intro_file": "volumes/b34809c5-7397-413f-8099-76b413e05547.html",
+      "chapters": [
+        {
+          "id": "8712509f-bfd1-400a-a983-69c6ae6030fc",
+          "file": "chapters/8712509f-bfd1-400a-a983-69c6ae6030fc.html"
+        },
+        {
+          "id": "33c9ec89-4c9f-40ed-a722-8190f5840b6e",
+          "file": "chapters/33c9ec89-4c9f-40ed-a722-8190f5840b6e.html"
+        },
+        {
+          "id": "628a3190-670e-4b33-b19f-5ee5a0c53748",
+          "file": "chapters/628a3190-670e-4b33-b19f-5ee5a0c53748.html"
+        },
+        {
+          "id": "12d539a1-889d-49fb-be90-a634a9b803a8",
+          "file": "chapters/12d539a1-889d-49fb-be90-a634a9b803a8.html"
+        },
+        {
+          "id": "252f30c3-b51a-4f7c-a775-ab5925c470bb",
+          "file": "chapters/252f30c3-b51a-4f7c-a775-ab5925c470bb.html"
+        }
+      ],
+      "extras": [
+        {
+          "id": "volworks-b34809c5",
+          "file": "volumes/b34809c5-7397-413f-8099-76b413e05547-works.html",
+          "nav_title": "本卷提到的作品",
+          "badge": "45 部"
         }
       ]
     },
@@ -501,7 +579,120 @@
           "id": "volworks-2d386275",
           "file": "volumes/2d386275-af33-4772-9301-5a791237fe3b-works.html",
           "nav_title": "本卷提到的作品",
-          "badge": "7 部"
+          "badge": "12 部"
+        }
+      ]
+    },
+    {
+      "id": "dc67e5c6-dcf5-4bae-ad76-97715e65c13f",
+      "name": "网文研究",
+      "intro_file": "volumes/dc67e5c6-dcf5-4bae-ad76-97715e65c13f.html",
+      "chapters": [
+        {
+          "id": "5d5634b2-6c7f-46d9-9f0d-5898e8325c4e",
+          "file": "chapters/5d5634b2-6c7f-46d9-9f0d-5898e8325c4e.html"
+        },
+        {
+          "id": "22318fa0-4adc-4b7e-971a-0946fffcdc4d",
+          "file": "chapters/22318fa0-4adc-4b7e-971a-0946fffcdc4d.html"
+        },
+        {
+          "id": "87842dea-c869-4eb6-bbe0-831ae4af1ca4",
+          "file": "chapters/87842dea-c869-4eb6-bbe0-831ae4af1ca4.html"
+        },
+        {
+          "id": "7c034fcd-1f10-403b-9ccd-779b225f11f3",
+          "file": "chapters/7c034fcd-1f10-403b-9ccd-779b225f11f3.html"
+        },
+        {
+          "id": "b4140652-a653-455d-b554-5600e5a36da1",
+          "file": "chapters/b4140652-a653-455d-b554-5600e5a36da1.html"
+        },
+        {
+          "id": "1ec63b3c-2b20-406c-b02f-bc6b39a1fc01",
+          "file": "chapters/1ec63b3c-2b20-406c-b02f-bc6b39a1fc01.html"
+        }
+      ]
+    },
+    {
+      "id": "9d8c25a3-86a8-455f-bd3f-9ba8ca279ed7",
+      "name": "修仙动画与仙侠长剧",
+      "intro_file": "volumes/9d8c25a3-86a8-455f-bd3f-9ba8ca279ed7.html",
+      "chapters": [
+        {
+          "id": "71114eb3-fa47-42c1-9f4c-57d061c8800f",
+          "file": "chapters/71114eb3-fa47-42c1-9f4c-57d061c8800f.html"
+        },
+        {
+          "id": "fefdf68c-9ae2-4c5e-934c-30ed6977e525",
+          "file": "chapters/fefdf68c-9ae2-4c5e-934c-30ed6977e525.html"
+        },
+        {
+          "id": "29b9f31e-30c2-41ae-9c7d-c40a3f0e8b6d",
+          "file": "chapters/29b9f31e-30c2-41ae-9c7d-c40a3f0e8b6d.html"
+        },
+        {
+          "id": "31a4dfb2-0266-4a12-8f29-f32867e7480a",
+          "file": "chapters/31a4dfb2-0266-4a12-8f29-f32867e7480a.html"
+        },
+        {
+          "id": "86dc8a80-0172-453e-8266-14dc557ca8cc",
+          "file": "chapters/86dc8a80-0172-453e-8266-14dc557ca8cc.html"
+        },
+        {
+          "id": "3b583b74-12b8-4205-9906-eb36abfd05b0",
+          "file": "chapters/3b583b74-12b8-4205-9906-eb36abfd05b0.html"
+        }
+      ]
+    },
+    {
+      "id": "911ea96e-2942-455b-ab4f-5c023bc4701f",
+      "name": "修仙也是一种游戏",
+      "intro_file": "volumes/911ea96e-2942-455b-ab4f-5c023bc4701f.html",
+      "chapters": [
+        {
+          "id": "d3a367cb-dc1d-4b36-9659-8cd4c89f34cd",
+          "file": "chapters/d3a367cb-dc1d-4b36-9659-8cd4c89f34cd.html"
+        },
+        {
+          "id": "362c1626-9321-463d-bc4e-7b2e06b896ab",
+          "file": "chapters/362c1626-9321-463d-bc4e-7b2e06b896ab.html"
+        },
+        {
+          "id": "59fa3fdf-05fe-4e7e-b6b5-e381a3125edf",
+          "file": "chapters/59fa3fdf-05fe-4e7e-b6b5-e381a3125edf.html"
+        },
+        {
+          "id": "4c24e9e2-bdb0-487a-86d3-03302bc66bea",
+          "file": "chapters/4c24e9e2-bdb0-487a-86d3-03302bc66bea.html"
+        },
+        {
+          "id": "aa6a461c-068a-48d8-a101-618204eae028",
+          "file": "chapters/aa6a461c-068a-48d8-a101-618204eae028.html"
+        },
+        {
+          "id": "b6899b44-4ae8-4944-a8fe-0bf0b4682d4b",
+          "file": "chapters/b6899b44-4ae8-4944-a8fe-0bf0b4682d4b.html"
+        },
+        {
+          "id": "528b0523-073a-4f8e-bb78-192adcfe525f",
+          "file": "chapters/528b0523-073a-4f8e-bb78-192adcfe525f.html"
+        },
+        {
+          "id": "579b6fc1-947a-47f5-8f43-464f074a6e12",
+          "file": "chapters/579b6fc1-947a-47f5-8f43-464f074a6e12.html"
+        },
+        {
+          "id": "5d801f34-09f7-4622-9af1-619fb4c33dba",
+          "file": "chapters/5d801f34-09f7-4622-9af1-619fb4c33dba.html"
+        },
+        {
+          "id": "2939e7fe-8757-46ac-adf6-04b32ceef89c",
+          "file": "chapters/2939e7fe-8757-46ac-adf6-04b32ceef89c.html"
+        },
+        {
+          "id": "56102fa3-d2b7-4a03-9bf5-0e367de0c554",
+          "file": "chapters/56102fa3-d2b7-4a03-9bf5-0e367de0c554.html"
         }
       ]
     },

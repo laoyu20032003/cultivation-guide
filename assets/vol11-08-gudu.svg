@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="孤独的修士独自在山巅盘坐打坐，四周空无一人，只有空山、云雾和一棵枯树">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f8f1df"/>
+<stop offset="0.55" stop-color="#f1dfc2"/>
+<stop offset="1" stop-color="#dfc49e"/>
+</linearGradient>
+<radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#fff4d6" stop-opacity="0.95"/>
+<stop offset="0.55" stop-color="#f6ddb1" stop-opacity="0.45"/>
+<stop offset="1" stop-color="#f6ddb1" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="cliff" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#405a53"/>
+<stop offset="1" stop-color="#223733"/>
+</linearGradient>
+<linearGradient id="robe" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#3a5c54"/>
+<stop offset="1" stop-color="#1b322e"/>
+</linearGradient>
+<linearGradient id="cloudSea" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f8f1df" stop-opacity="0.15"/>
+<stop offset="0.55" stop-color="#e8dcc4" stop-opacity="0.72"/>
+<stop offset="1" stop-color="#c7b99d" stop-opacity="0.9"/>
+</linearGradient>
+<filter id="blurMist"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+
+<rect width="1200" height="680" fill="url(#sky)"/>
+
+<!-- sun -->
+<circle cx="930" cy="170" r="180" fill="url(#sunGlow)"/>
+<circle cx="930" cy="170" r="68" fill="#f8e7c4" opacity="0.9"/>
+
+<!-- birds -->
+<g fill="none" stroke="#5b6e66" stroke-width="2" stroke-linecap="round" opacity="0.6">
+<path d="M700 188 q10 -9 20 0 q10 -9 20 0"/>
+<path d="M762 154 q8 -7 16 0 q8 -7 16 0"/>
+<path d="M654 236 q7 -6 14 0 q7 -6 14 0"/>
+</g>
+
+<!-- far empty mountains -->
+<path d="M0 404 Q110 346 220 392 Q310 352 400 388 Q490 352 580 394 Q670 360 770 398 Q860 364 950 388 Q1050 358 1200 390 L1200 560 L0 560 Z" fill="#c8d0c0" opacity="0.72"/>
+<path d="M0 462 Q95 414 190 446 Q290 408 390 444 Q490 420 590 452 Q700 422 790 454 Q885 430 970 454 Q1075 428 1200 458 L1200 600 L0 600 Z" fill="#a4b6a9" opacity="0.84"/>
+
+<!-- mist -->
+<g fill="#f8f1df" filter="url(#blurMist)">
+<ellipse cx="290" cy="474" rx="280" ry="24" opacity="0.5"/>
+<ellipse cx="610" cy="504" rx="320" ry="26" opacity="0.42"/>
+<ellipse cx="230" cy="540" rx="260" ry="24" opacity="0.3"/>
+</g>
+
+<!-- empty sea of clouds, no village, no people -->
+<path d="M0 536 Q170 510 340 532 Q500 512 660 536 Q800 518 930 534 L930 680 L0 680 Z" fill="url(#cloudSea)"/>
+<path d="M0 586 Q200 560 400 584 Q580 566 760 590 L760 680 L0 680 Z" fill="#708b7f" opacity="0.72"/>
+<path d="M0 624 Q210 602 430 622 Q610 608 780 628 L780 680 L0 680 Z" fill="#587167" opacity="0.85"/>
+
+<!-- one bare dead tree, far left foreground -->
+<g fill="#3a352d" stroke="#3a352d">
+<path d="M86 680 Q112 612 124 550 Q130 502 116 452 Q148 488 152 536 Q164 482 190 442 Q178 500 176 546 Q206 502 240 478 Q214 526 200 568 Q176 622 170 680 Z"/>
+<path d="M116 452 Q88 422 56 410 M124 494 Q158 462 188 440 M148 522 Q198 502 234 478" fill="none" stroke-width="7" stroke-linecap="round"/>
+<path d="M70 414 Q52 398 40 396 M62 410 Q56 392 44 384 M184 444 Q200 424 204 408 M200 436 Q214 422 226 418 M220 490 Q242 478 254 462" fill="none" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<!-- cliff / mountaintop on right -->
+<path d="M758 680 L786 624 L818 546 L850 480 L880 444 L930 436 L1200 430 L1200 680 Z" fill="url(#cliff)"/>
+<path d="M880 444 L930 436 L1200 430 L1200 448 L938 454 L902 470 Z" fill="#60776c"/>
+<path d="M902 470 L938 454 L1200 448 L1200 462 L946 468 L920 488 Z" fill="#2c443f" opacity="0.55"/>
+<path d="M860 548 Q900 564 944 556 Q1004 578 1062 562 Q1120 580 1172 566" fill="none" stroke="#5c766b" stroke-width="2" opacity="0.3"/>
+<path d="M826 612 Q870 628 920 616 Q982 636 1042 622 Q1108 638 1164 624" fill="none" stroke="#182b27" stroke-width="2" opacity="0.38"/>
+
+<!-- the only person: an old cultivator sitting alone, back view -->
+<g>
+<ellipse cx="934" cy="450" rx="120" ry="12" fill="#182926" opacity="0.26"/>
+<!-- crossed legs / lower robe -->
+<path d="M978 372 C958 382 942 410 916 432 C906 439 914 450 934 450 L1028 451 C1050 450 1054 440 1040 432 C1014 410 1000 380 978 372 Z" fill="url(#robe)"/>
+<path d="M932 438 Q956 428 978 441 Q1004 428 1030 438" fill="none" stroke="#5c7d72" stroke-width="2" opacity="0.45"/>
+<path d="M946 418 Q976 430 1010 414" fill="none" stroke="#0f211e" stroke-width="2" opacity="0.4"/>
+<!-- torso -->
+<path d="M978 304 C954 309 943 332 939 360 L936 386 C954 398 1002 398 1019 386 L1012 356 C1006 328 998 311 978 304 Z" fill="url(#robe)"/>
+<path d="M950 330 Q942 360 938 386" fill="none" stroke="#d9b982" stroke-width="2" opacity="0.28"/>
+<path d="M978 318 Q974 350 978 387" fill="none" stroke="#5c7d72" stroke-width="2" opacity="0.35"/>
+<path d="M996 318 Q1006 346 1008 383" fill="none" stroke="#0f211e" stroke-width="2" opacity="0.35"/>
+<!-- sleeves resting on knees -->
+<path d="M950 313 Q927 326 914 359 Q908 373 919 384 Q938 402 969 408 Q978 400 969 390 Q949 380 942 362 Q944 338 959 323 Z" fill="#2a4842"/>
+<path d="M1006 313 Q1029 326 1042 359 Q1048 373 1037 384 Q1018 402 987 408 Q978 400 987 390 Q1007 380 1014 362 Q1012 338 997 323 Z" fill="#203b36"/>
+<path d="M925 344 Q918 360 920 376 M1031 344 Q1038 360 1036 376" fill="none" stroke="#0f211e" stroke-width="1.8" opacity="0.45"/>
+<!-- sash -->
+<path d="M939 366 Q978 377 1015 365 L1018 379 Q978 391 937 379 Z" fill="#9e2f23"/>
+<path d="M941 373 Q978 383 1016 372" fill="none" stroke="#6f1f18" stroke-width="1.2" opacity="0.55"/>
+<!-- neck -->
+<rect x="970" y="294" width="16" height="18" fill="#c9a88a"/>
+<!-- white beard tip -->
+<path d="M960 297 Q952 316 958 340 Q967 332 969 308 Z" fill="#e8e2d4" stroke="#b9b1a0" stroke-width="0.8"/>
+<!-- head: white hair and topknot, back view -->
+<path d="M961 280 Q956 289 959 300 Q964 304 969 300 L968 282 Z" fill="#c9a88a"/>
+<ellipse cx="978" cy="284" rx="21" ry="23" fill="#d8d2c4" stroke="#8c8376" stroke-width="1.2"/>
+<ellipse cx="957.5" cy="287" rx="3.2" ry="5.5" fill="#c9a88a" stroke="#a98669" stroke-width="0.7"/>
+<ellipse cx="998.5" cy="287" rx="3.2" ry="5.5" fill="#c9a88a" stroke="#a98669" stroke-width="0.7"/>
+<path d="M990 266 Q999 280 995 297" fill="none" stroke="#aaa293" stroke-width="1.6" opacity="0.7"/>
+<path d="M968 266 Q986 261 996 278 M965 290 Q978 303 995 292" fill="none" stroke="#aaa293" stroke-width="1.5" opacity="0.75"/>
+<path d="M968 304 Q971 314 968 322 M987 303 Q984 314 988 322" fill="none" stroke="#ded8ca" stroke-width="2" stroke-linecap="round"/>
+<!-- topknot and hairpin -->
+<circle cx="978" cy="254" r="12" fill="#d8d2c4" stroke="#8c8376" stroke-width="1.1"/>
+<circle cx="978" cy="254" r="5" fill="#bdb5a5" opacity="0.8"/>
+<line x1="963" y1="252" x2="994" y2="252" stroke="#b08a4a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="995" cy="252" r="2.2" fill="#b08a4a"/>
+</g>
+
+<!-- text -->
+<text x="60" y="62" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#9e2f23" letter-spacing="2">卷十一 · 图 66-1</text>
+<text x="60" y="128" font-family="Noto Serif SC,SimSun,serif" font-size="50" font-weight="700" fill="#2a2621">出关</text>
+<text x="60" y="162" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15.5" fill="#5d5448">一个人，一座山，一坐就是几十年</text>
+<rect x="60" y="184" width="38" height="38" rx="3" fill="#9e2f23"/>
+<text x="79" y="210" text-anchor="middle" font-family="Noto Serif SC,SimSun,serif" font-size="21" font-weight="700" fill="#f8f1df">独</text>
+<rect x="50" y="614" width="420" height="44" rx="4" fill="#f6f0df" opacity="0.86"/>
+<text x="62" y="643" font-family="Noto Serif SC,SimSun,serif" font-size="19" font-weight="700" fill="#7d2d21">孤独，是把一件无聊的事坐成很多年。</text>
+</svg>

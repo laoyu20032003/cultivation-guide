@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="修仙界传讯渠道与榜单生产线示意图">
+<defs>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.h{font:700 21px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.hs{font:400 12.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.ct{font:700 17px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#2a2621}
+.cs{font:400 12.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.ic{font:700 17px "Noto Serif SC","SimSun",serif;fill:#fffbf0}
+.note{font:400 15.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十一 · 图 62-1</text>
+<text x="60" y="104" class="title">修仙界的信息网络：快、远、稳，各有代价</text>
+<text x="60" y="132" class="sub">没有互联网，消息却比飞剑快；没有热搜，榜单却能定生死</text>
+
+<!-- left channels -->
+<rect x="55" y="158" width="635" height="404" rx="10" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.3" filter="url(#soft)"/>
+<text x="78" y="194" class="h" fill="#9e2f23">四条信道：各送各的消息</text>
+<text x="78" y="217" class="hs">修仙界没有统一网络，只有宗门内网、联盟专线和商队口信</text>
+
+<rect x="75" y="232" width="595" height="68" rx="7" fill="#f4ddd6" stroke="#e0bfb4" stroke-width="1.1"/>
+<circle cx="108" cy="266" r="19" fill="#9e2f23"/><text x="108" y="272" text-anchor="middle" class="ic">符</text>
+<text x="142" y="260" class="ct">传讯符</text>
+<text x="142" y="281" class="cs">快 · 可截 · 点对点：范围有限，截了就断线</text>
+<text x="570" y="272" text-anchor="middle" class="cs" fill="#9e2f23">最快</text>
+
+<rect x="75" y="310" width="595" height="68" rx="7" fill="#fbf1df" stroke="#dcc7a6" stroke-width="1.1"/>
+<circle cx="108" cy="344" r="19" fill="#9a6b2e"/><text x="108" y="350" text-anchor="middle" class="ic">简</text>
+<text x="142" y="338" class="ct">玉简</text>
+<text x="142" y="359" class="cs">远 · 贵 · 可存：送得慢，但能装大量信息</text>
+<text x="570" y="350" text-anchor="middle" class="cs" fill="#9a6b2e">最远</text>
+
+<rect x="75" y="388" width="595" height="68" rx="7" fill="#eaf4ef" stroke="#bfd6cb" stroke-width="1.1"/>
+<circle cx="108" cy="422" r="19" fill="#2f6b63"/><text x="108" y="428" text-anchor="middle" class="ic">剑</text>
+<text x="142" y="416" class="ct">飞剑传书</text>
+<text x="142" y="437" class="cs">稳 · 可击落：靠人送，有去有回</text>
+<text x="570" y="428" text-anchor="middle" class="cs" fill="#2f6b63">最稳</text>
+
+<rect x="75" y="466" width="595" height="70" rx="7" fill="#f7f3e8" stroke="#e1d7c2" stroke-width="1.1"/>
+<circle cx="108" cy="501" r="19" fill="#6f6657"/><text x="108" y="507" text-anchor="middle" class="ic">口</text>
+<text x="142" y="495" class="ct">商队口信 / 茶摊谣言</text>
+<text x="142" y="516" class="cs">慢 · 便宜 · 难追责：修仙界的「口耳相传」</text>
+<text x="570" y="507" text-anchor="middle" class="cs">最便宜</text>
+
+<!-- right ranking line -->
+<rect x="710" y="158" width="435" height="404" rx="10" fill="#f7fbf8" stroke="#bfd9cc" stroke-width="1.3" filter="url(#soft)"/>
+<text x="733" y="194" class="h" fill="#2f6b63">榜单：修仙界的生产线</text>
+<text x="733" y="217" class="hs">榜单不是公正裁判，是有人编的</text>
+
+<line x1="758" y1="262" x2="758" y2="492" stroke="#c9dcd4" stroke-width="2"/>
+<circle cx="758" cy="254" r="15" fill="#2f6b63"/><text x="758" y="259" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#fffbf0">1</text>
+<text x="786" y="250" class="ct" font-size="15.5">谁编</text><text x="786" y="269" class="cs">宗门 / 商会 / 有心人</text>
+
+<circle cx="758" cy="318" r="15" fill="#2f6b63"/><text x="758" y="323" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#fffbf0">2</text>
+<text x="786" y="314" class="ct" font-size="15.5">依据</text><text x="786" y="333" class="cs">战绩 / 师承 / 资源 / 人脉</text>
+
+<circle cx="758" cy="382" r="15" fill="#2f6b63"/><text x="758" y="387" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#fffbf0">3</text>
+<text x="786" y="378" class="ct" font-size="15.5">立场</text><text x="786" y="397" class="cs">捧谁、踩谁、把谁放进前十</text>
+
+<circle cx="758" cy="446" r="15" fill="#2f6b63"/><text x="758" y="451" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#fffbf0">4</text>
+<text x="786" y="442" class="ct" font-size="15.5">时机</text><text x="786" y="461" class="cs">战前 / 拍卖前 / 收徒前发布</text>
+
+<circle cx="758" cy="510" r="15" fill="#9e2f23"/><text x="758" y="515" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#fffbf0">5</text>
+<text x="786" y="506" class="ct" font-size="15.5" fill="#7d2d21">发布</text><text x="786" y="525" class="cs" fill="#7d2d21">天骄榜 / 悬赏榜 / 宗门榜</text>
+
+<rect x="733" y="540" width="390" height="1" fill="#d5e6de"/>
+<text x="955" y="550" text-anchor="middle" class="ct" font-size="13.5" fill="#9e2f23">信息差 = 最赚钱的生意</text>
+
+<rect x="60" y="584" width="1080" height="50" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="615" text-anchor="middle" class="note">传讯符不是手机，榜单不是公正裁判：修仙界的信息战，打的是速度、门槛和解释权。</text>
+</svg>

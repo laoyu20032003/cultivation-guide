@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="玩家旅程收费点地图示意图">
+<defs>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+<marker id="arrowg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b08a4a"/></marker>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.stage{font:700 20px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.want{font:700 14px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23}
+.sell{font:700 13.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#2f6b63}
+.mech{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.note{font:400 16.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+.foot{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#8a8171}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十六 · 图 98-1</text>
+<text x="60" y="104" class="title">玩家旅程：收费点地图</text>
+<text x="60" y="132" class="sub">修仙游戏把「想变强」拆成一条路，每个节点都摆一个收银台</text>
+
+<!-- route -->
+<line x1="125" y1="292" x2="1085" y2="292" stroke="#c9b48c" stroke-width="4" stroke-linecap="round"/>
+<line x1="125" y1="292" x2="1085" y2="292" stroke="#b08a4a" stroke-width="1.8" stroke-dasharray="8 8" opacity="0.8"/>
+
+<!-- 1 -->
+<text x="130" y="238" text-anchor="middle" class="stage">新手</text>
+<circle cx="130" cy="292" r="17" fill="#9e2f23" stroke="#fffbf0" stroke-width="3"/>
+<text x="130" y="297" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#fffbf0">1</text>
+<line x1="130" y1="309" x2="130" y2="338" stroke="#c9b48c" stroke-width="1.5"/>
+<rect x="45" y="338" width="170" height="156" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<rect x="45" y="338" width="170" height="6" rx="3" fill="#9e2f23"/>
+<text x="59" y="374" class="want">想：尽快筑基</text>
+<text x="59" y="404" class="sell">卖：首充、成长基金</text>
+<line x1="59" y1="420" x2="201" y2="420" stroke="#e6dcc7" stroke-width="1"/>
+<text x="59" y="446" class="mech">机制：把第一桶资源</text>
+<text x="59" y="466" class="mech">变成第一单</text>
+
+<!-- 2 -->
+<text x="320" y="238" text-anchor="middle" class="stage">日常</text>
+<circle cx="320" cy="292" r="17" fill="#9e2f23" stroke="#fffbf0" stroke-width="3"/>
+<text x="320" y="297" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#fffbf0">2</text>
+<line x1="320" y1="309" x2="320" y2="338" stroke="#c9b48c" stroke-width="1.5"/>
+<rect x="235" y="338" width="170" height="156" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<rect x="235" y="338" width="170" height="6" rx="3" fill="#9e2f23"/>
+<text x="249" y="374" class="want">想：今天不掉队</text>
+<text x="249" y="404" class="sell">卖：月卡、体力、扫荡</text>
+<line x1="249" y1="420" x2="391" y2="420" stroke="#e6dcc7" stroke-width="1"/>
+<text x="249" y="446" class="mech">机制：把「在线」</text>
+<text x="249" y="466" class="mech">做成订阅</text>
+
+<!-- 3 -->
+<text x="510" y="238" text-anchor="middle" class="stage">突破</text>
+<circle cx="510" cy="292" r="17" fill="#9e2f23" stroke="#fffbf0" stroke-width="3"/>
+<text x="510" y="297" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#fffbf0">3</text>
+<line x1="510" y1="309" x2="510" y2="338" stroke="#c9b48c" stroke-width="1.5"/>
+<rect x="425" y="338" width="170" height="156" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<rect x="425" y="338" width="170" height="6" rx="3" fill="#9e2f23"/>
+<text x="439" y="374" class="want">想：这次别失败</text>
+<text x="439" y="404" class="sell">卖：突破丹、保护符</text>
+<line x1="439" y1="420" x2="581" y2="420" stroke="#e6dcc7" stroke-width="1"/>
+<text x="439" y="446" class="mech">机制：把「风险」</text>
+<text x="439" y="466" class="mech">做成保险</text>
+
+<!-- 4 -->
+<text x="700" y="238" text-anchor="middle" class="stage">养成</text>
+<circle cx="700" cy="292" r="17" fill="#9e2f23" stroke="#fffbf0" stroke-width="3"/>
+<text x="700" y="297" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#fffbf0">4</text>
+<line x1="700" y1="309" x2="700" y2="338" stroke="#c9b48c" stroke-width="1.5"/>
+<rect x="615" y="338" width="170" height="156" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<rect x="615" y="338" width="170" height="6" rx="3" fill="#9e2f23"/>
+<text x="629" y="374" class="want">想：战力再高一截</text>
+<text x="629" y="404" class="sell">卖：抽宠、洗练、强化</text>
+<line x1="629" y1="420" x2="771" y2="420" stroke="#e6dcc7" stroke-width="1"/>
+<text x="629" y="446" class="mech">机制：把「随机」</text>
+<text x="629" y="466" class="mech">做成筹码</text>
+
+<!-- 5 -->
+<text x="890" y="238" text-anchor="middle" class="stage">社交</text>
+<circle cx="890" cy="292" r="17" fill="#9e2f23" stroke="#fffbf0" stroke-width="3"/>
+<text x="890" y="297" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#fffbf0">5</text>
+<line x1="890" y1="309" x2="890" y2="338" stroke="#c9b48c" stroke-width="1.5"/>
+<rect x="805" y="338" width="170" height="156" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<rect x="805" y="338" width="170" height="6" rx="3" fill="#9e2f23"/>
+<text x="819" y="374" class="want">想：被人看见</text>
+<text x="819" y="404" class="sell">卖：外观、排名、红包</text>
+<line x1="819" y1="420" x2="961" y2="420" stroke="#e6dcc7" stroke-width="1"/>
+<text x="819" y="446" class="mech">机制：把「比较」</text>
+<text x="819" y="466" class="mech">做成消费</text>
+
+<!-- 6 -->
+<text x="1080" y="238" text-anchor="middle" class="stage">回流</text>
+<circle cx="1080" cy="292" r="17" fill="#9e2f23" stroke="#fffbf0" stroke-width="3"/>
+<text x="1080" y="297" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#fffbf0">6</text>
+<line x1="1080" y1="309" x2="1080" y2="338" stroke="#c9b48c" stroke-width="1.5"/>
+<rect x="995" y="338" width="170" height="156" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<rect x="995" y="338" width="170" height="6" rx="3" fill="#9e2f23"/>
+<text x="1009" y="374" class="want">想：追上大部队</text>
+<text x="1009" y="404" class="sell">卖：回归礼包、直升</text>
+<line x1="1009" y1="420" x2="1151" y2="420" stroke="#e6dcc7" stroke-width="1"/>
+<text x="1009" y="446" class="mech">机制：把「掉队焦虑」</text>
+<text x="1009" y="466" class="mech">再卖一次</text>
+
+<rect x="60" y="548" width="1080" height="54" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="581" text-anchor="middle" class="note">收费点不是坏设计：它只是把时间、运气和焦虑，切成了可购买的小块。</text>
+<text x="1140" y="640" text-anchor="end" class="foot">从下载到回流：六个常见付费节点；不代表所有游戏都同时使用</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="修仙概念与游戏机制对照示意图">
+<defs>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+<marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b08a4a"/></marker>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.colh{font:700 21px "Noto Serif SC","SimSun",serif}
+.lab{font:700 20px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sm{font:400 12.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#7b7366}
+.note{font:400 16px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+.foot{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#8a8171}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十六 · 图 94-1</text>
+<text x="60" y="104" class="title">修仙概念 ↔ 游戏机制</text>
+<text x="60" y="132" class="sub">同一组问题的两种答案：让「变强」可见、可重复、可比较</text>
+
+<text x="235" y="165" text-anchor="middle" class="colh" fill="#9e2f23">修仙小说</text>
+<text x="600" y="165" text-anchor="middle" class="colh" fill="#9a6b2e" font-size="17">同一功能位置</text>
+<text x="965" y="165" text-anchor="middle" class="colh" fill="#2f6b63">电子游戏</text>
+
+<!-- row 1 -->
+<rect x="60" y="178" width="350" height="52" rx="6" class="card" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="78" y="200" class="lab">境界</text><text x="78" y="219" class="sm">炼气 → 筑基 → 元婴</text>
+<line x1="415" y1="204" x2="785" y2="204" stroke="#b08a4a" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="594" y="198" width="12" height="12" fill="#d9b56a" transform="rotate(45 600 204)"/>
+<rect x="790" y="178" width="350" height="52" rx="6" fill="#f7fbf8" stroke="#cfe0d9" stroke-width="1.2"/>
+<text x="808" y="200" class="lab" fill="#2f6b63">等级 / 转职</text><text x="808" y="219" class="sm">练气 → 筑基 → 化神</text>
+
+<!-- row 2 -->
+<rect x="60" y="244" width="350" height="52" rx="6" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="78" y="266" class="lab">功法 / 流派</text><text x="78" y="285" class="sm">剑修、体修、丹修、魔道</text>
+<line x1="415" y1="270" x2="785" y2="270" stroke="#b08a4a" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="594" y="264" width="12" height="12" fill="#d9b56a" transform="rotate(45 600 270)"/>
+<rect x="790" y="244" width="350" height="52" rx="6" fill="#f7fbf8" stroke="#cfe0d9" stroke-width="1.2"/>
+<text x="808" y="266" class="lab" fill="#2f6b63">职业 / 技能树</text><text x="808" y="285" class="sm">BD 构筑、流派限制</text>
+
+<!-- row 3 -->
+<rect x="60" y="310" width="350" height="52" rx="6" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="78" y="332" class="lab">灵石</text><text x="78" y="351" class="sm">修仙界的货币，也是修炼燃料</text>
+<line x1="415" y1="336" x2="785" y2="336" stroke="#b08a4a" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="594" y="330" width="12" height="12" fill="#d9b56a" transform="rotate(45 600 336)"/>
+<rect x="790" y="310" width="350" height="52" rx="6" fill="#f7fbf8" stroke="#cfe0d9" stroke-width="1.2"/>
+<text x="808" y="332" class="lab" fill="#2f6b63">金币 / 资源</text><text x="808" y="351" class="sm">软硬货币、体力、材料</text>
+
+<!-- row 4 -->
+<rect x="60" y="376" width="350" height="52" rx="6" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="78" y="398" class="lab">宗门</text><text x="78" y="417" class="sm">师父、靠山、贡献点</text>
+<line x1="415" y1="402" x2="785" y2="402" stroke="#b08a4a" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="594" y="396" width="12" height="12" fill="#d9b56a" transform="rotate(45 600 402)"/>
+<rect x="790" y="376" width="350" height="52" rx="6" fill="#f7fbf8" stroke="#cfe0d9" stroke-width="1.2"/>
+<text x="808" y="398" class="lab" fill="#2f6b63">公会 / 帮派</text><text x="808" y="417" class="sm">贡献、职位、集体战</text>
+
+<!-- row 5 -->
+<rect x="60" y="442" width="350" height="52" rx="6" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="78" y="464" class="lab">秘境</text><text x="78" y="483" class="sm">高风险、高回报、可重复</text>
+<line x1="415" y1="468" x2="785" y2="468" stroke="#b08a4a" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="594" y="462" width="12" height="12" fill="#d9b56a" transform="rotate(45 600 468)"/>
+<rect x="790" y="442" width="350" height="52" rx="6" fill="#f7fbf8" stroke="#cfe0d9" stroke-width="1.2"/>
+<text x="808" y="464" class="lab" fill="#2f6b63">副本 / Boss</text><text x="808" y="483" class="sm">门票、次数、掉落表</text>
+
+<!-- row 6 -->
+<rect x="60" y="508" width="350" height="52" rx="6" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="78" y="530" class="lab">寿元</text><text x="78" y="549" class="sm">时间是最硬的稀缺</text>
+<line x1="415" y1="534" x2="785" y2="534" stroke="#b08a4a" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="594" y="528" width="12" height="12" fill="#d9b56a" transform="rotate(45 600 534)"/>
+<rect x="790" y="508" width="350" height="52" rx="6" fill="#f7fbf8" stroke="#cfe0d9" stroke-width="1.2"/>
+<text x="808" y="530" class="lab" fill="#2f6b63">体力 / 冷却</text><text x="808" y="549" class="sm">每日任务、赛季、限时</text>
+
+<rect x="60" y="580" width="1080" height="50" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="611" text-anchor="middle" class="note">小说卖情绪：一次突破可以等几百章；游戏卖参与和账单：同一个突破可以拆成材料、保护符和复活币。</text>
+<text x="1140" y="650" text-anchor="end" class="foot">仅取六组高辨识度机制；完整十组见正文表 94-1</text>
+</svg>

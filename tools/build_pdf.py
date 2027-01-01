@@ -11,7 +11,7 @@
 
 用法：
   python tools/build_pdf.py
-  python tools/build_pdf.py --input index.html --output 修仙指南-v0.4.pdf
+  python tools/build_pdf.py --input index.html --output 修仙指南-v0.6.pdf
   python tools/build_pdf.py --no-embeds          # 只打印正文，不含内嵌页面
   python tools/build_pdf.py --no-page-numbers    # 不加页码
   python tools/build_pdf.py --no-outline         # 不生成 PDF 书签
@@ -42,7 +42,7 @@ except ImportError as exc:  # pragma: no cover
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DEFAULT_INPUT = ROOT / "index.html"
-DEFAULT_OUTPUT = ROOT / "修仙指南-v0.4.pdf"
+DEFAULT_OUTPUT = ROOT / "修仙指南-v0.6.pdf"
 
 A4_MARGIN = {"top": "16mm", "bottom": "18mm", "left": "17mm", "right": "17mm"}
 
@@ -137,6 +137,7 @@ td:first-child { letter-spacing: .02em !important; }
 .fig-in { margin: 11pt 0 !important; padding: 8pt 0 !important; break-inside: avoid !important; page-break-inside: avoid !important; border-color: #d8d1c0 !important; }
 .fig-in img { width: auto !important; max-width: 100% !important; max-height: 92mm !important; height: auto !important; object-fit: contain !important; display: block !important; margin: 0 auto !important; border-radius: 0 !important; box-shadow: none !important; background: #ffffff !important; }
 .fig-in.tall img { max-width: 58% !important; max-height: 122mm !important; padding: 0 !important; background: #fffefa !important; }
+.fig-in.diagram img { width: 100% !important; max-height: 132mm !important; padding: 0 !important; background: #fffefa !important; border: 1px solid #d8d1c0 !important; }
 .vol-fig { margin: 0 0 14pt !important; break-inside: avoid !important; page-break-inside: avoid !important; }
 .vol-fig img { width: auto !important; max-width: 100% !important; max-height: 95mm !important; height: auto !important; object-fit: contain !important; display: block !important; margin: 0 auto !important; border-radius: 0 !important; box-shadow: none !important; background: #ffffff !important; }
 figcaption { font-size: 8.2pt !important; line-height: 1.5 !important; color: #6c665a !important; margin-top: 4pt !important; }
@@ -543,7 +544,7 @@ def merge_pdfs(
         toc = []
 
     merged.set_metadata({
-        "title": "修仙指南 · 第 0.4 版",
+        "title": "修仙指南 · 第 0.6 版 · 动画卷版",
         "author": "穿越仙人（715131524@qq.com）",
         "subject": "修仙界生存手册（A4 打印版）",
         "creator": "build_pdf.py",

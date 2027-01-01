@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="2015至2018影游联动与短视频崛起的双时间线示意图">
+<defs>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.year{font:700 21px "Noto Serif SC","SimSun",serif;fill:#9e2f23}
+.work{font:700 18px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.desc{font:400 12.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.axis{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#7b7366}
+.pct{font:700 14px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#2a2621}
+.yr{font:700 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+.note{font:400 15.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十六 · 图 102-1</text>
+<text x="60" y="104" class="title">2015–2018：影游联动的最后窗口</text>
+<text x="60" y="132" class="sub">影视改编游戏扎堆的峰值，正好撞上短视频使用时长从 1.3% 爬到 11.4%</text>
+
+<!-- 2015 -->
+<rect x="60" y="164" width="255" height="150" rx="8" fill="#fff8f4" stroke="#e0bfb4" stroke-width="1.2" filter="url(#soft)"/>
+<text x="80" y="196" class="year">2015</text>
+<line x1="80" y1="208" x2="295" y2="208" stroke="#ecd3ca" stroke-width="1"/>
+<text x="80" y="236" class="work">《花千骨》</text>
+<text x="80" y="262" class="desc">剧游同步上线</text>
+<text x="80" y="284" class="desc">行业眼中的影游联动标杆</text>
+
+<!-- 2016 -->
+<rect x="335" y="164" width="255" height="150" rx="8" fill="#fff8f4" stroke="#e0bfb4" stroke-width="1.2" filter="url(#soft)"/>
+<text x="355" y="196" class="year">2016</text>
+<line x1="355" y1="208" x2="570" y2="208" stroke="#ecd3ca" stroke-width="1"/>
+<text x="355" y="236" class="work">《青云志》</text>
+<text x="355" y="262" class="desc">电视剧唯一正版授权</text>
+<text x="355" y="284" class="desc">手游同步上线</text>
+
+<!-- 2017 -->
+<rect x="610" y="164" width="255" height="150" rx="8" fill="#fff8f4" stroke="#e0bfb4" stroke-width="1.2" filter="url(#soft)"/>
+<text x="630" y="196" class="year">2017</text>
+<line x1="630" y1="208" x2="845" y2="208" stroke="#ecd3ca" stroke-width="1"/>
+<text x="630" y="236" class="work">《择天记》</text>
+<text x="630" y="262" class="desc">剧游同步</text>
+<text x="630" y="284" class="desc">复制同一套动作</text>
+
+<!-- 2018 -->
+<rect x="885" y="164" width="255" height="150" rx="8" fill="#f3faf7" stroke="#bfd9cc" stroke-width="1.5" filter="url(#soft)"/>
+<text x="905" y="196" class="year" fill="#2f6b63">2018</text>
+<line x1="905" y1="208" x2="1120" y2="208" stroke="#cfe0d9" stroke-width="1"/>
+<text x="905" y="236" class="work">《烈火如歌》等</text>
+<text x="905" y="262" class="desc">《扶摇》H5、《武动乾坤》</text>
+<text x="905" y="284" class="desc">最后一批独立剧改游戏上线</text>
+
+<!-- axis -->
+<line x1="60" y1="540" x2="1140" y2="540" stroke="#b9aa8e" stroke-width="1.5"/>
+<line x1="60" y1="330" x2="60" y2="540" stroke="#d8cbb4" stroke-width="1"/>
+<text x="60" y="356" class="axis">短视频使用时长占比（2016–2018）</text>
+<text x="60" y="548" class="axis" text-anchor="start" opacity="0">0</text>
+
+<!-- 2015 no data -->
+<line x1="160" y1="522" x2="215" y2="522" stroke="#b9aa8e" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="187" y="510" text-anchor="middle" class="desc">起量前</text>
+
+<!-- 2016 1.3 -->
+<rect x="437" y="526" width="50" height="14" fill="#e6c98f"/>
+<text x="462" y="518" text-anchor="middle" class="pct">1.3%</text>
+
+<!-- 2017 5.5 -->
+<rect x="712" y="480" width="50" height="60" fill="#d9b06a"/>
+<text x="737" y="472" text-anchor="middle" class="pct">5.5%</text>
+
+<!-- 2018 8.8 and 11.4 -->
+<rect x="953" y="444" width="48" height="96" fill="#8fbfae"/>
+<text x="977" y="436" text-anchor="middle" class="pct">8.8%</text>
+<rect x="1013" y="415" width="48" height="125" fill="#2f6b63"/>
+<text x="1037" y="407" text-anchor="middle" class="pct" fill="#2f6b63">11.4%</text>
+
+<text x="187" y="568" text-anchor="middle" class="yr">2015</text>
+<text x="462" y="568" text-anchor="middle" class="yr">2016</text>
+<text x="737" y="568" text-anchor="middle" class="yr">2017</text>
+<text x="1012" y="568" text-anchor="middle" class="yr">2018</text>
+<text x="1140" y="356" text-anchor="end" class="desc">口径：8.8% 为 2018 上半年，11.4% 为 2018 年底</text>
+
+<rect x="60" y="590" width="1080" height="48" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="621" text-anchor="middle" class="note">2018 不是短视频的起点，是临界点；也是旧注意力结构还能撑住「剧游同步」的最后一年。</text>
+</svg>

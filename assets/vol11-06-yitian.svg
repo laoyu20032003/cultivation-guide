@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="穷修与富修的一天二十四小时时间轴对照示意图">
+<defs>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.rt{font:700 23px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.rs{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.seg{font:700 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#2a2621}
+.ss{font:400 11.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#5d5448}
+.axis{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.note{font:400 15.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十一 · 图 64-1</text>
+<text x="60" y="104" class="title">穷修与富修的一天</text>
+<text x="60" y="132" class="sub">修士也要吃饭、受伤、变老；把一天摊开，阶层就出来了</text>
+
+<!-- axis -->
+<line x1="300" y1="184" x2="1140" y2="184" stroke="#c9b48c" stroke-width="2"/>
+<text x="300" y="172" text-anchor="middle" class="axis">0:00</text>
+<text x="510" y="172" text-anchor="middle" class="axis">6:00</text>
+<text x="720" y="172" text-anchor="middle" class="axis">12:00</text>
+<text x="930" y="172" text-anchor="middle" class="axis">18:00</text>
+<text x="1140" y="172" text-anchor="middle" class="axis">24:00</text>
+
+<!-- row 1 poor -->
+<rect x="55" y="208" width="220" height="128" rx="9" fill="#f4ddd6" stroke="#c98b7d" stroke-width="1.3" filter="url(#soft)"/>
+<text x="78" y="244" class="rt" fill="#7d2d21">穷修</text>
+<text x="78" y="268" class="rs">散修 · 无宗无门</text>
+<text x="78" y="310" class="seg" fill="#9e2f23" font-size="14">时间换灵石</text>
+
+<rect x="300" y="208" width="210" height="128" rx="7" fill="#f7eadf" stroke="#e1cdb8" stroke-width="1.1"/>
+<text x="315" y="244" class="seg">打坐修炼</text>
+<text x="315" y="268" class="ss">自己硬扛，灵气稀薄</text>
+<text x="315" y="288" class="ss">香火钱也要省</text>
+
+<rect x="510" y="208" width="210" height="128" rx="7" fill="#f4e2d0" stroke="#e1cdb8" stroke-width="1.1"/>
+<text x="525" y="244" class="seg">接任务 / 采药</text>
+<text x="525" y="268" class="ss">跑腿、护镖、挖灵草</text>
+<text x="525" y="288" class="ss">时间换灵石</text>
+
+<rect x="720" y="208" width="210" height="128" rx="7" fill="#efd8c4" stroke="#e1cdb8" stroke-width="1.1"/>
+<text x="735" y="244" class="seg">零工 / 挖矿</text>
+<text x="735" y="268" class="ss">受伤自己扛，或者找黑医</text>
+<text x="735" y="288" class="ss">治一次，白干三个月</text>
+
+<rect x="930" y="208" width="210" height="128" rx="7" fill="#ead0b8" stroke="#e1cdb8" stroke-width="1.1"/>
+<text x="945" y="244" class="seg">守夜 / 继续修炼</text>
+<text x="945" y="268" class="ss">吃喝：一颗辟谷丹凑合</text>
+<text x="945" y="288" class="ss">养老：没有着落</text>
+
+<!-- row 2 rich -->
+<rect x="55" y="356" width="220" height="128" rx="9" fill="#eaf4ef" stroke="#8fbfae" stroke-width="1.3" filter="url(#soft)"/>
+<text x="78" y="392" class="rt" fill="#23534d">富修</text>
+<text x="78" y="416" class="rs">宗门真传 · 有洞府</text>
+<text x="78" y="458" class="seg" fill="#2f6b63" font-size="14">灵石买时间</text>
+
+<rect x="300" y="356" width="210" height="128" rx="7" fill="#eaf4ef" stroke="#cfe0d9" stroke-width="1.1"/>
+<text x="315" y="392" class="seg">洞府打坐</text>
+<text x="315" y="416" class="ss">聚灵阵 + 护法 + 灵泉</text>
+<text x="315" y="436" class="ss">灵气浓度是外门的十倍</text>
+
+<rect x="510" y="356" width="210" height="128" rx="7" fill="#e2f0e9" stroke="#cfe0d9" stroke-width="1.1"/>
+<text x="525" y="392" class="seg">灵米灵膳 / 宗门事务</text>
+<text x="525" y="416" class="ss">吃喝也是修行</text>
+<text x="525" y="436" class="ss">灵石买时间</text>
+
+<rect x="720" y="356" width="210" height="128" rx="7" fill="#d9ebe3" stroke="#cfe0d9" stroke-width="1.1"/>
+<text x="735" y="392" class="seg">灵田 / 丹房 / 法宝</text>
+<text x="735" y="416" class="ss">仆役、阵灵、丹童代劳</text>
+<text x="735" y="436" class="ss">宗门医保兜底</text>
+
+<rect x="930" y="356" width="210" height="128" rx="7" fill="#d0e5db" stroke="#cfe0d9" stroke-width="1.1"/>
+<text x="945" y="392" class="seg">论道 / 闭关 / 护法</text>
+<text x="945" y="416" class="ss">养老：宗门供养</text>
+<text x="945" y="436" class="ss">时间用来换境界</text>
+
+<rect x="60" y="520" width="1080" height="38" rx="19" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="545" text-anchor="middle" class="seg" font-size="13.5" fill="#7a5a2d">吃喝 · 伤病 · 养老：同一套作息，差的是这三件事由谁买单</text>
+
+<rect x="60" y="584" width="1080" height="50" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="615" text-anchor="middle" class="note">穷修拿时间换灵石，富修拿灵石买时间；所谓仙凡之别，先是一本生活账。</text>
+</svg>

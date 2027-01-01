@@ -314,7 +314,7 @@ def render_chapter(plan: dict, section_by_id: dict, chapter_by_id: dict,
                 current_nums.append(sec["code"])
     flush_range()
 
-    # cross references inside chapter
+    # cross references inside chapter (after the volume intro is merged so its tokens resolve too)
     replace_tokens_in_soup(soup, section_by_id, chapter_by_id, volume_by_id)
 
     # wrap as view
@@ -334,6 +334,8 @@ def render_chapter(plan: dict, section_by_id: dict, chapter_by_id: dict,
             view.append(child.extract() if isinstance(child, Tag) else NavigableString(str(child)))
     for child in list(src.children):
         view.append(child.extract())
+    # resolve tokens that came from the volume intro
+    replace_tokens_in_soup(view, section_by_id, chapter_by_id, volume_by_id)
     return str(view)
 
 

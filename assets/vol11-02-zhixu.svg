@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="修仙界没有警察时的三种秩序形态示意图">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9a6b2e"/></marker>
+<marker id="arred" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9e2f23"/></marker>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.ct{font:700 23px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.cs{font:700 12.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#7a5a2d}
+.node{font:700 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#2a2621}
+.small{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.body{font:400 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+.note{font:400 15.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十一 · 图 60-1</text>
+<text x="60" y="104" class="title">没有警察的修仙界：三种秩序</text>
+<text x="60" y="132" class="sub">人间没有警察，天上有一本账：两强靠平衡，独大靠霸权，轮回靠周期</text>
+
+<!-- card 1 -->
+<rect x="55" y="158" width="345" height="404" rx="10" fill="#fffbf0" stroke="#e0bfb4" stroke-width="1.3" filter="url(#soft)"/>
+<path d="M65 158 H390 Q400 158 400 168 V234 H55 V168 Q55 158 65 158 Z" fill="#f4ddd6"/>
+<text x="78" y="196" class="ct" fill="#7d2d21">两强对抗</text>
+<text x="78" y="219" class="cs" fill="#9e2f23">恐怖平衡｜谁也灭不了谁</text>
+<circle cx="140" cy="316" r="36" fill="#f4ddd6" stroke="#c98b7d" stroke-width="1.5"/>
+<text x="140" y="321" text-anchor="middle" class="node">强 A</text>
+<circle cx="315" cy="316" r="36" fill="#eaf4ef" stroke="#8fbfae" stroke-width="1.5"/>
+<text x="315" y="321" text-anchor="middle" class="node" fill="#2f6b63">强 B</text>
+<line x1="185" y1="316" x2="270" y2="316" stroke="#9a6b2e" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="227" y="300" text-anchor="middle" class="small">互相威慑</text>
+<text x="227" y="393" text-anchor="middle" class="small">夹缝里：缓冲国、站队、做生意</text>
+<rect x="78" y="414" width="299" height="1" fill="#eadfc8"/>
+<text x="78" y="446" class="body">· 两个霸主互相盯着，谁先出手谁吃亏</text>
+<text x="78" y="472" class="body">· 小势力靠「站队」和「缓冲」换生存</text>
+<text x="78" y="498" class="body">· 秩序来自恐怖平衡，不是法律</text>
+<text x="78" y="535" class="small">关键词：冷战、缓冲、代理人</text>
+
+<!-- card 2 -->
+<rect x="427" y="158" width="345" height="404" rx="10" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.3" filter="url(#soft)"/>
+<path d="M437 158 H762 Q772 158 772 168 V234 H427 V168 Q427 158 437 158 Z" fill="#efd9b8"/>
+<text x="450" y="196" class="ct" fill="#6b4a1f">一家独大</text>
+<text x="450" y="219" class="cs">霸主秩序｜规则就是意志</text>
+<circle cx="600" cy="322" r="42" fill="#f3e8cd" stroke="#b08a4a" stroke-width="1.8"/>
+<text x="600" y="328" text-anchor="middle" class="node" font-size="17">霸主</text>
+<line x1="566" y1="352" x2="510" y2="392" stroke="#9a6b2e" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="600" y1="366" x2="600" y2="402" stroke="#9a6b2e" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="634" y1="352" x2="690" y2="392" stroke="#9a6b2e" stroke-width="1.8" marker-end="url(#ar)"/>
+<circle cx="496" cy="410" r="26" fill="#fffbf0" stroke="#d8c39a" stroke-width="1.2"/><text x="496" y="415" text-anchor="middle" class="small">小宗门</text>
+<circle cx="600" cy="420" r="24" fill="#fffbf0" stroke="#d8c39a" stroke-width="1.2"/><text x="600" y="425" text-anchor="middle" class="small">散修</text>
+<circle cx="704" cy="410" r="26" fill="#fffbf0" stroke="#d8c39a" stroke-width="1.2"/><text x="704" y="415" text-anchor="middle" class="small">凡人</text>
+<text x="450" y="462" class="body">· 霸主说什么，什么就是规矩</text>
+<text x="450" y="488" class="body">· 小势力交贡、称臣、当白手套</text>
+<text x="450" y="514" class="body">· 唯一约束：霸主也会老、会死</text>
+<text x="450" y="541" class="small">关键词：单极、朝贡、霸权</text>
+
+<!-- card 3 -->
+<rect x="800" y="158" width="345" height="404" rx="10" fill="#fffbf0" stroke="#bfd9cc" stroke-width="1.3" filter="url(#soft)"/>
+<path d="M810 158 H1135 Q1145 158 1145 168 V234 H800 V168 Q800 158 810 158 Z" fill="#c7dfd3"/>
+<text x="823" y="196" class="ct" fill="#23534d">天道轮回</text>
+<text x="823" y="219" class="cs" fill="#2f6b63">没有警察，但有账本</text>
+<rect x="826" y="256" width="293" height="42" rx="21" fill="#eaf4ef" stroke="#bfd6cb" stroke-width="1.2"/>
+<text x="972" y="282" text-anchor="middle" class="body">霸主崛起，垄断资源</text>
+<line x1="972" y1="298" x2="972" y2="314" stroke="#2f6b63" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="826" y="318" width="293" height="42" rx="21" fill="#eaf4ef" stroke="#bfd6cb" stroke-width="1.2"/>
+<text x="972" y="344" text-anchor="middle" class="body">压制太久，离心力积累</text>
+<line x1="972" y1="360" x2="972" y2="376" stroke="#2f6b63" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="826" y="380" width="293" height="42" rx="21" fill="#eaf4ef" stroke="#bfd6cb" stroke-width="1.2"/>
+<text x="972" y="406" text-anchor="middle" class="body">因果 / 心魔 / 天劫 / 反噬</text>
+<line x1="972" y1="422" x2="972" y2="438" stroke="#2f6b63" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="826" y="442" width="293" height="42" rx="21" fill="#dcefe6" stroke="#8fbfae" stroke-width="1.3"/>
+<text x="972" y="468" text-anchor="middle" class="body" fill="#23534d">新的霸主，新的账本</text>
+<text x="826" y="512" class="small">· 报应可能迟到，但故事需要它到</text>
+<text x="826" y="535" class="small">关键词：周期、因果、天道补丁</text>
+
+<rect x="60" y="584" width="1080" height="50" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="615" text-anchor="middle" class="note">没有警察不等于没有秩序：两强靠平衡，独大靠霸权，轮回靠一本迟到的账。</text>
+</svg>

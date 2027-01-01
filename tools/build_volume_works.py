@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BOOK = ROOT / "book"
 QR_DIR = ROOT / "assets" / "qr"
 DB = Path(r"D:\DeepSeek\AI漫剧数据库\data\manju.db")
-TARGET_VOLUMES = ("短剧研究", "题材研究")
+TARGET_VOLUMES = ("短剧平台与大盘", "短剧题材：主流类型", "短剧写法与制作")
 FOCUS_N = 10
 
 # 正文里出现的简称/异名，归并到统一检索词
@@ -423,8 +423,11 @@ def merge_mentions(vol: dict, chapter_meta: dict, exact: dict, by_norm: dict):
 
 
 def build_research_volume(vol: dict, vi: int, chapter_meta: dict, exact: dict, by_norm: dict) -> dict:
-    """卷十三《研究专题》：作品页重点放在第 78 章（现代职业修仙）。"""
+    """研究专题：作品页重点放在《现代职业修仙》这一章。"""
     recs = merge_mentions(vol, chapter_meta, exact, by_norm)
+    focus_entry = next(e for e in vol["chapters"] if "现代职业修仙" in chapter_meta[e["id"]]["title"])
+    focus_no = chapter_meta[focus_entry["id"]]["no"]
+    focus_title = chapter_meta[focus_entry["id"]]["nav_title"]
     focus = []
     for r in recs:
         hit = next((t for t in CH78_FOCUS_PLAY if t in r["raw"]), None)
@@ -453,10 +456,10 @@ def build_research_volume(vol: dict, vi: int, chapter_meta: dict, exact: dict, b
 <div class="works-head">
 <p class="eyebrow">卷{cn_num(vi)} · 本卷提到的作品</p>
 <h2 class="title">本卷提到的作品</h2>
-<p class="works-lead">正文里用书名号提到的作品，统一收在这里。这一卷的重点放在第 78 章《现代职业修仙》：十张重点大卡全部从这一章挑出，按该章列出的播放量排序；其余作品按首次出现章节排成小卡，方便顺着章节回查。</p>
-<div class="works-stats"><span>共 <b>{total}</b> 部</span><span>可对应红果条目 <b>{red}</b> 部</span><span>有二维码 <b>{qr}</b> 部</span><span>第 78 章重点卡 <b>{len(focus)}</b> 部</span></div>
+<p class="works-lead">正文里用书名号提到的作品，统一收在这里。这一卷的重点放在第 {focus_no} 章《{focus_title}》：十张重点大卡全部从这一章挑出，按该章列出的播放量排序；其余作品按首次出现章节排成小卡，方便顺着章节回查。</p>
+<div class="works-stats"><span>共 <b>{total}</b> 部</span><span>可对应红果条目 <b>{red}</b> 部</span><span>有二维码 <b>{qr}</b> 部</span><span>第 {focus_no} 章重点卡 <b>{len(focus)}</b> 部</span></div>
 </div>''')
-    parts.append(f'<h3 class="sub-h">第 78 章重点 · 现代职业修仙 <span>按本章列出的播放量挑出 {len(focus)} 部</span></h3>')
+    parts.append(f'<h3 class="sub-h">第 {focus_no} 章重点 · {focus_title} <span>按本章列出的播放量挑出 {len(focus)} 部</span></h3>')
     parts.append('<div class="drama-cards works-focus">')
     for r in focus:
         parts.append(render_big_card(r))
@@ -468,8 +471,8 @@ def build_research_volume(vol: dict, vi: int, chapter_meta: dict, exact: dict, b
         for r in groups[ch_no]:
             parts.append(render_mini_card(r))
         parts.append('</div></div>')
-    parts.append('''
-<p class="works-foot">说明：这里只整理卷十三正文里用书名号提到的作品，不是完整片单。十部重点全部来自第 78 章，按该章列出的播放量排序；其余作品按首次出现章节列成小卡。未匹配到红果条目的作品保留标题与“书内对照”标记，不猜集数、不补播放量；二维码仅对应红果免费短剧。</p>
+    parts.append(f'''
+<p class="works-foot">说明：这里只整理卷{cn_num(vi)}正文里用书名号提到的作品，不是完整片单。十部重点全部来自第 {focus_no} 章，按该章列出的播放量排序；其余作品按首次出现章节列成小卡。未匹配到红果条目的作品保留标题与“书内对照”标记，不猜集数、不补播放量；二维码仅对应红果免费短剧。</p>
 </div>''')
     html_text = "\n".join(parts)
     out_name = f"{vol['id']}-works.html"
@@ -499,6 +502,16 @@ OVERSEAS_HEAD_WORKS = [
      "天才少年萧炎十一岁便成为斗者，此后三年功力却不断倒退，被家族冷落，被未婚妻登门退婚。戒指中沉睡的药老灵魂苏醒后，萧炎拜其为师，修习炼药术与焚诀，靠吞噬异火一路变强，最终从“废柴”成长为斗帝。"),
     ("斗罗大陆",
      "唐门外门弟子唐三跳崖后，转生到以武魂为尊的斗罗大陆，在圣魂村觉醒蓝银草与昊天锤双生武魂，拜玉小刚为师，结识小舞与史莱克七怪。从诺丁学院到魂师大赛、海神岛，他一步步从魂士修炼成神，也把唐门的暗器与荣耀带到了这片大陆。"),
+    ("千年修真者 / Thousand-Year Cultivator",
+     "他是一名活了千年的修真者，拥有强大力量，修为却卡在最低的炼气期。挚爱被敌对门派杀害后，他踏上复仇之路。千年之后，那个门派在现代都市重现踪迹；他顺着各大世家追查线索，却发现其中一位家族之女，正是逝去挚爱的转世。"),
+    ("左手封神榜右手美娇娘，我叫林凡我最狂 / I Am the Celestial Emperor",
+     "林凡本性善良乐天，是上古天帝转世，自小拥有一身强横实力却浑然不觉。爷爷林鹤为助他重归帝位，与修仙世家苏家联姻；苏云霜捡到林凡丢出的封神榜后上门退婚。四大长生家族之首白家嫡女白灵也带着婚约而来，并提前看出林凡的真正实力。封神大典的序幕由此拉开，天帝之位的争夺才刚刚开始。"),
+    ("糯糯下山，师兄们都慌了第二季 / Little Nora, Brothers Panic S2",
+     "六岁那年，云糯糯被师父派下山历练，顺便寻找失散多年的五位师兄。她原以为师兄们只是普通修士、日子过得不太好；一路找去才发现，大师兄是镇压天下的九天仙尊，二师兄是统御九幽的魔界帝君，三师兄是丹道圣人。小奶娃背着一柄破旧黑铁巨剑，带着上古异兽闯荡修仙界，把五位绝世大佬师兄逐一喊回了家。"),
+    ("北荒砸铁二十年，出世既无敌 / The Invincible Forgemaster",
+     "北荒二十年，陈无极自认只会砸废料炼低阶灵器，却被魏天命藉口红尘因果扔进中州万象阁。初到便救下走火入魔的南域宗主，并认出对方是恩人血脉。九龙品器大典上，他惹怒黑市大枭阎九鼎；杀局之中，魏天命悍然来援，陈无极掀起一场肃清修真界造假权贵的铁血风暴。"),
+    ("换灵 / The Immortal's Gambit",
+     "武清风以“家有妻室、情比金坚”为由，拒绝元帅千金蒋娇娇的告白；蒋娇娇转头以私通罪名将苏如梦乱棍打死。武清风回来见到妻子遗体，却答应入赘元帅府。化作灵体的苏如梦不得不跟在他身边，眼睁睁看他与杀妻凶手亲近暧昧，认定他是攀权负心的薄情郎。但她没想到，武清风真正的身份是活了上千年的不死法师；他假意顺从，是为了替死去的妻子换灵复活。"),
 ]
 
 
@@ -509,7 +522,7 @@ def build_overseas_volume(vol: dict, vi: int, chapter_meta: dict) -> dict:
 <div class="works-head">
 <p class="eyebrow">卷{cn_num(vi)} · 本卷提到的作品</p>
 <h2 class="title">本卷提到的作品</h2>
-<p class="works-lead">这一卷只收头部作品，只提供 Title 与 Introduction。简介整理自 ReelShort 官方简介、作品公开资料与公开报道；不提供作品链接、二维码或观看入口，查不到可靠简介的作品不强行补写。</p>
+<p class="works-lead">这一卷只收头部作品，只提供 Title 与 Introduction。简介整理自 ReelShort 官方简介、作品公开资料、公开报道与 TikTok 公开短剧目录（中文译文）；不提供作品链接、二维码或观看入口，查不到可靠简介的作品不强行补写。</p>
 <div class="works-stats"><span>头部作品 <b>{len(OVERSEAS_HEAD_WORKS)}</b> 部</span><span>只列 Title + Introduction</span><span>不提供作品链接</span></div>
 </div>''')
     parts.append(f'<h3 class="sub-h">本卷头部作品 <span>收 {len(OVERSEAS_HEAD_WORKS)} 部；只列 Title 与 Introduction</span></h3>')
@@ -523,8 +536,8 @@ def build_overseas_volume(vol: dict, vi: int, chapter_meta: dict) -> dict:
 </div>
 </div>''')
     parts.append('</div>')
-    parts.append('''
-<p class="works-foot">说明：本页只列卷十四正文提到的头部作品，只提供 Title 与 Introduction，不提供作品链接、二维码或观看入口。简介为公开资料的整理转述，不是平台官方中文文案。</p>
+    parts.append(f'''
+<p class="works-foot">说明：本页只列卷{cn_num(vi)}正文提到的头部作品，只提供 Title 与 Introduction，不提供作品链接、二维码或观看入口。简介为公开资料的整理转述，不是平台官方中文文案；TikTok 条目简介由目录中文译文繁转简并略作整理。</p>
 </div>''')
     html_text = "\n".join(parts)
     out_name = f"{vol['id']}-works.html"
@@ -559,7 +572,7 @@ def main():
     for vi, vol in enumerate(manifest["volumes"], start=1):
         if vol.get("name") in TARGET_VOLUMES:
             res = build_volume(vol, vi, chapter_meta, exact, by_norm)
-        elif vol.get("name") == "研究专题":
+        elif vol.get("name") == "短剧题材：人群与垂类":
             res = build_research_volume(vol, vi, chapter_meta, exact, by_norm)
         elif vol.get("name") == "短剧出海":
             res = build_overseas_volume(vol, vi, chapter_meta)

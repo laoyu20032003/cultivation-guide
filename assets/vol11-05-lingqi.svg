@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="灵气食物链、灵石用途与末法四种写法示意图">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9a6b2e"/></marker>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.ct{font:700 17px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#2a2621}
+.cs{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.big{font:700 26px "Noto Serif SC","SimSun",serif;fill:#7a5a2d}
+.h{font:700 19px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.note{font:400 15.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十一 · 图 63-1</text>
+<text x="60" y="104" class="title">灵气：修仙界的空气、石油和电池</text>
+<text x="60" y="132" class="sub">灵脉是油田，灵石是电池和钱，灵植灵兽是能量食物链</text>
+
+<!-- top sources -->
+<rect x="55" y="164" width="300" height="68" rx="8" fill="#efd9b8" stroke="#d8bd8e" stroke-width="1.3"/>
+<text x="76" y="192" class="ct" fill="#6b4a1f">灵脉（油田）</text>
+<text x="76" y="214" class="cs" fill="#6b4a1f">天地灵气的大矿脉，挖一点少一点</text>
+<line x1="365" y1="198" x2="448" y2="198" stroke="#9a6b2e" stroke-width="2.2" marker-end="url(#ar)"/>
+
+<rect x="460" y="156" width="280" height="84" rx="10" fill="#f3e8cd" stroke="#b08a4a" stroke-width="1.8" filter="url(#soft)"/>
+<text x="600" y="194" text-anchor="middle" class="big">灵气</text>
+<text x="600" y="220" text-anchor="middle" class="cs" fill="#6b4a1f">流动的、可采集的、会耗尽的</text>
+
+<line x1="755" y1="198" x2="838" y2="198" stroke="#9a6b2e" stroke-width="2.2" marker-start="url(#ar)"/>
+<rect x="845" y="164" width="300" height="68" rx="8" fill="#eaf4ef" stroke="#bfd6cb" stroke-width="1.3"/>
+<text x="866" y="192" class="ct" fill="#23534d">灵植 → 灵兽 → 妖丹</text>
+<text x="866" y="214" class="cs" fill="#23534d">灵气的能量食物链：越往上越浓缩</text>
+
+<!-- distribution bus -->
+<line x1="600" y1="240" x2="600" y2="274" stroke="#9a6b2e" stroke-width="2"/>
+<line x1="430" y1="274" x2="1135" y2="274" stroke="#9a6b2e" stroke-width="2"/>
+<line x1="512" y1="274" x2="512" y2="300" stroke="#9a6b2e" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="692" y1="274" x2="692" y2="300" stroke="#9a6b2e" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="872" y1="274" x2="872" y2="300" stroke="#9a6b2e" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="1052" y1="274" x2="1052" y2="300" stroke="#9a6b2e" stroke-width="1.8" marker-end="url(#ar)"/>
+
+<!-- burners -->
+<rect x="430" y="302" width="165" height="70" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="446" y="330" class="ct" font-size="16">修炼</text><text x="446" y="352" class="cs">吞吐灵气，换寿元与境界</text>
+<rect x="610" y="302" width="165" height="70" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="626" y="330" class="ct" font-size="16">炼丹</text><text x="626" y="352" class="cs">灵药、丹火、成丹率</text>
+<rect x="790" y="302" width="165" height="70" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="806" y="330" class="ct" font-size="16">炼器</text><text x="806" y="352" class="cs">法宝、阵盘、飞舟、符箓</text>
+<rect x="970" y="302" width="165" height="70" rx="7" fill="#f4ddd6" stroke="#c98b7d" stroke-width="1.2"/>
+<text x="986" y="330" class="ct" font-size="16" fill="#7d2d21">战争</text><text x="986" y="352" class="cs" fill="#7d2d21">护山大阵、灵炮、消耗战</text>
+
+<!-- battery money -->
+<rect x="55" y="302" width="300" height="70" rx="7" fill="#fbf1df" stroke="#dcc7a6" stroke-width="1.2"/>
+<text x="76" y="330" class="ct" fill="#6b4a1f">灵石 = 电池 + 钱</text>
+<text x="76" y="352" class="cs" fill="#6b4a1f">能存、能烧、能交易：把灵气装进钱包</text>
+<line x1="362" y1="337" x2="422" y2="337" stroke="#9a6b2e" stroke-width="1.8" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="392" y="326" text-anchor="middle" class="cs" fill="#7a5a2d">存/取</text>
+
+<!-- four endgame -->
+<text x="60" y="412" class="h" fill="#9e2f23">末法四种写法：灵气不是无限的</text>
+<rect x="60" y="426" width="255" height="88" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="78" y="454" class="ct" font-size="15.5">大环境枯竭</text>
+<text x="78" y="476" class="cs">整片天地变稀，修士整体降级</text>
+<text x="78" y="496" class="cs">飞升者变少，凡人王朝先崩</text>
+<rect x="335" y="426" width="255" height="88" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="353" y="454" class="ct" font-size="15.5">局部枯竭</text>
+<text x="353" y="476" class="cs">灵脉挖空、一地末法</text>
+<text x="353" y="496" class="cs">修士迁移，凡地变弃土</text>
+<rect x="610" y="426" width="255" height="88" rx="7" fill="#eaf4ef" stroke="#bfd6cb" stroke-width="1.2"/>
+<text x="628" y="454" class="ct" font-size="15.5" fill="#23534d">灵气复苏</text>
+<text x="628" y="476" class="cs" fill="#23534d">地球重新有灵气，老修士醒来</text>
+<text x="628" y="496" class="cs" fill="#23534d">旧秩序被新灵气重排</text>
+<rect x="885" y="426" width="255" height="88" rx="7" fill="#f4ddd6" stroke="#c98b7d" stroke-width="1.2"/>
+<text x="903" y="454" class="ct" font-size="15.5" fill="#7d2d21">上界抽水</text>
+<text x="903" y="476" class="cs" fill="#7d2d21">飞升通道把灵气抽走</text>
+<text x="903" y="496" class="cs" fill="#7d2d21">凡界买单，越修越穷</text>
+
+<text x="600" y="550" text-anchor="middle" class="ct" font-size="14" fill="#9e2f23">地球末法 → 稀薄灵气变成一门生意</text>
+
+<rect x="60" y="584" width="1080" height="50" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="615" text-anchor="middle" class="note">灵气不是蓝条，是修仙界的空气、石油和电池：会枯竭，也会被定价。</text>
+</svg>

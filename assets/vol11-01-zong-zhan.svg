@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="宗门战争总体战动员链与四条战线示意图">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9a6b2e"/></marker>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.h{font:700 21px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.boxh{font:700 17px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#2a2621}
+.boxs{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.tag{font:700 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23}
+.note{font:400 15.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十一 · 图 59-1</text>
+<text x="60" y="104" class="title">宗门战争：一张总体战账本</text>
+<text x="60" y="132" class="sub">打架是两个人的事，战争是一整条账本的事：谁出钱、谁出兵、谁填线、谁收尸</text>
+
+<!-- left: mobilization chain -->
+<text x="60" y="172" class="h" fill="#9e2f23">动员链｜谁在战争里</text>
+<rect x="70" y="188" width="540" height="56" rx="7" fill="#f4ddd6" stroke="#c98b7d" stroke-width="1.3"/>
+<text x="92" y="212" class="boxh">掌门 / 长老</text><text x="92" y="231" class="boxs">决策、授权、承担因果与天劫</text>
+<line x1="340" y1="244" x2="340" y2="270" stroke="#9a6b2e" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="70" y="274" width="540" height="56" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="92" y="298" class="boxh">真传 / 内门</text><text x="92" y="317" class="boxs">主力、阵法、督战、带外门填线</text>
+<line x1="340" y1="330" x2="340" y2="356" stroke="#9a6b2e" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="70" y="360" width="540" height="56" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="92" y="384" class="boxh">外门 / 附庸宗门</text><text x="92" y="403" class="boxs">守山、跑腿、消耗品、优先被牺牲</text>
+<line x1="240" y1="416" x2="240" y2="440" stroke="#9a6b2e" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="440" y1="416" x2="440" y2="440" stroke="#9a6b2e" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="70" y="444" width="255" height="66" rx="7" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="90" y="470" class="boxh">凡人王朝</text><text x="90" y="490" class="boxs">粮、兵、矿、劳役、香火</text>
+<rect x="345" y="444" width="265" height="66" rx="7" fill="#eaf4ef" stroke="#bfd6cb" stroke-width="1.2"/>
+<text x="365" y="470" class="boxh" fill="#2f6b63">散修雇佣兵</text><text x="365" y="490" class="boxs">拿钱办事，见势不对就跑</text>
+<text x="70" y="548" class="tag">四个字：钱、人、粮、命</text>
+
+<!-- right: four fronts -->
+<text x="675" y="172" class="h" fill="#9e2f23">四条战线｜怎么打</text>
+<rect x="670" y="188" width="220" height="108" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<text x="690" y="220" class="boxh">围山</text><text x="690" y="246" class="boxs">堵山门、断外援、困死护山大阵</text><text x="690" y="268" class="boxs">不急着攻，先让里面断粮</text>
+<rect x="910" y="188" width="235" height="108" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<text x="930" y="220" class="boxh">断脉</text><text x="930" y="246" class="boxs">抽灵气、毁灵脉、污染地脉</text><text x="930" y="268" class="boxs">断绝对方长期修炼的根基</text>
+<rect x="670" y="312" width="220" height="108" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<text x="690" y="344" class="boxh">断粮</text><text x="690" y="370" class="boxs">烧灵田、劫商路、封坊市</text><text x="690" y="392" class="boxs">让丹药、灵石、补给先见底</text>
+<rect x="910" y="312" width="235" height="108" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2" filter="url(#soft)"/>
+<text x="930" y="344" class="boxh">破阵</text><text x="930" y="370" class="boxs">拆护山大阵、断阵眼、内应开门</text><text x="930" y="392" class="boxs">最后才是真传对真传的斗法</text>
+
+<rect x="670" y="444" width="475" height="72" rx="8" fill="#f4ddd6" stroke="#c98b7d" stroke-width="1.2"/>
+<text x="692" y="472" class="boxh" fill="#7d2d21">停战结算</text>
+<text x="692" y="496" class="boxs" fill="#7d2d21">赔款 · 割地 · 俘虏 · 附庸 · 「正道」叙事</text>
+
+<rect x="60" y="584" width="1080" height="50" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="615" text-anchor="middle" class="note">正邪之战是叙事标签，宗门战争是军事行动：口号之外，还要有人出钱、出兵、填线、收尸。</text>
+</svg>

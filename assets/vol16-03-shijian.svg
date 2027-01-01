@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="同一套修仙三种时间单位示意图">
+<defs>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.mode{font:700 21px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.big{font:700 27px "Noto Serif SC","SimSun",serif;fill:#9e2f23}
+.small{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.seg{font:700 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#2a2621}
+.segsub{font:400 11.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#5d5448}
+.note{font:400 15.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十六 · 图 99-1</text>
+<text x="60" y="104" class="title">同一套修仙，三种时间单位</text>
+<text x="60" y="132" class="sub">从 2 小时在线，到 3 分钟收菜，再到 15 秒反转：谁占住碎片时间，谁就占住下一次打开</text>
+
+<!-- band 1 -->
+<rect x="55" y="172" width="240" height="104" rx="8" fill="#fbf1df" stroke="#dcc7a6" stroke-width="1.2"/>
+<text x="75" y="205" class="mode">端游 / MMO</text>
+<text x="75" y="238" class="big">2 小时起</text>
+<text x="75" y="260" class="small">固定时段、组队在线</text>
+<rect x="315" y="172" width="850" height="104" rx="8" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<rect x="323" y="180" width="170" height="88" rx="5" fill="#efd9b8"/>
+<text x="408" y="216" text-anchor="middle" class="seg">组队</text><text x="408" y="240" text-anchor="middle" class="segsub">20′ · 等人、配队</text>
+<rect x="497" y="180" width="195" height="88" rx="5" fill="#ead0b4"/>
+<text x="594" y="216" text-anchor="middle" class="seg">日常</text><text x="594" y="240" text-anchor="middle" class="segsub">35′ · 一条龙</text>
+<rect x="696" y="180" width="235" height="88" rx="5" fill="#e5c6b0"/>
+<text x="813" y="216" text-anchor="middle" class="seg">副本 / 团本</text><text x="813" y="240" text-anchor="middle" class="segsub">45′ · 开荒、等人、重来</text>
+<rect x="935" y="180" width="222" height="88" rx="5" fill="#dfbca9"/>
+<text x="1046" y="216" text-anchor="middle" class="seg">挂机 / 跑图</text><text x="1046" y="240" text-anchor="middle" class="segsub">30′ · 把在线填满</text>
+
+<!-- band 2 -->
+<rect x="55" y="312" width="240" height="104" rx="8" fill="#eaf4ef" stroke="#bfd6cb" stroke-width="1.2"/>
+<text x="75" y="345" class="mode" fill="#2f6b63">放置 / 休闲</text>
+<text x="75" y="378" class="big" fill="#2f6b63">3–5 分钟</text>
+<text x="75" y="400" class="small">一天回来很多次</text>
+<rect x="315" y="312" width="850" height="104" rx="8" fill="#f7fbf8" stroke="#cfe0d9" stroke-width="1.2"/>
+<rect x="323" y="320" width="132" height="88" rx="5" fill="#cfe4da"/>
+<text x="389" y="356" text-anchor="middle" class="seg">收菜</text><text x="389" y="380" text-anchor="middle" class="segsub">30″</text>
+<rect x="463" y="320" width="132" height="88" rx="5" fill="#c7dfd3"/>
+<text x="529" y="356" text-anchor="middle" class="seg">扫荡</text><text x="529" y="380" text-anchor="middle" class="segsub">30″</text>
+<rect x="603" y="320" width="132" height="88" rx="5" fill="#bfd9cc"/>
+<text x="669" y="356" text-anchor="middle" class="seg">突破</text><text x="669" y="380" text-anchor="middle" class="segsub">60″</text>
+<rect x="743" y="320" width="132" height="88" rx="5" fill="#b7d3c5"/>
+<text x="809" y="356" text-anchor="middle" class="seg">领奖</text><text x="809" y="380" text-anchor="middle" class="segsub">30″</text>
+<rect x="883" y="320" width="132" height="88" rx="5" fill="#afcdbe"/>
+<text x="949" y="356" text-anchor="middle" class="seg">下线</text><text x="949" y="380" text-anchor="middle" class="segsub">10″</text>
+<rect x="1023" y="320" width="134" height="88" rx="5" fill="#a7c7b7"/>
+<text x="1090" y="356" text-anchor="middle" class="seg">再打开</text><text x="1090" y="380" text-anchor="middle" class="segsub">等下一次</text>
+
+<!-- band 3 -->
+<rect x="55" y="452" width="240" height="104" rx="8" fill="#f8e9e3" stroke="#e0bfb4" stroke-width="1.2"/>
+<text x="75" y="485" class="mode" fill="#9e2f23">短视频</text>
+<text x="75" y="518" class="big">15 秒</text>
+<text x="75" y="540" class="small">一个钩子接一个钩子</text>
+<rect x="315" y="452" width="850" height="104" rx="8" fill="#fffaf7" stroke="#e8d2ca" stroke-width="1.2"/>
+<rect x="323" y="460" width="132" height="88" rx="5" fill="#efd2c8"/>
+<text x="389" y="496" text-anchor="middle" class="seg">冲突</text><text x="389" y="520" text-anchor="middle" class="segsub">0–3″</text>
+<rect x="463" y="460" width="132" height="88" rx="5" fill="#eccabf"/>
+<text x="529" y="496" text-anchor="middle" class="seg">反转</text><text x="529" y="520" text-anchor="middle" class="segsub">3–7″</text>
+<rect x="603" y="460" width="132" height="88" rx="5" fill="#e8c2b6"/>
+<text x="669" y="496" text-anchor="middle" class="seg">打脸</text><text x="669" y="520" text-anchor="middle" class="segsub">7–11″</text>
+<rect x="743" y="460" width="132" height="88" rx="5" fill="#e4baad"/>
+<text x="809" y="496" text-anchor="middle" class="seg">变强</text><text x="809" y="520" text-anchor="middle" class="segsub">11–14″</text>
+<rect x="883" y="460" width="132" height="88" rx="5" fill="#e0b2a4"/>
+<text x="949" y="496" text-anchor="middle" class="seg">留钩子</text><text x="949" y="520" text-anchor="middle" class="segsub">最后 1 秒</text>
+<rect x="1023" y="460" width="134" height="88" rx="5" fill="#dcaa9b"/>
+<text x="1090" y="496" text-anchor="middle" class="seg">下一条</text><text x="1090" y="520" text-anchor="middle" class="segsub">手指一划</text>
+
+<rect x="60" y="580" width="1080" height="52" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="612" text-anchor="middle" class="note">游戏不是被短视频「打败」，而是被同一套注意力节奏重新切片：从约你坐两小时，变成让你三分钟回来一次。</text>
+</svg>

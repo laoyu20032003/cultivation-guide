@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="功法知识流通的三层成本与四条渠道示意图">
+<defs>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.h{font:700 21px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.hs{font:400 12.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.ct{font:700 16.5px "Noto SC","Microsoft YaHei",sans-serif;fill:#2a2621}
+.cs{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.note{font:400 15.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十一 · 图 61-1</text>
+<text x="60" y="104" class="title">功法为什么稀缺：一条知识管道</text>
+<text x="60" y="132" class="sub">功法是说明书，师承是合同，失传是断代；稀缺不是秘密，是三层成本</text>
+
+<!-- left panel -->
+<rect x="55" y="158" width="305" height="404" rx="10" fill="#fbf1df" stroke="#dcc7a6" stroke-width="1.3" filter="url(#soft)"/>
+<text x="78" y="195" class="h" fill="#7a5a2d">功法为什么贵</text>
+<text x="78" y="219" class="hs">三道阀门，每一道都要有人付成本</text>
+
+<rect x="78" y="242" width="259" height="88" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<circle cx="104" cy="270" r="14" fill="#9e2f23"/><text x="104" y="275" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#fffbf0">1</text>
+<text x="130" y="276" class="ct">试错成本</text>
+<text x="96" y="300" class="cs">拿命、拿灵石、拿时间去试</text>
+<text x="96" y="318" class="cs">错一步，走火入魔或身死道消</text>
+
+<rect x="78" y="344" width="259" height="88" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<circle cx="104" cy="372" r="14" fill="#9e2f23"/><text x="104" y="377" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#fffbf0">2</text>
+<text x="130" y="378" class="ct">传抄成本</text>
+<text x="96" y="402" class="cs">玉简贵，抄错一字，版本分叉</text>
+<text x="96" y="420" class="cs">越传越少，也越传越偏</text>
+
+<rect x="78" y="446" width="259" height="88" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<circle cx="104" cy="474" r="14" fill="#9e2f23"/><text x="104" y="479" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#fffbf0">3</text>
+<text x="130" y="480" class="ct">授权成本</text>
+<text x="96" y="504" class="cs">师承门规、真传权限、口传心授</text>
+<text x="96" y="522" class="cs">教会徒弟，饿死师父</text>
+
+<!-- top right channels -->
+<rect x="390" y="158" width="755" height="198" rx="10" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.3" filter="url(#soft)"/>
+<text x="412" y="192" class="h" fill="#2f6b63">四条流通渠道</text>
+<text x="412" y="214" class="hs">同一本功法，走不同的路，价格和风险都不一样</text>
+
+<rect x="405" y="230" width="170" height="108" rx="7" fill="#fbf7ea" stroke="#e6dcc7" stroke-width="1.1"/>
+<text x="421" y="258" class="ct" font-size="15.5">口传心授</text>
+<text x="421" y="282" class="cs">最稳，也最封闭</text>
+<text x="421" y="302" class="cs">只能传一个人</text>
+<text x="421" y="322" class="cs">师父不在，链就断</text>
+
+<rect x="588" y="230" width="170" height="108" rx="7" fill="#fbf7ea" stroke="#e6dcc7" stroke-width="1.1"/>
+<text x="604" y="258" class="ct" font-size="15.5">玉简</text>
+<text x="604" y="282" class="cs">远，贵，可复制</text>
+<text x="604" y="302" class="cs">能存大量信息</text>
+<text x="604" y="322" class="cs">怕抄错，也怕被抢</text>
+
+<rect x="771" y="230" width="170" height="108" rx="7" fill="#fbf7ea" stroke="#e6dcc7" stroke-width="1.1"/>
+<text x="787" y="258" class="ct" font-size="15.5">藏经阁</text>
+<text x="787" y="282" class="cs">按权限开放</text>
+<text x="787" y="302" class="cs">看身份，不看钱</text>
+<text x="787" y="322" class="cs">外门只能看第一层</text>
+
+<rect x="954" y="230" width="170" height="108" rx="7" fill="#fbf7ea" stroke="#e6dcc7" stroke-width="1.1"/>
+<text x="970" y="258" class="ct" font-size="15.5">黑市</text>
+<text x="970" y="282" class="cs">有货，也有假货</text>
+<text x="970" y="302" class="cs">价格由信息差定</text>
+<text x="970" y="322" class="cs">买得到，未必敢练</text>
+
+<!-- bottom right outcomes -->
+<rect x="390" y="376" width="755" height="186" rx="10" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.3" filter="url(#soft)"/>
+<text x="412" y="410" class="h" fill="#9e2f23">最后落到三种结果</text>
+<text x="412" y="432" class="hs">知识不是均匀流动的水，而是被阀门切开的层级</text>
+
+<rect x="405" y="450" width="225" height="92" rx="7" fill="#eaf4ef" stroke="#bfd6cb" stroke-width="1.2"/>
+<text x="422" y="480" class="ct" fill="#23534d">基础功法：铺开</text>
+<text x="422" y="504" class="cs">人人可学，门派做底</text>
+<text x="422" y="524" class="cs">数量多，单本不值钱</text>
+
+<rect x="645" y="450" width="225" height="92" rx="7" fill="#fbf1df" stroke="#dcc7a6" stroke-width="1.2"/>
+<text x="662" y="480" class="ct" fill="#7a5a2d">镇派功法：锁死</text>
+<text x="662" y="504" class="cs">真传权限、口传心授</text>
+<text x="662" y="524" class="cs">锁在少数人脑子里</text>
+
+<rect x="885" y="450" width="240" height="92" rx="7" fill="#f4ddd6" stroke="#c98b7d" stroke-width="1.2"/>
+<text x="902" y="480" class="ct" fill="#7d2d21">失传：断链</text>
+<text x="902" y="504" class="cs">战乱、灭门、断代</text>
+<text x="902" y="524" class="cs">越古越强，其实是越古越少</text>
+
+<rect x="60" y="584" width="1080" height="50" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="615" text-anchor="middle" class="note">稀缺不是因为功法藏得深，而是因为试错、传抄、授权每一层都要有人付成本。</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="灵石用途、通胀冲击源与金融后果示意图">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b08a4a"/></marker><filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5a4a2a" flood-opacity="0.12"/></filter>
+</defs>
+<style>
+.kicker{font:700 13px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#9e2f23;letter-spacing:2px}
+.title{font:700 33px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.sub{font:400 15px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.h{font:700 21px "Noto Serif SC","SimSun",serif;fill:#2a2621}
+.hs{font:400 12.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.ct{font:700 16px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#2a2621}
+.cs{font:400 12px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#6f6657}
+.hub{font:700 30px "Noto Serif SC","SimSun",serif;fill:#7d2d21}
+.note{font:400 15.5px "Noto Sans SC","Microsoft YaHei",sans-serif;fill:#3a332a}
+</style>
+<rect width="1200" height="680" fill="#f6f0df"/>
+<rect x="24" y="24" width="1152" height="632" rx="2" fill="none" stroke="#d8ccb4" stroke-width="1.5"/>
+<path d="M24 40 L24 24 L40 24 M1160 24 L1176 24 L1176 40 M1176 640 L1176 656 L1160 656 M40 656 L24 656 L24 640" fill="none" stroke="#9e2f23" stroke-width="2" opacity="0.55"/>
+<text x="60" y="62" class="kicker">卷十一 · 图 65-1</text>
+<text x="60" y="104" class="title">灵石循环：钱、燃料、电池、战略物资</text>
+<text x="60" y="132" class="sub">灵石不是一串数字，是会被烧掉、被囤起、被通胀改写命运的钱</text>
+
+<!-- left shocks -->
+<rect x="55" y="158" width="265" height="404" rx="10" fill="#fbf1df" stroke="#dcc7a6" stroke-width="1.3" filter="url(#soft)"/>
+<text x="76" y="194" class="h" fill="#7a5a2d">什么会让灵石通胀</text>
+<text x="76" y="217" class="hs">四种常见冲击</text>
+<rect x="73" y="234" width="229" height="54" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.1"/>
+<text x="90" y="257" class="ct" font-size="15">新矿发现</text><text x="90" y="276" class="cs">供给突然变多，手里的灵石变毛</text>
+<rect x="73" y="302" width="229" height="54" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.1"/>
+<text x="90" y="325" class="ct" font-size="15">战争</text><text x="90" y="344" class="cs">战略物资被抢、被烧、被封锁</text>
+<rect x="73" y="370" width="229" height="54" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.1"/>
+<text x="90" y="393" class="ct" font-size="15">灾荒</text><text x="90" y="412" class="cs">灵田绝收，粮价和丹价先涨</text>
+<rect x="73" y="438" width="229" height="54" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.1"/>
+<text x="90" y="461" class="ct" font-size="15">放水</text><text x="90" y="480" class="cs">贡献点超发、灵石票超发</text>
+<text x="73" y="525" class="cs" fill="#9e2f23">共同点：先动供给或预期，再动价格</text>
+
+<!-- hub -->
+<line x1="325" y1="340" x2="512" y2="340" stroke="#b08a4a" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#ar)"/><text x="420" y="330" text-anchor="middle" class="cs" fill="#9a6b2e">冲击</text>
+<circle cx="600" cy="340" r="78" fill="#f4ddd6" stroke="#c98b7d" stroke-width="1.8" filter="url(#soft)"/>
+<text x="600" y="337" text-anchor="middle" class="hub">灵石</text>
+<text x="600" y="363" text-anchor="middle" class="cs" fill="#7d2d21">被烧掉的钱</text>
+<text x="600" y="381" text-anchor="middle" class="cs" fill="#7d2d21">钱 / 燃料 / 电池 / 物资</text>
+
+<line x1="548" y1="288" x2="536" y2="252" stroke="#b08a4a" stroke-width="1.6"/>
+<rect x="360" y="188" width="205" height="66" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="378" y="216" class="ct" fill="#9e2f23">钱</text><text x="378" y="237" class="cs">计价、储值、交易、发月例</text>
+
+<line x1="652" y1="288" x2="664" y2="252" stroke="#b08a4a" stroke-width="1.6"/>
+<rect x="635" y="188" width="205" height="66" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="653" y="216" class="ct" fill="#9a6b2e">燃料</text><text x="653" y="237" class="cs">修炼、炼丹、炼器，烧掉就没了</text>
+
+<line x1="548" y1="392" x2="536" y2="430" stroke="#b08a4a" stroke-width="1.6"/>
+<rect x="360" y="456" width="205" height="66" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="378" y="484" class="ct" fill="#2f6b63">电池</text><text x="378" y="505" class="cs">阵法、法宝、飞舟的启动能源</text>
+
+<line x1="652" y1="392" x2="664" y2="430" stroke="#b08a4a" stroke-width="1.6"/>
+<rect x="635" y="456" width="205" height="66" rx="7" fill="#fffbf0" stroke="#d9cfbb" stroke-width="1.2"/>
+<text x="653" y="484" class="ct" fill="#7d2d21">战略物资</text><text x="653" y="505" class="cs">战争、赔款、封锁、囤积居奇</text>
+
+<!-- right consequences -->
+<rect x="875" y="158" width="270" height="404" rx="10" fill="#f7fbf8" stroke="#bfd9cc" stroke-width="1.3" filter="url(#soft)"/>
+<text x="896" y="194" class="h" fill="#23534d">通胀之后</text>
+<text x="896" y="217" class="hs">金融工具与信用执行</text>
+
+<circle cx="905" cy="249" r="4" fill="#2f6b63"/><text x="918" y="254" class="ct" font-size="14">钱庄 / 灵石票</text><text x="918" y="273" class="cs">票先跌，信用后跌</text>
+<circle cx="905" cy="303" r="4" fill="#2f6b63"/><text x="918" y="308" class="ct" font-size="14">高利贷</text><text x="918" y="327" class="cs">越穷越借，越借越穷</text>
+<circle cx="905" cy="357" r="4" fill="#2f6b63"/><text x="918" y="362" class="ct" font-size="14">拍卖 / 囤货</text><text x="918" y="381" class="cs">硬通货先被抢光</text>
+<circle cx="905" cy="411" r="4" fill="#2f6b63"/><text x="918" y="416" class="ct" font-size="14">贡献点双轨</text><text x="918" y="435" class="cs">宗门内价 vs 黑市价</text>
+<circle cx="905" cy="465" r="4" fill="#2f6b63"/><text x="918" y="470" class="ct" font-size="14">黑市换汇</text><text x="918" y="489" class="cs">灵石、丹药、命，都能换</text>
+
+<rect x="896" y="506" width="228" height="1" fill="#d5e6de"/>
+<text x="896" y="530" class="ct" font-size="13.5" fill="#9e2f23">谁先死：拿固定月例的人</text>
+<text x="896" y="550" class="cs" fill="#23534d">主角怎么活：换锚、囤货、赚信息差</text>
+
+<rect x="60" y="584" width="1080" height="50" rx="6" fill="#f3e8cd" stroke="#d8c39a" stroke-width="1.2"/>
+<text x="600" y="615" text-anchor="middle" class="note">灵石同时是钱、燃料、电池和战略物资；任何一项被放水，整本账都会重写。</text>
+</svg>
